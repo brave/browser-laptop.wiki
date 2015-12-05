@@ -13,6 +13,7 @@ Child components should not modify top level state directly, instead they should
     canGoForward: boolean,
     icon: string, // url to favicon
     location: string, // page url
+    src: string, // what the iframe src should be
     title: string, // page title
     thumbnail: string, // url to thumbnail
     key: number,
