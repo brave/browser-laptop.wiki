@@ -1,1 +1,1 @@
-https://github.com/brave/browser-electron/blob/master/docs/applicationState.md
+Moved to: https://github.com/brave/browser-electron/blob/master/docs/applicationState.md
