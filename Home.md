@@ -1,1 +1,1 @@
-Welcome to the browser-electron wiki!
+Welcome to the Brave (Laptop) wiki!
