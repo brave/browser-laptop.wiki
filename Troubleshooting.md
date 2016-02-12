@@ -4,7 +4,7 @@ This page has various notes on troubleshooting the installation process and then
 
 ## Node version
 
-Brave does not work with node.js < 5.0. Currently (see https://github.com/brave/browser-laptop/issues/734 ) it does not work on node.js 5.6 either
+Brave does not work with node.js < 5.0. Currently (see https://github.com/brave/browser-laptop/issues/734 ) it does not work on node.js 5.6 either, please use 5.5x for the moment
 
 ## Npm issues
 
