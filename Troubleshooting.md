@@ -2,6 +2,10 @@
 
 This page has various notes on troubleshooting the installation process and then running the result when not installing from a pre-built package
 
+## Node version
+
+Brave does not work with node.js < 5.0. Currently (see https://github.com/brave/browser-laptop/issues/734 ) it does not work on node.js 5.6 either
+
 ## Npm issues
 
 While running `npm install` you will likely see lines like the following which may be safely ignored
