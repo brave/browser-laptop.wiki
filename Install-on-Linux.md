@@ -1,6 +1,6 @@
 # Install step
 
-Please target instruction for end-users, not high-level JS-linux wizard. So we can work toward automation install scripts.
+Please target instructions **for end-users**, not high-level JS-linux wizard. So we can work toward automation install scripts.
 
 ## Required knowledge
 
