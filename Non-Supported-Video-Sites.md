@@ -1,5 +1,5 @@
 
-* [Twitch.tv](https://twitch.tv/) Uses Flash
+* <strike>[Twitch.tv](https://twitch.tv/) Uses Flash</strike> Supported in 0.8.1
 
 * [Netflix](https://www.netflix.com/) Uses Silverlight
 
