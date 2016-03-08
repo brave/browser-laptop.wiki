@@ -6,3 +6,7 @@
 * [Hulu](https://www.hulu.com/) Uses Flash
 
 * [CBSNews](http://www.cbsnews.com/) Uses Flash
+
+* [TheBlaze](http://www.video.theblaze.com/video)  Uses Flash
+
+*[MBlue](http://www.mgoblue.com/) Uses Flash
