@@ -9,4 +9,4 @@
 
 * [TheBlaze](http://www.video.theblaze.com/video)  Uses Flash
 
-*[MBlue](http://www.mgoblue.com/) Uses Flash
+* [MBlue](http://www.mgoblue.com/) Uses Flash
