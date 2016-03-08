@@ -5,4 +5,4 @@
 
 * [Hulu](https://www.hulu.com/) Uses Flash
 
-* [CBSNews](https://www.cbsnews.com/) Uses Flash
+* [CBSNews](http://www.cbsnews.com/) Uses Flash
