@@ -10,3 +10,7 @@
 * [TheBlaze](http://www.video.theblaze.com/video)  Uses Flash
 
 * [MBlue](http://www.mgoblue.com/) Uses Flash
+
+
+* [MBlue](http://live.mycanal.fr/tv/) Uses Silverlight
+
