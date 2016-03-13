@@ -11,6 +11,5 @@
 
 * [MBlue](http://www.mgoblue.com/) Uses Flash
 
-
-* [MBlue](http://live.mycanal.fr/tv/) Uses Silverlight
+* [MyCanal](http://live.mycanal.fr/tv/) Uses Silverlight
 
