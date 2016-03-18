@@ -13,3 +13,5 @@
 
 * [MyCanal](http://live.mycanal.fr/tv/) Uses Silverlight
 
+* [Pandora](http://www.pandora.com/) Uses Flash
+
