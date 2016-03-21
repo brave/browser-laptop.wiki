@@ -1,2 +1,2 @@
-1. [ICHC (Video and Chat)](http://www.icanhazchat.com/)
+1. 
 2. [Line Webtoon (Comics)](http://www.webtoon.com/)
