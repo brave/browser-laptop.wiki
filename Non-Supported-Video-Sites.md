@@ -15,3 +15,5 @@
 
 * [Pandora](http://www.pandora.com/) Uses Flash
 
+* [ICHC (Video and Chat)](http://www.icanhazchat.com/)
+
