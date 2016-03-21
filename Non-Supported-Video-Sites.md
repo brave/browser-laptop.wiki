@@ -1,4 +1,4 @@
-
+# Video
 * <strike>[Twitch.tv](https://twitch.tv/) Uses Flash</strike> Supported in 0.8.1
 
 * [Netflix](https://www.netflix.com/) Uses Silverlight
@@ -17,3 +17,6 @@
 
 * [ICHC (Video and Chat)](http://www.icanhazchat.com/) Uses Flash
 
+# Non-Video
+
+* [Line Webtoon (Comics)](http://www.webtoon.com/)
