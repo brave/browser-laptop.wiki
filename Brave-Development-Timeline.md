@@ -67,3 +67,54 @@ Bitcoin wallets will be created for each publisher automatically so they can rec
 | 1.0 Dev     | 0.9 Beta     | 0.8 Stable     |
 
 ---
+
+## 07/01/16
+This phase includes features to help users move from other browsers to Brave, as well as an interface for users to see their own anonymous ad inference data over time.
+### Major features in progress
+- [ ] Import from other browsers
+- [ ] Signals viewer UI
+- [ ] Script blocking
+
+### Releases
+| Dev channel | Beta channel | Stable channel |
+|-------------|--------------|----------------|
+| 1.1 Dev     | 1.0 Beta     | 0.9 Stable     |
+
+---
+
+## 08/26/16
+This release will have various features for Brave to achieve parity with other browsers, making it easier to adopt.
+### Major features in progress
+- [ ] Sync Management
+- [ ] History Management
+- [ ] History Manager UI
+- [ ] Form Autofill
+
+### Releases
+| Dev channel | Beta channel | Stable channel |
+|-------------|--------------|----------------|
+| 1.2 Dev     | 1.1 Beta     | 1.0 Stable     |
+
+---
+
+## 10/07/16
+Schedule defined but functionality is still TBD based on user feedback.
+### Major features in progress
+TBD
+
+### Releases
+| Dev channel | Beta channel | Stable channel |
+|-------------|--------------|----------------|
+| 1.3 Dev     | 1.2 Beta     | 1.1 Stable     |
+
+---
+
+## 11/18/16
+Schedule defined but functionality is still TBD based on user feedback.
+### Major features in progress
+TBD
+
+### Releases
+| Dev channel | Beta channel | Stable channel |
+|-------------|--------------|----------------|
+| 1.4 Dev     | 1.3 Beta     | 1.2 Stable     |
