@@ -62,6 +62,7 @@ Bitcoin wallets will be created for each publisher automatically so they can rec
 - [ ] Monthly accounting UI (AdFree mode)
 - [ ] Activity Based Webview (Android)
 - [ ] Per-site Bravery settings
+- [ ] More extensions support
 
 ### Releases
 | Dev channel | Beta channel | Stable channel |
