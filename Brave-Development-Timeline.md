@@ -41,11 +41,9 @@ Bitcoin wallets will be created for each publisher automatically so they can rec
 - [ ] Wallets & Payment System
 - [ ] Safe Browsing integration
 - [x] Some Extensions support
-- [ ] Per-site Bravery settings
 - [x] Password management
 - [ ] In-browser preference modeling
 - [x] Private Browsing (iOS)
-- [ ] Activity Based Webview (Android)
 - [x] Download manager
 
 ### Releases
@@ -60,6 +58,8 @@ Bitcoin wallets will be created for each publisher automatically so they can rec
 ### Major features in progress
 - [ ] Anonymous Confirmation System
 - [ ] Monthly accounting UI (AdFree mode)
+- [ ] Activity Based Webview (Android)
+- [ ] Per-site Bravery settings
 
 ### Releases
 | Dev channel | Beta channel | Stable channel |
