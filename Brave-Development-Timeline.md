@@ -45,6 +45,8 @@ Bitcoin wallets will be created for each publisher automatically so they can rec
 - [ ] In-browser preference modeling
 - [x] Private Browsing (iOS)
 - [x] Download manager
+- [x] Basic HTTP authentication
+
 
 ### Releases
 | Dev channel | Beta channel | Stable channel |
