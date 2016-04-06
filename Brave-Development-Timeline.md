@@ -39,7 +39,7 @@ This phase adds more privacy features and will allow users to control/override b
 Bitcoin wallets will be created for each publisher automatically so they can receive ad revenue and micropayments.
 ### Major features in progress
 - [ ] Wallets & Payment System
-- [ ] Safe Browsing integration
+- [x] Safe Browsing integration
 - [x] Some Extensions support
 - [x] Password management
 - [ ] In-browser preference modeling
