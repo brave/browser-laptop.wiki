@@ -38,7 +38,7 @@ This phase adds more privacy features and will allow users to control/override b
 ## 04/08/16
 Bitcoin wallets will be created for each publisher automatically so they can receive ad revenue and micropayments.
 ### Major features in progress
-- [ ] Wallets & Payment System
+- [x] Wallets & Payment System spec
 - [x] Safe Browsing integration
 - [x] Some Extensions support
 - [x] Password management
@@ -63,6 +63,7 @@ Bitcoin wallets will be created for each publisher automatically so they can rec
 - [ ] Per-site Bravery settings
 - [ ] More extensions support
 - [ ] In-browser preference modeling
+- [ ] Wallets & Payment System
 
 ### Releases
 | Dev channel | Beta channel | Stable channel |
