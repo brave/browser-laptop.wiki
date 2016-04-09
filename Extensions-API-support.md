@@ -7,4 +7,4 @@
 - [chrome.contextMenus (partial support)](https://developer.chrome.com/extensions/contextMenus)
 - [chrome.browserAction (partial support)](https://developer.chrome.com/extensions/browserAction)
 - [chrome.tabs (partial support)](https://developer.chrome.com/extensions/tabs)
-- [chrome.window (partial support)](https://developer.chrome.com/extensions/window)
+- [chrome.windows (partial support)](https://developer.chrome.com/extensions/windows)
