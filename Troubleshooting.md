@@ -36,5 +36,5 @@ kill `ps ax | grep browser-laptop | awk '{print }' | head -n 1`
 or on Mac OS X:
 
 ```
-pgrep -f browser-laptop | xargs kill
+pkill -f browser-laptop
 ```
