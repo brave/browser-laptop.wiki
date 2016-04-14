@@ -17,7 +17,7 @@ If this fails on Linux with an error related to `abp-filter-parser-cpp`, try upd
 
 If installing on a new machine with little or no node.js previously installed this can take a long time, especially if you are outside the USA and/or have limited bandwidth. In such cases you may also get timeouts which result in failures due to ECONNRESET messages or similar. If this happens. you should simply rerun the `npm install` command until these stop
 
-If you're on Windows using Cygwin and your `npm install` fails, try using the [GitHub for Windows shell](https://desktop.github.com/). Cygwin has a problem with the long filenames created by npm.
+If you're on Windows using Cygwin and your `npm install` fails, try using the [GitHub for Windows shell](https://desktop.github.com/). npm currently has a [known issue](https://github.com/npm/npm/issues/7357) with Cygwin.
 
 # Running issues
 
