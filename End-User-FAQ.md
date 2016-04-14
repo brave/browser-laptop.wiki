@@ -1,11 +1,30 @@
 # Frequently asked end user questions
 
-##Installation has failed error for BraveSetup.exe
+## How do I get passed the Installation has failed error for BraveSetup.exe?
 
 This is usually because of running an x64 installer on an x86 computer. 
 We do not offer x86 installers yet, but we hope to add that very soon.
 
 You can tell if that’s the problem by searching the log which can be accessed from the `Open Setup Log` button for:
-The specified executable is not a valid application for this OS platform
 
-Another common reason fro this error is if you already have a Brave process which is open.
+> The specified executable is not a valid application for this OS platform
+
+Another common reason for this error is if you already have a Brave process which is open.
+
+
+## How do I use 1Password?
+
+After 1Password is setup, you can just right click on a password field to use 1Password.  After you login to a page, it will prompt you if you want to save.
+
+To set it up please follow these steps:
+
+1. Navigate to `about:preferences` in Brave
+2. Go to the `Security` tab
+3. Check on `Use 1Password (requires 1Password Application)`
+
+For now until 1Password verifies signatures on the release channel for Brave, you'll need to disable the `verify signatures` option in 1Password.  Currently it is enabled on the Beta channel for OS X only.
+
+You can disable signature checks:
+
+on OS X with: `Preferences -> Advanced -> Verify Browser Signatures`  
+on Windows with: `Help -> Advanced -> Verify web browser code signature`
