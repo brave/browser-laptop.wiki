@@ -28,3 +28,9 @@ You can disable signature checks:
 
 on OS X with: `Preferences -> Advanced -> Verify Browser Signatures`  
 on Windows with: `Help -> Advanced -> Verify web browser code signature`
+
+## What are the system requirements?
+
+- OS X: 10.9 and up
+- Windows: Windows 7x64 and up
+- Linux: x64 only for now [See here](https://github.com/brave/browser-laptop/blob/master/docs/linuxInstall.md)
