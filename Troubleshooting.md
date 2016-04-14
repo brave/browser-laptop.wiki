@@ -17,6 +17,8 @@ If this fails on Linux with an error related to `abp-filter-parser-cpp`, try upd
 
 If installing on a new machine with little or no node.js previously installed this can take a long time, especially if you are outside the USA and/or have limited bandwidth. In such cases you may also get timeouts which result in failures due to ECONNRESET messages or similar. If this happens. you should simply rerun the `npm install` command until these stop
 
+If you're on Windows using Cygwin and your `npm install` fails, try using the GitHub for Windows shell. Cygwin has a problem with the long filenames created by npm.
+
 # Running issues
 
 Since brave has a client and server section, it is necessary to ensure that the two communicate on an unused port. Brave uses port 8080 to communicate between its client and server sides by default. If you are using port 8080 for something else (e.g. a web proxy) then you can set the environment variable `BRAVE_PORT` to make it use a different one.
