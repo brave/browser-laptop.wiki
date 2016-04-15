@@ -34,3 +34,10 @@ on Windows with: `Help -> Advanced -> Verify web browser code signature`
 - OS X: 10.9 and up
 - Windows: Windows 7x64 and up
 - Linux: x64 only for now [See here](https://github.com/brave/browser-laptop/blob/master/docs/linuxInstall.md)
+
+## Why is the Do Not Track header checkbox off by default?
+
+If the DNT HTTP header has a value of 1, then it is only “asking” the server not to track you.  Whether they do or not is still up to them.  The default behaviour required by the standard is not to send the header.  Several advertisers said they would no longer respect it though since Internet Explorer tried to enable it by default.
+
+Brave takes a more active approach and forcefully blocks trackers.  This puts the control in the hands of the users and not the servers.
+
