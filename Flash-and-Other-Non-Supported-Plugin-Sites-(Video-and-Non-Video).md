@@ -17,6 +17,10 @@
 
 * [ICHC (Video and Chat)](http://www.icanhazchat.com/) Uses Flash
 
+* [Atres Player](http://www.atresplayer.com/) Uses Flash
+
+* [Mitele](http://www.mitele.es/) Uses Flash
+
 # Non-Video
 
 * [Line Webtoon (Comics)](http://www.webtoon.com/)
