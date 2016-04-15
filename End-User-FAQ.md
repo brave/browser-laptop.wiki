@@ -41,3 +41,9 @@ If the DNT HTTP header has a value of 1, then it is only “asking” the server
 
 Brave takes a more active approach and forcefully blocks trackers.  This puts the control in the hands of the users and not the servers.
 
+## Where is the Flash support?
+
+Flash support is coming to a whitelist of sites and is being [tracked here](https://github.com/brave/browser-laptop/issues/1093).
+
+Flash support is not desirable in general because it's not an open technology and is slowly dying off.  It frequently has security problems and causes stability problems in other browsers. 
+
