@@ -39,3 +39,4 @@
 ## Content tests
 
 1. Load twitter and click on a tweet so the popup div shows.   Click to dismiss and repeat with another div. Make sure it shows.
+2. Go to brianbondy.com and click on the twitter icon on the top right. Test that context menus work in the new twitter tab.
