@@ -5,6 +5,7 @@
 1. Test that about:bookmarks loads bookmarks
 2. Test that about:downloads loads downloads
 3. Test that about:preferences changing a preference takes effect right away
+4. Test that about:preferences language change takes effect on re-start
 
 ## Site hacks
 
