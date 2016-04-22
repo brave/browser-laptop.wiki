@@ -26,6 +26,12 @@
 
 1. Temporarily move away your ~/Library/Application\ Support/Brave/session-store-1 and test that clean session storage works.
 
+## Bravery settings
+
+1. Check that HTTPS Everywhere works by loading http://apple.com
+2. Check that ad replacement works on http://slashdot.org
+3. Check that toggling to blocking and allow ads works as expected.
+
 ## Per release specialty tests
 
 1. Test each item in release notes for the release that's going out.
