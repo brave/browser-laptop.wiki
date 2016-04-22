@@ -1,26 +1,27 @@
-# Video
-* <strike>[Twitch.tv](https://twitch.tv/) Uses Flash</strike> Supported in 0.8.1
+# Brave hack to use HTML5 video
+* [Twitch.tv](https://twitch.tv/) Uses Flash Supported in 0.8.1
 
-* [Netflix](https://www.netflix.com/) Uses Silverlight
+# Flash
 
-* [Hulu](https://www.hulu.com/) Uses Flash
+* [Hulu](https://www.hulu.com/)
 
-* [CBSNews](http://www.cbsnews.com/) Uses Flash
+* [CBSNews](http://www.cbsnews.com/)
 
-* [TheBlaze](http://www.video.theblaze.com/video)  Uses Flash
+* [TheBlaze](http://www.video.theblaze.com/video)
 
-* [MBlue](http://www.mgoblue.com/) Uses Flash
+* [MBlue](http://www.mgoblue.com/)
 
-* [MyCanal](http://live.mycanal.fr/tv/) Uses Silverlight
+* [Pandora](http://www.pandora.com/)
 
-* [Pandora](http://www.pandora.com/) Uses Flash
+* [ICHC (Video and Chat)](http://www.icanhazchat.com/)
 
-* [ICHC (Video and Chat)](http://www.icanhazchat.com/) Uses Flash
+* [Atres Player](http://www.atresplayer.com/)
 
-* [Atres Player](http://www.atresplayer.com/) Uses Flash
+* [Mitele](http://www.mitele.es/)
 
-* [Mitele](http://www.mitele.es/) Uses Flash
+* [Line Webtoon (Comics)](http://www.webtoon.com/) (Non video Flash)
 
-# Non-Video
+## Silverlight
 
-* [Line Webtoon (Comics)](http://www.webtoon.com/)
+* [Netflix](https://www.netflix.com/)
+* [MyCanal](http://live.mycanal.fr/tv/)
