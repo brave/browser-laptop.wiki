@@ -1,0 +1,28 @@
+# About pages
+
+1. Test that about:bookmarks loads bookmarks
+2. Test that about:downloads loads downloads
+3. Test that about:preferences changing a preference takes effect right away
+
+# Site hacks
+
+1. Test twitch.tv sub-page loads a video and you can play it
+
+# Downloads
+
+1. Test downloading a file works and that all actions on the download item works.
+
+# Bookmarks
+
+1. Test that creating a bookmark on the bookmarks toolbar works
+2. Test that creating a bookmark folder on the bookmarks toolbar works
+3. Test that moving a bookmark into a folder by drag and drop on the bookmarks folder works
+
+
+# Session storage
+
+1. Temporarily move away your ~/Library/Application\ Support/Brave/session-store-1 and test that clean session storage works.
+
+# Per release specialty tests
+
+1. Test each item in release notes for the release that's going out.
