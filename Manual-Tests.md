@@ -28,3 +28,7 @@
 ## Per release specialty tests
 
 1. Test each item in release notes for the release that's going out.
+
+## Content tests
+
+1. Load twitter and click on a tweet so the popup div shows.   Click to dismiss and repeat with another div. Make sure it shows.
