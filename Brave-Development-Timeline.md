@@ -64,6 +64,7 @@ Bitcoin wallets will be created for each publisher automatically so they can rec
 - [ ] More extensions support
 - [ ] In-browser preference modeling
 - [ ] Wallets & Payment System
+- [ ] Spell Check
 
 ### Releases
 | Dev channel | Beta channel | Stable channel |
