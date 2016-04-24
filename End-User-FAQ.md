@@ -2,8 +2,13 @@
 
 ## How do I get passed the Installation has failed error for BraveSetup.exe?
 
-This is usually because of running an x64 installer on an x86 computer. 
-We do not offer x86 installers yet, but we hope to add that very soon.
+This is usually because of running an x64 installer on a 32-bit computer. 
+
+For a 64-bit installer on Windows, get it here:
+https://laptop-updates.brave.com/latest/winx64
+
+For a 32-bit installer on Windows, get it here:
+https://laptop-updates.brave.com/latest/winia32
 
 You can tell if that’s the problem by searching the log which can be accessed from the `Open Setup Log` button for:
 
