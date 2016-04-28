@@ -58,7 +58,7 @@ This phase adds more privacy features and will allow users to control/override b
 
 ### Major features in progress
 
-- [ ] Per-site Bravery settings
+- [ ] Per-site Bravery settings on all platforms
 - [ ] More extensions support
 - [ ] Spell Check
 - [ ] Error pages
@@ -66,6 +66,7 @@ This phase adds more privacy features and will allow users to control/override b
 - [ ] NoScript / Script Blocking
 - [ ] Remembering permissions prompts per site
 - [ ] Android - Activity Based Webview
+- [ ] iOS - JS Popups and _blank target links
 - [ ] Crash reporting server
 - [ ] More localization
 - [ ] Alpha testing for Wallets & Payment System
@@ -92,7 +93,7 @@ This phase adds more privacy features and will allow users to control/override b
 - [ ] Iterate on bookmarks management
 - [ ] Build automation for releases and more update automation
 - [ ] Android - More browser features
-- [ ] iOS - More browser parity features
+- [ ] iOS - Bookmarks management
 - [ ] iOS - Testing framework
 
 ### Releases
@@ -112,7 +113,7 @@ This phase adds more privacy features and will allow users to control/override b
 - [ ] History Management
 - [ ] Android - Tab based UI
 - [ ] Android - Testing framework
-- [ ] iOS - More browser parity features
+- [ ] iOS - HTTP Basic Auth and other major parity features
 - [ ] Multi channel for more stability on release and beta but slower updates
 
 ### Releases
