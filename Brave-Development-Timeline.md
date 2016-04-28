@@ -127,6 +127,8 @@ Note: 1.0 numbering for the dev and beta channels is aligned with the 1.0 stable
 
 ## 09/06/16
 
+Schedule defined but functionality is still TBD based on user feedback.
+
 ### Major features in progress
 
 - TBD
@@ -143,6 +145,9 @@ Note: This is a shorter than normal Dev channel update only.
 ---
 
 ## 09/20/16
+
+Schedule defined but functionality is still TBD based on user feedback.
+
 
 ### Major features in progress
 
