@@ -36,7 +36,7 @@ This phase adds more privacy features and will allow users to control/override b
 ---
 
 ## 04/08/16
-Bitcoin wallets will be created for each publisher automatically so they can receive ad revenue and micropayments.
+
 ### Major features in progress
 - [x] Wallets & Payment System spec
 - [x] Safe Browsing integration
@@ -55,50 +55,106 @@ Bitcoin wallets will be created for each publisher automatically so they can rec
 ---
 
 ## 05/20/16
-Bitcoin wallets will be created for each publisher automatically so they can receive ad revenue and micropayments.
+
 ### Major features in progress
-- [ ] Anonymous Confirmation System
-- [ ] Monthly accounting UI (AdFree mode)
-- [ ] Activity Based Webview (Android)
+
 - [ ] Per-site Bravery settings
 - [ ] More extensions support
-- [ ] In-browser preference modeling
-- [ ] Wallets & Payment System
 - [ ] Spell Check
+- [ ] Error pages
+- [ ] Password manager support (1Password, DashLane, MasterPassword, LastPass)
+- [ ] NoScript / Script Blocking
+- [ ] Remembering permissions prompts per site
+- [ ] Android - Activity Based Webview
+- [ ] Crash reporting server
+- [ ] More localization
+- [ ] Alpha testing for Wallets & Payment System
 
 ### Releases
 | Dev channel | Beta channel | Stable channel |
 |-------------|--------------|----------------|
-| 1.0 Dev     | 0.9 Beta     | 0.8 Stable     |
+| 0.10 Dev    | 0.9 Beta     | 0.8 Stable     |
 
 ---
 
 ## 07/01/16
-This phase includes features to help users move from other browsers to Brave, as well as an interface for users to see their own anonymous ad inference data over time.
+
 ### Major features in progress
+
 - [ ] Import from other browsers
-- [ ] Signals viewer UI
-- [ ] Script blocking
+- [ ] More compatibility with chrome extensions
+- [ ] HTML cosmetic filters
+- [ ] Proxy settings
+- [ ] New codecs layer
+- [ ] Flash whitelist
+- [ ] Form Autofill
+- [ ] Iterate on preferences
+- [ ] Iterate on bookmarks management
+- [ ] Build automation for releases and more update automation
+- [ ] Android - More browser features
+- [ ] iOS - More browser parity features
+- [ ] iOS - Testing framework
 
 ### Releases
 | Dev channel | Beta channel | Stable channel |
 |-------------|--------------|----------------|
-| 1.1 Dev     | 1.0 Beta     | 0.9 Stable     |
+| 0.11 Dev    | 0.10 Beta    | 0.9 Stable     |
 
 ---
 
 ## 08/26/16
-This release will have various features for Brave to achieve parity with other browsers, making it easier to adopt.
+
 ### Major features in progress
-- [ ] Sync Management
+
+- [ ] Draft spec for sync
+- [ ] New tab page
+- [ ] Accessibility
 - [ ] History Management
-- [ ] History Manager UI
-- [ ] Form Autofill
+- [ ] Android - Tab based UI
+- [ ] Android - Testing framework
+- [ ] iOS - More browser parity features
+- [ ] Multi channel for more stability on release and beta but slower updates
 
 ### Releases
+
+| Dev channel | Beta channel | Stable channel |
+|-------------|--------------|----------------|
+| 1.0 Dev     | 1.0 Beta     | 1.0 Stable     |
+
+Note: 1.0 numbering for the dev and beta channels is aligned with the 1.0 stable version to reflect the inclusion of the latest features in all versions.
+
+---
+
+## 09/06/16
+
+### Major features in progress
+
+- TBD
+
+### Releases
+
+| Dev channel | Beta channel | Stable channel |
+|-------------|--------------|----------------|
+| 1.1 Dev     | 1.0 Beta     | 1.0 Stable     |
+
+Note: This is a shorter than normal Dev channel update only.
+
+
+---
+
+## 09/20/16
+
+### Major features in progress
+
+- TBD
+
+### Releases
+
 | Dev channel | Beta channel | Stable channel |
 |-------------|--------------|----------------|
 | 1.2 Dev     | 1.1 Beta     | 1.0 Stable     |
+
+Note: This is a shorter than normal Dev and Beta channel update only.
 
 ---
 
