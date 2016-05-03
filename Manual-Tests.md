@@ -1,43 +1,51 @@
-# Manual Tests
+# Manual Tests Template
+
+Copy this to a new issue on each release.
 
 ## About pages
 
-1. Test that about:bookmarks loads bookmarks
-2. Test that about:downloads loads downloads
-3. Test that about:preferences changing a preference takes effect right away
-4. Test that about:preferences language change takes effect on re-start
+1. [ ] Test that about:bookmarks loads bookmarks
+2. [ ] Test that about:downloads loads downloads
+3. [ ] Test that about:preferences changing a preference takes effect right away
+4. [ ] Test that about:preferences language change takes effect on re-start
 
 ## Site hacks
 
-1. Test twitch.tv sub-page loads a video and you can play it
+1. [ ] Test twitch.tv sub-page loads a video and you can play it
 
 ## Downloads
 
-1. Test downloading a file works and that all actions on the download item works.
+1. [ ] Test downloading a file works and that all actions on the download item works.
 
 ## Bookmarks
 
-1. Test that creating a bookmark on the bookmarks toolbar works
-2. Test that creating a bookmark folder on the bookmarks toolbar works
-3. Test that moving a bookmark into a folder by drag and drop on the bookmarks folder works
+1. [ ] Test that creating a bookmark on the bookmarks toolbar works
+2. [ ] Test that creating a bookmark folder on the bookmarks toolbar works
+3. [ ] Test that moving a bookmark into a folder by drag and drop on the bookmarks folder works
 
 
 ## Session storage
 
-1. Temporarily move away your ~/Library/Application\ Support/Brave/session-store-1 and test that clean session storage works.
-2. Make sure that data from the last version appears in the new version OK.
+1. [ ] Temporarily move away your ~/Library/Application\ Support/Brave/session-store-1 and test that clean session storage works.
+2. [ ] Make sure that data from the last version appears in the new version OK.
 
 ## Bravery settings
 
-1. Check that HTTPS Everywhere works by loading http://apple.com
-2. Check that ad replacement works on http://slashdot.org
-3. Check that toggling to blocking and allow ads works as expected.
+1. [ ] Check that HTTPS Everywhere works by loading http://apple.com
+2. [ ] Check that ad replacement works on http://slashdot.org
+3. [ ] Check that toggling to blocking and allow ads works as expected.
 
 ## Per release specialty tests
 
-1. Test each item in release notes for the release that's going out.
+1. [ ] Test each item in release notes for the release that's going out.
 
 ## Content tests
 
-1. Load twitter and click on a tweet so the popup div shows.   Click to dismiss and repeat with another div. Make sure it shows.
-2. Go to brianbondy.com and click on the twitter icon on the top right. Test that context menus work in the new twitter tab.
+1. [ ] Load twitter and click on a tweet so the popup div shows.   Click to dismiss and repeat with another div. Make sure it shows.
+2. [ ] Go to brianbondy.com and click on the twitter icon on the top right. Test that context menus work in the new twitter tab.
+
+## Update tests
+
+1. [ ] Test that updating on Windows 32-bit works before sending the update up by using BRAVE_UPDATE_VERSION
+2. [ ] Test that updating on Windows 64-bit works before sending the update up by using BRAVE_UPDATE_VERSION
+3. [ ] Test that updating on OS X works before sending the update up by using BRAVE_UPDATE_VERSION
