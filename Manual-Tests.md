@@ -60,3 +60,8 @@ Copy this to a new issue on each release.
 3. [ ] Test that updating on OS X works before sending the update up by using BRAVE_UPDATE_VERSION
 4. [ ] Test that Ubuntu .deb installs and updates
 5. [ ] Test that Fedora .rpm installs and updates
+
+# Security
+
+1. [ ] Test that clicking through a cert error in badssl.com works.
+2. [ ] Test that Safe Browsing works (excellentmovies.net)
