@@ -20,9 +20,10 @@ Copy this to a new issue on each release.
 
 ## Zoom
 
-1. [ ] Test OSX zoom keys
-2. [ ] Test Windows zoom keys
-3. [ ] Test Zoom saved for site
+1. [ ] Test zoom in / out shortcut works
+2. [ ] Test hamburger menu zooms.
+3. [ ] Test zoom saved when you close the browser and restore on a single site.
+3. [ ] Test zoom saved when you navigate within a single origin site.
 
 ## Bookmarks
 
