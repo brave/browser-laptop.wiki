@@ -8,6 +8,7 @@ Copy this to a new issue on each release.
 2. [ ] Test that about:downloads loads downloads
 3. [ ] Test that about:preferences changing a preference takes effect right away
 4. [ ] Test that about:preferences language change takes effect on re-start
+5. [ ] Test that about:passwords loads
 
 ## Site hacks
 
