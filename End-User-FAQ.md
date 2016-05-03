@@ -24,17 +24,17 @@ After Dashlane is installed on your computer, you can just right click on a pass
 
 To set it up please follow these steps:
 
-Inside Dashlane on Windows:
-
-1. Tools | Preferences | Security
-
-2. Turn off Verify the identity of web browser
-
 Inside Brave:
 
 1. Navigate to `about:preferences` in Brave
 2. Go to the `Security` tab
 3. Check on `Use Dashlane (requires Dashlane Application)`
+
+
+Inside Dashlane on Windows (OS X requires no extra setup inside Dashlane):
+
+1. Tools | Preferences | Security
+2. Turn off Verify the identity of web browser
 
 
 ## How do I use 1Password?
