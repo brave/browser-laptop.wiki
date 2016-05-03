@@ -17,6 +17,26 @@ You can tell if that’s the problem by searching the log which can be accessed 
 Another common reason for this error is if you already have a Brave process which is open.
 
 
+
+## How do I use Dashlane?
+
+After Dashlane is installed on your computer, you can just right click on a password field to use Dashlane.  Normally it will even fill it automatically.  
+
+To set it up please follow these steps:
+
+Inside Dashlane on Windows:
+
+1. Tools | Preferences | Security
+
+2. Turn off Verify the identity of web browser
+
+Inside Brave:
+
+1. Navigate to `about:preferences` in Brave
+2. Go to the `Security` tab
+3. Check on `Use Dashlane (requires Dashlane Application)`
+
+
 ## How do I use 1Password?
 
 After 1Password is setup, you can just right click on a password field to use 1Password.  After you login to a page, it will prompt you if you want to save.
