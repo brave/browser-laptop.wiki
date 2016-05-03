@@ -17,6 +17,12 @@ Copy this to a new issue on each release.
 
 1. [ ] Test downloading a file works and that all actions on the download item works.
 
+## Zoom
+
+1. [ ] Test OSX zoom keys
+2. [ ] Test Windows zoom keys
+3. [ ] Test Zoom saved for site
+
 ## Bookmarks
 
 1. [ ] Test that creating a bookmark on the bookmarks toolbar works
