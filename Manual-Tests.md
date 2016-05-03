@@ -34,7 +34,7 @@ Copy this to a new issue on each release.
 
 ## Session storage
 
-1. [ ] Temporarily move away your ~/Library/Application\ Support/Brave/session-store-1 and test that clean session storage works.
+1. [ ] Temporarily move away your ~/Library/Application\ Support/Brave/session-store-1 and test that clean session storage works. (%appdata%\Brave in Windows)
 2. [ ] Make sure that data from the last version appears in the new version OK.
 
 ## Bravery settings
