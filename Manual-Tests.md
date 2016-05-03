@@ -49,3 +49,5 @@ Copy this to a new issue on each release.
 1. [ ] Test that updating on Windows 32-bit works before sending the update up by using BRAVE_UPDATE_VERSION
 2. [ ] Test that updating on Windows 64-bit works before sending the update up by using BRAVE_UPDATE_VERSION
 3. [ ] Test that updating on OS X works before sending the update up by using BRAVE_UPDATE_VERSION
+4. [ ] Test that Ubuntu .deb installs and updates
+5. [ ] Test that Fedora .rpm installs and updates
