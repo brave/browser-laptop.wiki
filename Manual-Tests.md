@@ -43,6 +43,7 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro fr 
 
 1. [ ] Temporarily move away your ~/Library/Application\ Support/Brave/session-store-1 and test that clean session storage works. (%appdata%\Brave in Windows, ./config/brave in Ubuntu)
 2. [ ] Make sure that data from the last version appears in the new version OK.
+3. [ ] Test that windows and tabs restore when closed, including active tab.
 
 ## Bravery settings
 
