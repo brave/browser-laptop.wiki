@@ -11,6 +11,10 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro fr 
 4. [ ] Test that about:preferences language change takes effect on re-start
 5. [ ] Test that about:passwords loads
 
+## Tab management
+
+1. [ ] Make sure that Command + Click (Control + Click on Windows) opens a new tab but does NOT switch to it.
+
 ## Site hacks
 
 1. [ ] Test twitch.tv sub-page loads a video and you can play it
@@ -43,6 +47,8 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro fr 
 1. [ ] Check that HTTPS Everywhere works by loading http://apple.com
 2. [ ] Check that ad replacement works on http://slashdot.org
 3. [ ] Check that toggling to blocking and allow ads works as expected.
+4. [ ] Test that clicking through a cert error in badssl.com works.
+5. [ ] Test that Safe Browsing works (excellentmovies.net)
 
 ## Per release specialty tests
 
@@ -58,8 +64,3 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro fr 
 ## Update tests
 
 1. [ ] Test that updating using `BRAVE_UPDATE_VERSION=0.8.3` env variable works correctly.
-
-# Security
-
-1. [ ] Test that clicking through a cert error in badssl.com works.
-2. [ ] Test that Safe Browsing works (excellentmovies.net)
