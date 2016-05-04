@@ -1,7 +1,7 @@
 # Manual Tests Template
 
 Copy this to a new issue on each release.
-The tests should run for OS X, Windows x64, Windwos ia32, and a Linux distro fr each release. 
+The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro fr each release. 
 
 ## About pages
 
