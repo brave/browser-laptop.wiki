@@ -13,7 +13,7 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro fr 
 
 ## Tab management
 
-1. [ ] Make sure that Command + Click (Control + Click on Windows) on a link opens a new tab but does NOT switch to it.
+1. [ ] Make sure that Command + Click (Control + Click on Windows, Control + Click on Ubuntu) on a link opens a new tab but does NOT switch to it.
 
 ## Site hacks
 
