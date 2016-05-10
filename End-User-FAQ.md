@@ -1,6 +1,6 @@
 # Frequently asked end user questions
 
-## How do I get passed the Installation has failed error for BraveSetup.exe?
+## How do I get past the Installation has failed error for BraveSetup.exe?
 
 This is usually because of running an x64 installer on a 32-bit computer. 
 
