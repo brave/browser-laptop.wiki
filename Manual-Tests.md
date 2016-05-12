@@ -15,13 +15,13 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro fr 
 
 1. [ ] Make sure that Command + Click (Control + Click on Windows, Control + Click on Ubuntu) on a link opens a new tab but does NOT switch to it.
 
-## Search on page
+## Find on page
 
 1. [ ] Ensure search box is shown with shortcut
-2. [ ] Test successful search
-3. [ ] Test forward and backward search navigation
-4. [ ] Test failed search shows 0 results
-5. [ ] Test match case search
+2. [ ] Test successful find
+3. [ ] Test forward and backward find navigation
+4. [ ] Test failed find shows 0 results
+5. [ ] Test match case find
 
 ## Site hacks
 
