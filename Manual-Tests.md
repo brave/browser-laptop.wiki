@@ -11,9 +11,11 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro fr 
 4. [ ] Test that about:preferences language change takes effect on re-start
 5. [ ] Test that about:passwords loads
 
-## Tab management
-
-1. [ ] Make sure that Command + Click (Control + Click on Windows, Control + Click on Ubuntu) on a link opens a new tab but does NOT switch to it.
+## Context menus
+1. [ ] Make sure context menu items in the URL bar work
+2. [ ] Make sure context menu items on content work with no selected text.
+3. [ ] Make sure context menu items on content work with selected text.
+4. [ ] Make sure context menu items on content work inside an editable control (input, textarea, or contenteditable).
 
 ## Find on page
 
@@ -47,13 +49,6 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro fr 
 4. [ ] Test that clicking a bookmark in the toolbar loads the bookmark.
 5. [ ] Test that clicking a bookmark in a bookmark toolbar folder loads the bookmark.
 
-## Session storage
-
-1. [ ] Temporarily move away your `~/Library/Application\ Support/Brave/session-store-1` and test that clean session storage works. (`%appdata%\Brave in Windows`, `./config/brave` in Ubuntu)
-2. [ ] Make sure that data from the last version appears in the new version OK.
-3. [ ] Test that windows and tabs restore when closed, including active tab.
-4. [ ] Move away your entire `~/Library/Application\ Support/Brave` folder (`%appdata%\Brave in Windows`, `./config/brave` in Ubuntu)
-
 ## Bravery settings
 
 1. [ ] Check that HTTPS Everywhere works by loading http://apple.com
@@ -61,10 +56,6 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro fr 
 3. [ ] Check that toggling to blocking and allow ads works as expected.
 4. [ ] Test that clicking through a cert error in badssl.com works.
 5. [ ] Test that Safe Browsing works (excellentmovies.net)
-
-## Per release specialty tests
-
-1. [ ] Test each item in release notes for the release that's going out.
 
 ## Content tests
 
@@ -74,6 +65,18 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro fr 
 4. [ ] Go to https://trac.torproject.org/projects/tor/login and make sure that the password can be saved. Make sure the saved password shows up in `about:passwords`.
 5. [ ] Open a github issue and type some misspellings, make sure they are underlined.
 6. [ ] Make sure that right clicking on a word with suggestions gives a suggestion and that clicking on the suggestion replaces the text.
+7. [ ] Make sure that Command + Click (Control + Click on Windows, Control + Click on Ubuntu) on a link opens a new tab but does NOT switch to it.
+
+## Per release specialty tests
+
+1. [ ] Test each item in release notes for the release that's going out.
+
+## Session storage
+
+1. [ ] Temporarily move away your `~/Library/Application\ Support/Brave/session-store-1` and test that clean session storage works. (`%appdata%\Brave in Windows`, `./config/brave` in Ubuntu)
+2. [ ] Make sure that data from the last version appears in the new version OK.
+3. [ ] Test that windows and tabs restore when closed, including active tab.
+4. [ ] Move away your entire `~/Library/Application\ Support/Brave` folder (`%appdata%\Brave in Windows`, `./config/brave` in Ubuntu)
 
 ## Update tests
 
