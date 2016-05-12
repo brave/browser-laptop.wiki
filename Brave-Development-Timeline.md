@@ -59,12 +59,12 @@ This phase adds more privacy features and will allow users to control/override b
 ### Major features in progress
 
 - [ ] Per-site Bravery settings on all platforms
-- [ ] Spell Check
+- [x] Spell Check
 - [ ] Error pages
 - [x] Password manager support (1Password complete, Dashlane to be released, MasterPassword and LastPass pending)
-- [ ] NoScript / Script Blocking
+- [x] NoScript / Script Blocking
 - [x] Remembering permissions prompts per site
-- [ ] Android - Activity Based Webview
+- [x] Android - Activity Based Webview
 - [ ] iOS - JS Popups and _blank target links
 - [ ] Crash reporting server
 - [x] More localization
