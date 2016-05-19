@@ -66,7 +66,7 @@ This phase adds more privacy features and will allow users to control/override b
 - [x] Remembering permissions prompts per site
 - [x] Android - Activity Based Webview
 - [ ] iOS - JS Popups and _blank target links
-- [ ] Crash reporting server
+- [x] Crash reporting server
 - [x] More localization
 - [ ] Alpha testing for Wallets & Payment System
 
