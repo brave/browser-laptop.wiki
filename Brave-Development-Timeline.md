@@ -58,7 +58,7 @@ This phase adds more privacy features and will allow users to control/override b
 
 ### Major features in progress
 
-- [x] Per-site Bravery settings
+- [x] Per-site Bravery settings on all platforms
 - [x] Spell Check
 - [x] Error pages
 - [x] Password manager support (1Password complete, Dashlane to be released, and LastPass pending)
@@ -68,7 +68,7 @@ This phase adds more privacy features and will allow users to control/override b
 - [ ] iOS - JS Popups and _blank target links
 - [x] Crash reporting server
 - [x] More localization
-- [ ] Alpha testing for Wallets & Payment System
+- [x] Alpha testing for Wallets & Payment System
 
 ### Releases
 | Dev channel | Beta channel | Stable channel |
