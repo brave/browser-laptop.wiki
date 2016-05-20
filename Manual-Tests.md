@@ -52,12 +52,14 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro fr 
 ## Bravery settings
 
 1. [ ] Check that HTTPS Everywhere works by loading http://www.apple.com
-2. [ ] Turn off HTTPS Everywhere per site setting and verify going to http://www.apple.com does not redirect.
-3. [ ] Turn HTTPS Everywehre back on, reload.  Turn off shields and make sure http://www.apple.com does not redirect.
-4. [ ] Check that ad replacement works on http://slashdot.org
-5. [ ] Check that toggling to blocking and allow ads works as expected.
-6. [ ] Test that clicking through a cert error in badssl.com works.
-7. [ ] Test that Safe Browsing works (excellentmovies.net)
+2. [ ] Turning HTTPS Everywhere off and shields off both disable the redirect to apple.com
+3. [ ] Check that ad replacement works on http://slashdot.org
+4. [ ] Check that toggling to blocking and allow ads works as expected.
+5. [ ] Test that clicking through a cert error in badssl.com works.
+6. [ ] Test that Safe Browsing works (excellentmovies.net)
+7. [ ] Turning Safe Browsing off and shields off both disable safe browsing for excellentmovies.net.
+8. [ ] Turn on script blocking and visit brianbondy.com, nothing should load. Allow and it from the script blocking UI in the URL bar and it should work.
+9. [ ] Test that about:preferences default Bravery settings take effect on pages with no site settings.
 
 ## Content tests
 
