@@ -65,7 +65,7 @@ This phase adds more privacy features and will allow users to control/override b
 - [x] NoScript / Script Blocking
 - [x] Remembering permissions prompts per site
 - [x] Android - Activity Based Webview
-- [ ] iOS - JS Popups and _blank target links
+- [x] iOS - JS Popups and _blank target links
 - [x] Crash reporting server
 - [x] More localization
 - [x] Alpha testing for Wallets & Payment System
@@ -93,7 +93,7 @@ This phase adds more privacy features and will allow users to control/override b
 - [ ] Build automation for releases and more update automation
 - [ ] Android - More browser features
 - [ ] iOS - Bookmarks management
-- [ ] iOS - Testing framework
+- [ ] iOS - Per-site bravery panel
 
 ### Releases
 | Dev channel | Beta channel | Stable channel |
