@@ -7,6 +7,7 @@ https://www.chromium.org/developers/design-documents/threading
 
 Navigation process and events
 https://docs.google.com/document/d/1cSW8fpJIUnibQKU8TMwLE5VxYZPh4u4LNu_wtkok8UE/edit?pref=2&pli=1#heading=h.taa727vzkoc1
+https://chromium.googlesource.com/chromium/src/+/master/content/public/browser/web_contents_observer.h
 
 Processes and navigation
 https://www.chromium.org/developers/design-documents/site-isolation
