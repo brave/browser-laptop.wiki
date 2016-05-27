@@ -4,7 +4,7 @@ Brave includes best-effort defense against [browser fingerprinting](https://www.
 
 Because most browser fingerprinting defense requires disabling web features that are required for many sites to work properly, it is implemented as off-by-default for now (can be turned on in `about:preferences` globally, or on a per-site basis in the Bravery panel). We will consider turning it on-by-default when we have fingerprinting detection heuristics with a sufficiently-low false positive rate.
 
-## Fingerprinting vectors blocked in "Fingerprinting Protection Mode"
+## Fingerprinting methods blocked in Fingerprinting Protection Mode
 
 * [Canvas fingerprinting](https://www.browserleaks.com/canvas)
 * [WebGL fingerprinting](https://amiunique.org/faq)
