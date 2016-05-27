@@ -1,0 +1,20 @@
+## Intro
+
+Brave includes best-effort defense against [browser fingerprinting](https://www.torproject.org/projects/torbrowser/design/#fingerprinting-linkability). Broadly speaking, browser fingerprinting is the detection of browser and operating system features that differ between users for the purpose of invisibly (and non-consensually) identifying them and tracking them across the web. Although fingerprinting attacks will always be possible, it is worthwhile for us to make these attacks as slow / costly / difficult as possible.
+
+Because most browser fingerprinting defense requires disabling web features that are required for many sites to work properly, it is implemented as off-by-default for now (can be turned on in `about:preferences` globally, or on a per-site basis in the Bravery panel). We will consider turning it on-by-default when we have fingerprinting detection heuristics with a sufficiently-low false positive rate.
+
+## Fingerprinting vectors blocked in "Fingerprinting Protection Mode"
+
+* [Canvas fingerprinting](https://www.browserleaks.com/canvas)
+* [WebGL fingerprinting](https://amiunique.org/faq)
+* [AudioContext fingerprinting](https://audiofingerprint.openwpm.com/) 
+
+## TODO
+
+* [https://github.com/brave/browser-laptop/issues/260](WebRTC IP leakage)
+
+## Further reading
+* [W3C note in progress on browser fingerprinting](https://w3c.github.io/fingerprinting-guidance/)
+* [Chromium security page on client-identification mechanisms](https://sites.google.com/a/chromium.org/dev/Home/chromium-security/client-identification-mechanisms)
+* [Recent study on fingerprinting methods observed in the wild](http://randomwalker.info/publications/OpenWPM_1_million_site_tracking_measurement.pdf)
