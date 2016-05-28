@@ -47,12 +47,9 @@ To set it up please follow these steps:
 2. Go to the `Security` tab
 3. Check on `Use 1Password (requires 1Password Application)`
 
-For now until 1Password verifies signatures on the release channel for Brave, you'll need to disable the `verify signatures` option in 1Password.  Currently it is enabled on the Beta channel for OS X only.
+1Password for Windows does not (yet) recognize the code signature for Brave, and until such time as it does you will need to disable the signature check on Windows with: `Help -> Advanced -> Verify web browser code signature`
 
-You can disable signature checks:
-
-on OS X with: `Preferences -> Advanced -> Verify Browser Signatures`  
-on Windows with: `Help -> Advanced -> Verify web browser code signature`
+1Password for OS X does recognize Brave's signature, and so the code signature verification can remain enabled on the Mac.
 
 ## What are the system requirements?
 
@@ -71,4 +68,3 @@ Brave takes a more active approach and forcefully blocks trackers.  This puts th
 Flash support is coming to a whitelist of sites and is being [tracked here](https://github.com/brave/browser-laptop/issues/1093).
 
 Flash support is not desirable in general because it's not an open technology and is slowly dying off.  It frequently has security problems and causes stability problems in other browsers. 
-
