@@ -21,6 +21,8 @@
 
 * [Line Webtoon (Comics)](http://www.webtoon.com/) (Non video Flash)
 
+* [Radio-Canada](http://ici.radio-canada.ca/) (Non video Flash)
+
 ## Silverlight
 
 * [Netflix](https://www.netflix.com/)
