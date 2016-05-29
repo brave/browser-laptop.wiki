@@ -14,6 +14,8 @@ Because most browser fingerprinting defense requires disabling web features that
 
 * [WebRTC IP leakage](https://github.com/brave/browser-laptop/issues/260)
 * [Battery Status fingerprinting](https://github.com/brave/browser-laptop/issues/1885)
+* [Double-key HSTS/HPKP](https://trac.torproject.org/projects/tor/ticket/6458) (and cookies/localstorage)?
+* Decrease JS timer resolution
 
 ## Further reading
 * [W3C note in progress on browser fingerprinting](https://w3c.github.io/fingerprinting-guidance/)
