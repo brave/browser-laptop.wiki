@@ -12,7 +12,7 @@ Because most browser fingerprinting defense requires disabling web features that
 
 ## TODO
 
-* [https://github.com/brave/browser-laptop/issues/260](WebRTC IP leakage)
+* [WebRTC IP leakage](https://github.com/brave/browser-laptop/issues/260)
 
 ## Further reading
 * [W3C note in progress on browser fingerprinting](https://w3c.github.io/fingerprinting-guidance/)
