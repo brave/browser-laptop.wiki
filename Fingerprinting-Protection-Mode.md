@@ -16,6 +16,7 @@ Because most browser fingerprinting defense requires disabling web features that
 * [Battery Status fingerprinting](https://github.com/brave/browser-laptop/issues/1885)
 * [Double-key HSTS/HPKP](https://trac.torproject.org/projects/tor/ticket/6458) (and cookies/localstorage)?
 * Decrease JS timer resolution
+* Differentiate between 3rd party and 1st party fingerprinting vectors. (We can be less strict about blocking 1st party fingerprinting for people who have 1st party cookies enabled anyway.)
 
 ## Further reading
 * [W3C note in progress on browser fingerprinting](https://w3c.github.io/fingerprinting-guidance/)
