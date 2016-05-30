@@ -77,3 +77,7 @@ A session tab represents an entirely new user to the visited web-site. We mainta
 
 On OS X you can do this from System Preferences -> General -> Default web browser.
 On Windows you can set the default browser from within Control Panel. On Windows 7 this is located at: `Control Panel\Programs\Default Programs\Set Default Programs`
+
+## Do you have developer tools?
+
+Yes the same as Chrome's developer tools. They are accessible via the menu: `View -> Toggle Developer Tools menu` (if you're on Windows hit Alt to show the menu).
