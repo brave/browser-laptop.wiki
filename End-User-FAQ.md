@@ -85,3 +85,10 @@ Yes the same as Chrome's developer tools. They are accessible via the menu: `Vie
 ## Where are the developer tools?
 
 The developer tools may be accessed via the View menu or through the CMD+ALT+i and CMD+ALT+j shortcut keys.
+
+## Can I have Brave in my language?
+
+Yes, please ensure the language is added here:
+https://www.transifex.com/brave/brave-laptop/
+
+You can request additional languages there as well.  
