@@ -68,3 +68,9 @@ Brave takes a more active approach and forcefully blocks trackers.  This puts th
 Flash support is coming to a whitelist of sites and is being [tracked here](https://github.com/brave/browser-laptop/issues/1093).
 
 Flash support is not desirable in general because it's not an open technology and is slowly dying off.  It frequently has security problems and causes stability problems in other browsers. 
+
+
+## How do I make Brave my default browser?
+
+On OS X you can do this from System Preferences -> General -> Default web browser.
+On Windows you can set the default browser from within Control Panel.
