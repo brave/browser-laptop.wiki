@@ -69,6 +69,9 @@ Flash support is coming to a whitelist of sites and is being [tracked here](http
 
 Flash support is not desirable in general because it's not an open technology and is slowly dying off.  It frequently has security problems and causes stability problems in other browsers. 
 
+## Sessions tab
+
+A session tab represents an entirely new user to the visited web-site. We maintain a specific set of cookies and internals for that tab separate from the rest of the opened tabs.
 
 ## How do I make Brave my default browser?
 
