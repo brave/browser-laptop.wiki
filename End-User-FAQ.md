@@ -81,3 +81,7 @@ On Windows you can set the default browser from within Control Panel. On Windows
 ## Do you have developer tools?
 
 Yes the same as Chrome's developer tools. They are accessible via the menu: `View -> Toggle Developer Tools menu` (if you're on Windows hit Alt to show the menu).
+
+## Where are the developer tools?
+
+The developer tools may be accessed via the View menu or through the CMD+ALT+i and CMD+ALT+j shortcut keys.
