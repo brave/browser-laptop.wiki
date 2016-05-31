@@ -100,3 +100,11 @@ Yes we have instructions for setting up in Linux here:
 https://github.com/brave/browser-laptop/blob/master/docs/linuxInstall.md
 
 We currently only build for x64 Linux distros though.
+
+## How do I turn on Browser Fingerprinting Protection and make sure that it's working?
+
+To enable [Fingerprinting Protection](https://github.com/brave/browser-laptop/wiki/Fingerprinting-Protection-Mode) globally, go to `about:preferences#privacy` and check the `Block HTML canvas, WebGL, and AudioContext fingerprinting` option. To enable it for a given site, click the Brave icon in the upper right-hand corner of the browser and switch on `Fingerprinting Protection`.
+
+To check that canvas and webgl fingerprinting protection is working, you can test yourself at https://panopticlick.eff.org/. The canvas hash value should be `891f3debe00dbd3d1f0457a70d2f5213` and the webgl hash should be undetermined. The test will probably report that your browser is unique, but this happens a lot for all browsers and is not necessarily indicative of fingerprinting in the wild since it is limited by Panopticlick's sample size.
+
+To check that audiocontext fingerprinting protection is working, try https://audiofingerprint.openwpm.com/. The fingerprint values should be blank or all 0's.
