@@ -76,7 +76,7 @@ A session tab represents an entirely new user to the visited web-site. We mainta
 ## How do I make Brave my default browser?
 
 On OS X you can do this from System Preferences -> General -> Default web browser.
-On Windows you can set the default browser from within Control Panel. On Windows 7 this is located at: `Control Panel\Programs\Default Programs\Set Default Programs`
+On Windows you can set the default browser from within Control Panel. On Windows 7 this is located at: `Control Panel\Programs\Default Programs\Set Default Programs`.  On Windows 10 there is an option in Default apps in control panel and you can search for it in the start bar.
 
 ## Do you have developer tools?
 
