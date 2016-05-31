@@ -8,7 +8,11 @@ Because most browser fingerprinting defense requires disabling web features that
 
 * [Canvas fingerprinting](https://www.browserleaks.com/canvas)
 * [WebGL fingerprinting](https://amiunique.org/faq)
-* [AudioContext fingerprinting](https://audiofingerprint.openwpm.com/) 
+* [AudioContext fingerprinting](https://audiofingerprint.openwpm.com/)
+
+## How to check that it's working
+
+See https://github.com/brave/browser-laptop/wiki/End-User-FAQ#how-do-i-turn-on-browser-fingerprinting-protection-and-make-sure-that-its-working.
 
 ## TODO
 
