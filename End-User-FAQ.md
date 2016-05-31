@@ -92,3 +92,11 @@ Yes, please ensure the language is added here:
 https://www.transifex.com/brave/brave-laptop/
 
 You can request additional languages there as well.  
+
+
+## Do you support Linux?
+
+Yes we have instructions for setting up in Linux here:
+https://github.com/brave/browser-laptop/blob/master/docs/linuxInstall.md
+
+We currently only build for x64 Linux distros though.
