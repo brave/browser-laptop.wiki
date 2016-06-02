@@ -3,6 +3,10 @@
 Copy this to a new issue on each release.
 The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro fr each release. 
 
+## Installer
+
+1. [ ] Check that installer is close to the size of last release.
+
 ## About pages
 
 1. [ ] Test that about:bookmarks loads bookmarks
