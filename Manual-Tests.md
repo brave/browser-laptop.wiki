@@ -36,7 +36,7 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro fr 
 ## Fullscreen
 
 1. [ ] Test that entering full screen window works View -> Toggle Full Screen. And exit back (Not Esc).
-2. [ ] Test that entering HTML5 full screen works. And Esc to go back.
+2. [ ] Test that entering HTML5 full screen works. And Esc to go back. (youtube.com)
 
 ## Tabs and Pinning
 
