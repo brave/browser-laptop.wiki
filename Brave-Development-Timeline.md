@@ -88,6 +88,7 @@ This phase adds more privacy features and will allow users to control/override b
 - [ ] New codecs layer
 - [ ] Flash whitelist
 - [ ] Form Autofill
+- [ ] More fingerprinting protection / blocking 3rd party storage
 - [ ] Iterate on preferences
 - [ ] Iterate on bookmarks management
 - [ ] Build automation for releases and more update automation
