@@ -108,3 +108,16 @@ To enable [Fingerprinting Protection](https://github.com/brave/browser-laptop/wi
 To check that canvas and webgl fingerprinting protection is working, you can test yourself at https://panopticlick.eff.org/. The canvas hash value should be `891f3debe00dbd3d1f0457a70d2f5213` and the webgl hash should be undetermined. The test will probably report that your browser is unique, but this happens a lot for all browsers and is not necessarily indicative of fingerprinting in the wild since it is limited by Panopticlick's sample size.
 
 To check that audiocontext fingerprinting protection is working, try https://audiofingerprint.openwpm.com/. The fingerprint values should be blank or all 0's.
+
+
+## Updates are available but applying them doesn't work on OS X
+
+This seems to be a problem that can happen very infrequently with Squirrel updater with permissions.
+
+1. Reboot (This is important because Squirrel will continually try to start a service and recreate a directory otherwise).
+2. Remove this directory `~/Library/Application\ Support/com.electron.brave.ShipIt/`
+3. Start Brave and update.
+
+It should work now.
+
+Open a terminal ~/Library/Application\ Support/com.electron.brave.ShipIt/
