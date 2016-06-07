@@ -23,3 +23,7 @@ Some sites like Pandora will auto-redirect the user to the Flash installer page 
 ### 4. Handle Non-visible Flash objects
 
 Some sites use invisible or very-small Flash objects, ex: for copying to clipboard or audio. In this case, it is not practical to show a placeholder. We can either ignore these for now until there are sufficient support complaints or we can show a notification bar to allow all Flash on the site when there is at least 1 non-visible Flash object on the page.
+
+### 5. Removing entries from the Flash whitelist
+
+If someone wants to un-whitelist sites before the 1-week expiration period, they can do so via the Site Exceptions dialog in `about:preferences#privacy`. Removing an entry from the list will remove Flash permissions for *all* source origins on the site.
