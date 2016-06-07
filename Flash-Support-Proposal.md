@@ -14,7 +14,7 @@ All Flash content is click-to-play by default.
 
 Visible Flash object elements above a certain size are replaced with a CtP placeholder in the DOM. When the placeholder is right-clicked, the user can choose either 'Allow this time' (allows Flash from the object's origin to run until the tab is closed or navigated to a different top-level origin) or 'Allow for 1 week' (allows Flash from the object's origin to run on the top-level origin for 1 week). 
 
-If the user allows flash by CtP on a Flash object element, then all Flash objects from the same origin on the page are also whitelisted. Flash from other sources is still blocked. Ex: if someone visits www.yahoo.com and right clicks to allow a Flash object loaded from video-cdn.com, then a Flash ad on the page from ads.yahoo.com is still blocked but another video on www.yahoo.com from video-cdn.com will automatically be playable. The placeholder text would be something like, "Do you want to allow Flash from video-cdn.com to run on yahoo.com?".
+If the user allows flash by CtP on a Flash object element, then all Flash objects from the same origin on the page are also whitelisted. Flash from other sources is still blocked. Ex: if someone visits www.yahoo.com and right clicks to allow a Flash object loaded from video-cdn.com, then a Flash ad on the page from ads.yahoo.com is still blocked but another video on www.yahoo.com from video-cdn.com will automatically be playable. The placeholder text would be something like, `Right-click to allow Flash from video-cdn.com to run on yahoo.com.`.
 
 ### 3. Handle Flash installer redirects
 
