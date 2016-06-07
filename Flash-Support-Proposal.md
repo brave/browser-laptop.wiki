@@ -4,11 +4,11 @@ Like [Chrome](https://groups.google.com/a/chromium.org/forum/#!topic/chromium-de
 
 ## Proposal
 
-### Pretend Flash isn't installed in order to trigger HTML5 fallback.
+### 1. Pretend Flash isn't installed in order to trigger HTML5 fallback.
 
-Like Chrome, we will stub `navigator.plugins[]` and `navigator.mimeTypes[]` to pretend that Flash isn't installed even if it is, so that the site loads any available HTML5 fallback.
+Like Chrome, we will stub `navigator.plugins[]` and `navigator.mimeTypes[]` to pretend that Flash isn't installed so the site loads any available HTML5 fallback.
 
-### Click to play
+### 2. Click to play
 
 All Flash content is click-to-play by default.
 
@@ -16,10 +16,10 @@ Visible Flash object elements above a certain size are replaced with a CtP place
 
 If the user allows flash by CtP on a Flash object element, then all Flash objects from the same origin on the page are also whitelisted. Flash from other sources is still blocked. Ex: if someone visits www.yahoo.com and right clicks to allow a Flash object loaded from video-cdn.com, then a Flash ad on the page from ads.yahoo.com is still blocked but another video on www.yahoo.com from video-cdn.com will automatically be playable.
 
-### Flash installer redirects
+### 3. Handle Flash installer redirects
 
 Some sites like Pandora will auto-redirect the user to the Flash installer page once they detect that Flash isn't installed, ex: via `'flash' in navigator.plugins`. For users who already have Flash installed, we can intercept the request to `get.adobe.com/flashplayer` and instead show a notification bar asking the user for permission to run Flash on Site X. Clicking `Allow {this time, for one week}` from the notification bar will whitelist *all* Flash on the site. 
 
-### Non-visible Flash objects
+### 4. Handle Non-visible Flash objects
 
 Some sites use invisible or very-small Flash objects, ex: for copying to clipboard or audio. In this case, it is not practical to show a placeholder. We can either ignore these for now until there are sufficient support complaints or we can show a notification bar to allow all Flash on the site when there is at least 1 non-visible Flash object on the page.
