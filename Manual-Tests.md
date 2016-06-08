@@ -6,6 +6,8 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro fr 
 ## Installer
 
 1. [ ] Check that installer is close to the size of last release.
+2. [ ] If OS Run `spctl --assess --verbose /Applications/Brave.app/` and make sure it returns `accepted`.
+3. [ ] If Windows right click on the installer exe and go to Properies, go to the Digital Signatures tab and double click on the signature.  Make sure it says "The digital signature is OK" in the popup window.
 
 ## About pages
 
