@@ -76,6 +76,7 @@ A session tab represents an entirely new user to the visited web-site. We mainta
 ## Pinned tabs
 
 Pinned tabs are a handy way to keep your favorite sites one click away. When pinned, they become unclose-able and shift over to the left side of your tabs. What makes this unique is that any links that you follow in that tab will ONLY be opened in a new tab if the domain is different (than the one you have pinned).
+
 ![example of pinned tabs](https://media.clifton.io/2016-06-10-pinned-tabs.png)
 
 ## How do I make Brave my default browser?
