@@ -73,6 +73,11 @@ Flash support is not desirable in general because it's not an open technology an
 
 A session tab represents an entirely new user to the visited web-site. We maintain a specific set of cookies and internals for that tab separate from the rest of the opened tabs.
 
+## Pinned tabs
+
+Pinned tabs are a handy way to keep your favorite sites one click away. When pinned, they become unclose-able and shift over to the left side of your tabs. What makes this unique is that any links followed will open in a new tab if the domain is different than the one pinned.
+![example of pinned tabs](https://media.clifton.io/2016-06-10-pinned-tabs.png)
+
 ## How do I make Brave my default browser?
 
 On OS X you can do this from System Preferences -> General -> Default web browser.
