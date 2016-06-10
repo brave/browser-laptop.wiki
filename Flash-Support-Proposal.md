@@ -12,13 +12,13 @@ Like Chrome, we will stub `navigator.plugins[]` and `navigator.mimeTypes[]` to p
 
 All Flash content is click-to-play by default.
 
-Visible Flash object elements above a certain size are replaced with a CtP placeholder in the DOM. When the placeholder is right-clicked, the user can choose either 'Allow this time' (allows Flash from the object's origin to run until the tab is closed or navigated to a different top-level origin) or 'Allow for 1 week' (allows Flash from the object's origin to run on the top-level origin for 1 week). 
+Visible Flash object elements above a certain size are replaced with a CtP placeholder in the DOM. When the placeholder is right-clicked, the user can choose either 'Allow this time' (allows Flash from the object's origin to run until the tab is closed or navigated to a different top-level origin) or 'Allow persistently' (allows Flash from the object's origin to run on the top-level origin every time - however, if you don't visit the top-level origin for at least a week, the permission expires and is reset).
 
 If the user allows flash by CtP on a Flash object element, then all Flash objects from the same origin on the page are also whitelisted. Flash from other sources is still blocked. Ex: if someone visits www.yahoo.com and right clicks to allow a Flash object loaded from video-cdn.com, then a Flash ad on the page from ads.yahoo.com is still blocked but another video on www.yahoo.com from video-cdn.com will automatically be playable. The placeholder text would be something like, `Right-click to allow Flash from video-cdn.com to run on yahoo.com.`.
 
 ### 3. Handle Flash installer redirects
 
-Some sites like Pandora will auto-redirect the user to the Flash installer page once they detect that Flash isn't installed, ex: via `'flash' in navigator.plugins`. For users who already have Flash installed, we can intercept the request to `get.adobe.com/flashplayer` and instead show a notification bar asking the user for permission to run Flash on Site X. Clicking `Allow {this time, for one week}` from the notification bar will whitelist *all* Flash on the site. 
+Some sites like Pandora will auto-redirect the user to the Flash installer page once they detect that Flash isn't installed, ex: via `'flash' in navigator.plugins`. For users who already have Flash installed, we can intercept the request to `get.adobe.com/flashplayer` and instead show a notification bar asking the user for permission to run Flash on Site X. Clicking `Allow` from the notification bar will whitelist *all* Flash on the site. 
 
 ### 4. Handle Non-visible Flash objects
 
