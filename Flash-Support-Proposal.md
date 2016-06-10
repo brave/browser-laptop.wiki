@@ -27,3 +27,7 @@ Some sites use invisible or very-small Flash objects, ex: for copying to clipboa
 ### 5. Removing entries from the Flash whitelist
 
 If someone wants to un-whitelist sites before the 1-week expiration period, they can do so via the Site Exceptions dialog in `about:preferences#privacy`. Removing an entry from the list will remove Flash permissions for *all* source origins on the site.
+
+### 6. Have an about:preferences option to disable Flash entirely
+
+There should be an option in `about:preferences#security` to disable Flash integration entirely (so `flash.init()` will not be called). Maybe this should be the default.
