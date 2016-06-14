@@ -84,17 +84,17 @@ This phase adds more privacy features and will allow users to control/override b
 - [ ] Import from other browsers
 - [ ] More compatibility with chrome extensions
 - [ ] HTML cosmetic filters
-- [ ] Proxy settings
+- [x] Proxy settings (Use system proxy)
 - [ ] New codecs layer
-- [ ] Flash whitelist
+- [x] Flash whitelist
 - [ ] Form Autofill
 - [ ] More fingerprinting protection / blocking 3rd party storage
-- [ ] Iterate on preferences
+- [x] Iterate on preferences
 - [ ] Iterate on bookmarks management
 - [ ] Build automation for releases and more update automation
 - [ ] Android - More browser features
 - [ ] iOS - Bookmarks management
-- [ ] iOS - Per-site bravery panel
+- [x] iOS - Per-site bravery panel
 
 ### Releases
 | Dev channel | Beta channel | Stable channel |
