@@ -1,6 +1,6 @@
 ## Goals
 
-Like [Chrome plans to](https://groups.google.com/a/chromium.org/forum/#!topic/chromium-dev/0wWoRRhTA_E%5B1-25%5D), our goal is to help move the web platform towards HTML5 instead of Flash as fast as possible. We tried not supporting Flash, but it turns out a lot of popular sites [don't work](https://github.com/brave/browser-laptop/wiki/Flash-and-Other-Non-Supported-Plugin-Sites-(Video-and-Non-Video)). In Brave 0.11, Flash content will be supported but only in click-to-play (CtP) mode.
+Like [Chrome](https://groups.google.com/a/chromium.org/forum/#!topic/chromium-dev/0wWoRRhTA_E%5B1-25%5D), our goal is to help move the web platform towards HTML5 instead of Flash as fast as possible. We tried not supporting Flash, but it turns out a lot of popular sites [don't work](https://github.com/brave/browser-laptop/wiki/Flash-and-Other-Non-Supported-Plugin-Sites-(Video-and-Non-Video)). In Brave 0.11, Flash content will be supported but only in click-to-play (CtP) mode.
 
 ## Proposal
 
