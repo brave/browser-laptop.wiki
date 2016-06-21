@@ -6,7 +6,7 @@ Like [Chrome](https://groups.google.com/a/chromium.org/forum/#!topic/chromium-de
 
 ### 1. Pretend Flash isn't installed in order to trigger HTML5 fallback.
 
-Like Chrome, we will stub `navigator.plugins[]` and `navigator.mimeTypes[]` to pretend that Flash isn't installed so the site loads any available HTML5 fallback.
+Like Chrome plans to do, we will stub `navigator.plugins[]` and `navigator.mimeTypes[]` to pretend that Flash isn't installed so the site loads any available HTML5 fallback.
 
 ### 2. Click to play
 
