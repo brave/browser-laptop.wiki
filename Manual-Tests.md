@@ -78,6 +78,9 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro fr 
 7. [ ] Turning Safe Browsing off and shields off both disable safe browsing for excellentmovies.net.
 8. [ ] Visit brianbondy.com and then turn on script blocking, nothing should load. Allow it from the script blocking UI in the URL bar and it should work.
 9. [ ] Test that about:preferences default Bravery settings take effect on pages with no site settings.
+10. [ ] Test that turning on fingerprinting protection in about:preferences blocks fingerprint at http://browserleaks.com/canvas. Test that turning it off in the Bravery menu shows the fingerprint again.
+11. [ ] Test that 3rd party storage results are blank at https://jsfiddle.net/7ke9r14a/7/ when 3rd party cookies are blocked.
+12. [ ] Test that audio fingerprint is blocked at https://audiofingerprint.openwpm.com/ when fingerprinting protection is on.
 
 ## Content tests
 
@@ -89,6 +92,9 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro fr 
 6. [ ] Make sure that right clicking on a word with suggestions gives a suggestion and that clicking on the suggestion replaces the text.
 7. [ ] Make sure that Command + Click (Control + Click on Windows, Control + Click on Ubuntu) on a link opens a new tab but does NOT switch to it.  Click on it and make sure it is already loaded.
 8. [ ] Make sure that clicking links from gmail or inbox.google.com works.
+
+# Flash tests
+1. Turn on Flash in about:preferences#security. Test that clicking on 'Install Flash' banner on myspace.com shows a notification to allow Flash and that the banner disappears when 'Allow' is clicked.
 
 ## Per release specialty tests
 
