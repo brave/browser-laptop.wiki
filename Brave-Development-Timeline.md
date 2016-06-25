@@ -81,19 +81,14 @@ This phase adds more privacy features and will allow users to control/override b
 
 ### Major features in progress
 
-- [ ] Import from other browsers
-- [ ] More compatibility with chrome extensions
-- [ ] HTML cosmetic filters
+- [ ] LastPass
 - [x] Proxy settings (Use system proxy)
-- [ ] New codecs layer
 - [x] Flash whitelist
-- [ ] Form Autofill
-- [ ] More fingerprinting protection / blocking 3rd party storage
+- [x] More fingerprinting protection / blocking 3rd party storage
 - [x] Iterate on preferences
+- [x] Autocomplete and new suggestions UX
 - [ ] Iterate on bookmarks management
-- [ ] Build automation for releases and more update automation
-- [ ] Android - More browser features
-- [ ] iOS - Bookmarks management
+- [x] Android - Initial prototype for Chromium based browser
 - [x] iOS - Per-site bravery panel
 
 ### Releases
@@ -109,10 +104,13 @@ This phase adds more privacy features and will allow users to control/override b
 
 - [ ] Draft spec for sync
 - [ ] New tab page
-- [ ] Accessibility
+- [ ] Form Autofill
+- [ ] HTML cosmetic filters
 - [ ] History Management
 - [ ] Android - Tab based UI
 - [ ] Android - Testing framework
+- [ ] Import from other browsers
+- [ ] iOS - Bookmarks management
 - [ ] iOS - HTTP Basic Auth and other major parity features
 - [ ] Multi channel for more stability on release and beta but slower updates
 
@@ -132,6 +130,7 @@ Schedule defined but functionality is still TBD based on user feedback.
 
 ### Major features in progress
 
+- [ ] Accessibility
 - TBD
 
 ### Releases
