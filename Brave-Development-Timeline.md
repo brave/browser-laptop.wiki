@@ -81,13 +81,13 @@ This phase adds more privacy features and will allow users to control/override b
 
 ### Major features in progress
 
-- [ ] LastPass
+- [x] LastPass
 - [x] Proxy settings (Use system proxy)
 - [x] Flash whitelist
 - [x] More fingerprinting protection / blocking 3rd party storage
 - [x] Iterate on preferences
 - [x] Autocomplete and new suggestions UX
-- [ ] Iterate on bookmarks management
+- [x] Iterate on bookmarks management
 - [x] Android - Initial prototype for Chromium based browser
 - [x] iOS - Per-site bravery panel
 
