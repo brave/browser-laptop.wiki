@@ -9,7 +9,7 @@ Because most browser fingerprinting defense requires disabling web features that
 * [Canvas fingerprinting](https://www.browserleaks.com/canvas)
 * [WebGL fingerprinting](https://amiunique.org/faq)
 * [AudioContext fingerprinting](https://audiofingerprint.openwpm.com/)
-* [WebRTC IP leakage](https://github.com/brave/browser-laptop/issues/260) (not yet reported in the panel; see #2337)
+* [WebRTC IP leakage](https://github.com/brave/browser-laptop/issues/260)
 
 ## How to check that it's working
 
