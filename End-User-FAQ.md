@@ -122,6 +122,8 @@ To check that canvas and webgl fingerprinting protection is working, you can tes
 
 To check that audiocontext fingerprinting protection is working, try https://audiofingerprint.openwpm.com/. The fingerprint values should be blank or all 0's.
 
+To check that webrtc fingerprinting protection is working, try https://diafygi.github.io/webrtc-ips/.
+
 
 ## Updates are available but applying them doesn't work on OS X
 
