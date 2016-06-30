@@ -89,7 +89,9 @@ This phase adds more privacy features and will allow users to control/override b
 - [x] Autocomplete and new suggestions UX
 - [x] Iterate on bookmarks management
 - [x] Android - Initial prototype for Chromium based browser
-- [x] iOS - Per-site bravery panel
+- [x] iOS - Per-site bravery panel with noscript and Fingerprinting Protection
+- [x] iOS - Tabs bar
+
 
 ### Releases
 | Dev channel | Beta channel | Stable channel |
