@@ -33,6 +33,8 @@ When building with any other shell (which uses Visual C++ to compile dependencie
 
 If you've installed multiple versions of Visual Studio, you may also run into issues where the build process in node-gyp uses an older version of MSBuild (ex: VS2013) but passes parameters for the new version (ex: VS2015), causing an error. To resolve that issue, please see the workaround documented in https://github.com/nodejs/node-gyp/issues/679#issuecomment-211117703.
 
+With newer versions of node-gyp and Visual Studio 2015 update 3, you might run into an error like `error C2373: '__pfnDliNotifyHook2': redefinition; different type modifiers`. You can try running `npm install -g node-gyp@3.4.0` and also following the work-around [detailed in the answer here](https://stackoverflow.com/questions/38149603/npm-install-fails-with-error-c2373-with-vs2015-update-3). 
+
 # Running issues
 
 Since brave has a client and server section, it is necessary to ensure that the two communicate on an unused port. Brave uses port 8080 to communicate between its client and server sides by default. If you are using port 8080 for something else (e.g. a web proxy) then you can set the environment variable `BRAVE_PORT` to make it use a different one.
