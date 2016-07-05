@@ -8,7 +8,7 @@ Like [Chrome](https://groups.google.com/a/chromium.org/forum/#!topic/chromium-de
 
 Like Chrome plans to do, we will stub `navigator.plugins[]` and `navigator.mimeTypes[]` to pretend that Flash isn't installed so the site loads any available HTML5 fallback.
 
-### 2. Click to play (IN REVIEW)
+### 2. Click to play (MERGED)
 
 All Flash content is click-to-play by default.
 
@@ -20,11 +20,11 @@ In the future we may allow Flash to be whitelisted on a per-object or a per-reso
 
 Some sites like Pandora will auto-redirect the user to the Flash installer page once they detect that Flash isn't installed, ex: via `'flash' in navigator.plugins`. For users who already have Flash installed, we can intercept the request to `get.adobe.com/flashplayer` and instead show a notification bar asking the user for permission to run Flash on Site X. Clicking `Allow` from the notification bar will whitelist all Flash on the site. 
 
-### 4. Handle Non-visible Flash objects
+### 4. Handle Non-visible Flash objects (NEEDS SPEC)
 
 Some sites use invisible or very-small Flash objects, ex: for copying to clipboard or audio. In this case, it is not practical to show a placeholder. We can either ignore these for now until there are sufficient support complaints or we can show a notification bar to allow all Flash on the site when there is at least 1 non-visible Flash object on the page.
 
-### 5. Removing entries from the Flash whitelist (IN REVIEW)
+### 5. Removing entries from the Flash whitelist (MERGED)
 
 If someone wants to un-whitelist sites before the 1-week expiration period, they can do so via the Site Exceptions dialog in `about:preferences#security`. 
 
