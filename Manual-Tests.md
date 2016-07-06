@@ -78,9 +78,10 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro for
 7. [ ] Turning Safe Browsing off and shields off both disable safe browsing for excellentmovies.net.
 8. [ ] Visit brianbondy.com and then turn on script blocking, nothing should load. Allow it from the script blocking UI in the URL bar and it should work.
 9. [ ] Test that about:preferences default Bravery settings take effect on pages with no site settings.
-10. [ ] Test that turning on fingerprinting protection in about:preferences blocks fingerprint at http://browserleaks.com/canvas. Test that turning it off in the Bravery menu shows the fingerprint again.
+10. [ ] Test that turning on fingerprinting protection in about:preferences shows 3 fingerprints blocked at https://jsfiddle.net/bkf50r8v/11/. Test that turning it off in the Bravery menu shows 0 fingerprints blocked.
 11. [ ] Test that 3rd party storage results are blank at https://jsfiddle.net/7ke9r14a/7/ when 3rd party cookies are blocked.
 12. [ ] Test that audio fingerprint is blocked at https://audiofingerprint.openwpm.com/ when fingerprinting protection is on.
+
 
 ## Content tests
 
