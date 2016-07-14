@@ -94,6 +94,7 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro for
 7. [ ] Make sure that Command + Click (Control + Click on Windows, Control + Click on Ubuntu) on a link opens a new tab but does NOT switch to it.  Click on it and make sure it is already loaded.
 8. [ ] Make sure that clicking links from gmail or inbox.google.com works.
 9. [ ] Test that PDF is loaded at http://www.orimi.com/pdf-test.pdf
+10. [ ] Go to http://samy.pl/evercookie/ and set an evercookie. Check that going to prefs, clearing site data and cache, and going back to the Evercookie site does not remember the old evercookie value.
 
 # Flash tests
 1. [ ] Turn on Flash in about:preferences#security. Test that clicking on 'Install Flash' banner on myspace.com shows a notification to allow Flash and that the banner disappears when 'Allow' is clicked.
