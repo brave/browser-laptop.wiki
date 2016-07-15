@@ -99,6 +99,7 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro for
 
 # Flash tests
 1. [ ] Turn on Flash in about:preferences#security. Test that clicking on 'Install Flash' banner on myspace.com shows a notification to allow Flash and that the banner disappears when 'Allow' is clicked.
+2. [ ] Test that flash placeholder appears on http://www.y8.com/games/superfighters
 
 ## Per release specialty tests
 
