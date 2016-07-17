@@ -1,8 +1,31 @@
 # Frequently asked end user questions
 
+
+<!-- toc orderedList:0 -->
+
+- [Frequently asked end user questions](#frequently-asked-end-user-questions)
+	- [How do I get past the Installation has failed error for BraveSetup.exe?](#how-do-i-get-past-the-installation-has-failed-error-for-bravesetupexe)
+	- [How do I use Dashlane?](#how-do-i-use-dashlane)
+	- [How do I use 1Password?](#how-do-i-use-1password)
+	- [What are the system requirements?](#what-are-the-system-requirements)
+	- [Why is the Do Not Track header checkbox off by default?](#why-is-the-do-not-track-header-checkbox-off-by-default)
+	- [Where is the Flash support?](#where-is-the-flash-support)
+	- [Sessions tab](#sessions-tab)
+	- [Pinned tabs](#pinned-tabs)
+	- [How do I make Brave my default browser?](#how-do-i-make-brave-my-default-browser)
+	- [Do you have developer tools?](#do-you-have-developer-tools)
+	- [Where are the developer tools?](#where-are-the-developer-tools)
+	- [Can I have Brave in my language?](#can-i-have-brave-in-my-language)
+	- [Do you support Linux?](#do-you-support-linux)
+	- [How do I turn on Browser Fingerprinting Protection and make sure that it's working?](#how-do-i-turn-on-browser-fingerprinting-protection-and-make-sure-that-its-working)
+	- [Updates are available but applying them doesn't work on OS X](#updates-are-available-but-applying-them-doesnt-work-on-os-x)
+
+<!-- tocstop -->
+
+
 ## How do I get past the Installation has failed error for BraveSetup.exe?
 
-This is usually because of running an x64 installer on a 32-bit computer. 
+This is usually because of running an x64 installer on a 32-bit computer.
 
 For a 64-bit installer on Windows, get it here:
 https://laptop-updates.brave.com/latest/winx64
@@ -20,7 +43,7 @@ Another common reason for this error is if you already have a Brave process whic
 
 ## How do I use Dashlane?
 
-After Dashlane is installed on your computer, you can just right click on a password field to use Dashlane.  Normally it will even fill it automatically.  
+After Dashlane is installed on your computer, you can just right click on a password field to use Dashlane.  Normally it will even fill it automatically.
 
 To set it up please follow these steps:
 
@@ -67,7 +90,7 @@ Brave takes a more active approach and forcefully blocks trackers.  This puts th
 
 Flash support is coming to a whitelist of sites and is being [tracked here](https://github.com/brave/browser-laptop/issues/1093).
 
-Flash support is not desirable in general because it's not an open technology and is slowly dying off.  It frequently has security problems and causes stability problems in other browsers. 
+Flash support is not desirable in general because it's not an open technology and is slowly dying off.  It frequently has security problems and causes stability problems in other browsers.
 
 ## Sessions tab
 
@@ -104,7 +127,7 @@ The developer tools may be accessed via the View menu or through the CMD+ALT+i a
 Yes, please ensure the language is added here:
 https://www.transifex.com/brave/brave-laptop/
 
-You can request additional languages there as well.  
+You can request additional languages there as well.
 
 
 ## Do you support Linux?
