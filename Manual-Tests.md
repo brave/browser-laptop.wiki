@@ -17,6 +17,14 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro for
 4. [ ] Test that about:preferences language change takes effect on re-start
 5. [ ] Test that about:passwords loads
 
+## Bookmarks
+
+1. [ ] Test that creating a bookmark on the bookmarks toolbar works
+2. [ ] Test that creating a bookmark folder on the bookmarks toolbar works
+3. [ ] Test that moving a bookmark into a folder by drag and drop on the bookmarks folder works
+4. [ ] Test that clicking a bookmark in the toolbar loads the bookmark.
+5. [ ] Test that clicking a bookmark in a bookmark toolbar folder loads the bookmark.
+
 ## Context menus
 1. [ ] Make sure context menu items in the URL bar work
 2. [ ] Make sure context menu items on content work with no selected text.
@@ -58,14 +66,6 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro for
 3. [ ] Test zoom saved when you close the browser and restore on a single site.
 4. [ ] Test zoom saved when you navigate within a single origin site.
 5. [ ] Test that navigating to a different origin resets the zoom
-
-## Bookmarks
-
-1. [ ] Test that creating a bookmark on the bookmarks toolbar works
-2. [ ] Test that creating a bookmark folder on the bookmarks toolbar works
-3. [ ] Test that moving a bookmark into a folder by drag and drop on the bookmarks folder works
-4. [ ] Test that clicking a bookmark in the toolbar loads the bookmark.
-5. [ ] Test that clicking a bookmark in a bookmark toolbar folder loads the bookmark.
 
 ## Bravery settings
 
