@@ -1,13 +1,13 @@
-There are some extra hoops you'll need to jump through to make sure [node-gyp](https://github.com/nodejs/node-gyp/) is configured properly.
+Building Brave on Windows requires that you have Visual Studio installed. There are some extra hoops you'll need to jump through to make sure [node-gyp](https://github.com/nodejs/node-gyp/) is configured properly.
 
 1) Install Visual Studio 2015 (community edition works fine)
 * install everything under `Programming Languages > Visual C++`
 * Windows 10 SDK via `Universal Windows App Development Tools > Windows 10 SDK`
 * Windows 8.1 SDK via `Windows 8.1 and Windows Phone 8.0/8.1 Tools > Tools and Windows SDKs`
 
-2) Set the environment variable, GYP_MSVS_VERSION=2015
+2) Set the [environment variable](http://www.computerhope.com/issues/ch000549.htm), GYP_MSVS_VERSION=2015
 
-3) Install Python 2.7
+3) Install [Python 2.7](https://www.python.org/downloads/)
 
 4) Open a shell and run the following
 * npm config set python python2.7
