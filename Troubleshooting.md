@@ -17,6 +17,10 @@ If this fails on Linux with an error related to `abp-filter-parser-cpp`, try upd
 
 If installing on a new machine with little or no node.js previously installed this can take a long time, especially if you are outside the USA and/or have limited bandwidth. In such cases you may also get timeouts which result in failures due to ECONNRESET messages or similar. If this happens. you should simply rerun the `npm install` command until these stop
 
+### Mac specific npm issues
+If you're inside a tmux session, you might encounter an issue when the `npm install` gets to showing the toast notification when the webpack build is complete. If you exit out of tmux and instead use iTerm2 to split your panes, it should work as expected. If you'd like to keep using tmux, you should be able to control+c when the npm install gets to that part (since the build is finished).
+
+
 ### Windows specific npm issues
 If you're using Cygwin, npm currently has a [known issue which is considered wont-fix](https://github.com/npm/npm/issues/7357). While Cygwin is not supported by `npm, Inc`, you can resolve this issue yourself by [patching npm yourself](https://github.com/npm/npm/pull/12366). An alternative is to use the [GitHub for Windows shell](https://desktop.github.com/).
 
