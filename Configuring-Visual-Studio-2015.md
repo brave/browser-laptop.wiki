@@ -39,4 +39,3 @@ You can try running `npm install -g node-gyp@3.4.0` and also [(following the wor
 (ex: `C:\Program Files\nodejs\node_modules\npm`)
 
 4) Run `npm install` here to force the dependencies to update.
-```
