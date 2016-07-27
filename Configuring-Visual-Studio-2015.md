@@ -25,19 +25,16 @@ npm ERR! Exit status 1
 
 You can try running `npm install -g node-gyp@3.4.0` and also [(following the work-around courtesy of stack overflow)](https://stackoverflow.com/questions/38149603/npm-install-fails-with-error-c2373-with-vs2015-update-3).
 
-```
-This error stays in relation with npm, node-gyp and Visual Studio 2015 and is already fixed
-in node-gyp@3.4.0, but npm is still pointing to an old version. As I workaround I can propose this:
 
-Go to your folder where npm is installed
+1) Go to your folder where npm is installed
 (ex: C:\Program Files\nodejs\node_modules\npm)
 
-Open package.json with notepad (elevated as admin)
-Bump version number to "~3.4.0" for node-gyp under dependencies
-Remove entry for node-gyp in bundleDependencies
+2) Open package.json with notepad (elevated as admin)
+2a) Bump version number to "~3.4.0" for node-gyp under dependencies
+2b) Remove entry for node-gyp in bundleDependencies
 
-After those changes are done, open an admin prompt to the same location
+3) After those changes are done, open an admin prompt to the same location
 (ex: C:\Program Files\nodejs\node_modules\npm)
 
-Run `npm install` here to force the dependencies to update.
+4) Run `npm install` here to force the dependencies to update.
 ```
