@@ -27,14 +27,16 @@ You can try running `npm install -g node-gyp@3.4.0` and also [(following the wor
 
 
 1) Go to your folder where npm is installed
-(ex: C:\Program Files\nodejs\node_modules\npm)
+(ex: `C:\Program Files\nodejs\node_modules\npm`)
 
-2) Open package.json with notepad (elevated as admin)
-2a) Bump version number to "~3.4.0" for node-gyp under dependencies
-2b) Remove entry for node-gyp in bundleDependencies
+2) Open `package.json` with notepad (elevated as admin)
+
+2a) Bump version number to `~3.4.0` for node-gyp under `dependencies`
+
+2b) Remove entry for `node-gyp` in `bundleDependencies`
 
 3) After those changes are done, open an admin prompt to the same location
-(ex: C:\Program Files\nodejs\node_modules\npm)
+(ex: `C:\Program Files\nodejs\node_modules\npm`)
 
 4) Run `npm install` here to force the dependencies to update.
 ```
