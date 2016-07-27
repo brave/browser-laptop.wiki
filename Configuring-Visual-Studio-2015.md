@@ -17,13 +17,13 @@ If you've installed multiple versions of Visual Studio (even if you uninstalled 
 
 ## Visual Studio 2015 update 3
 
-With newer versions of node-gyp and Visual Studio 2015 update 3, you might run into an error like `error C2373: '__pfnDliNotifyHook2': redefinition; different type modifiers` (NOTE: in order to see this error, you'd have to scroll way back in your logs- it'll be in red). The error which shows at the end of the failed npm install will look something like this:
+With newer versions of node-gyp and Visual Studio 2015 update 3, you might run into an error like `error C2373: '__pfnDliNotifyHook2': redefinition; different type modifiers` **(NOTE: in order to see this error, you'd have to scroll way back in your logs- it'll be in red)**. The error which shows at the end of the failed npm install will look something like this:
 ```
-npm ERR! abp-filter-cpp@1.1.14 preinstall: ``npm install bloom-filter-cpp && npm install hashset-cpp``
+npm ERR! abp-filter-cpp@1.1.14 preinstall: `npm install bloom-filter-cpp && npm install hashset-cpp`
 npm ERR! Exit status 1
 ```
 
-You can try running `npm install -g node-gyp@3.4.0` and also following the work-around [detailed in the answer below (courtesy of stack overflow)](https://stackoverflow.com/questions/38149603/npm-install-fails-with-error-c2373-with-vs2015-update-3).
+You can try running `npm install -g node-gyp@3.4.0` and also [(following the work-around courtesy of stack overflow)](https://stackoverflow.com/questions/38149603/npm-install-fails-with-error-c2373-with-vs2015-update-3).
 
 ```
 This error stays in relation with npm, node-gyp and Visual Studio 2015 and is already fixed
