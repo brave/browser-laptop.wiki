@@ -38,4 +38,4 @@ You can try running `npm install -g node-gyp@3.4.0` and also [(following the wor
 3) After those changes are done, open an admin prompt to the same location
 (ex: `C:\Program Files\nodejs\node_modules\npm`)
 
-4) Run `npm install` here to force the dependencies to update.
+4) Run `npm install` here to force the dependencies to update. If you get a complaint about "rimraf", run `npm install -g rimraf` and then retry the `npm install`.
