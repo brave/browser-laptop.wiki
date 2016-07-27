@@ -15,4 +15,29 @@ Building Brave on Windows requires that you have Visual Studio installed. There 
 
 If you've installed multiple versions of Visual Studio (even if you uninstalled the older ones), you may also run into issues where the build process in node-gyp uses an older version of MSBuild (ex: VS2013) but passes parameters for the new version (ex: VS2015), causing an error. To resolve that issue, please see the workaround documented in https://github.com/nodejs/node-gyp/issues/679#issuecomment-211117703.
 
-With newer versions of node-gyp and Visual Studio 2015 update 3, you might run into an error like `error C2373: '__pfnDliNotifyHook2': redefinition; different type modifiers`. You can try running `npm install -g node-gyp@3.4.0` and also following the work-around [detailed in the answer here](https://stackoverflow.com/questions/38149603/npm-install-fails-with-error-c2373-with-vs2015-update-3).
+## Visual Studio 2015 update 3
+
+With newer versions of node-gyp and Visual Studio 2015 update 3, you might run into an error like `error C2373: '__pfnDliNotifyHook2': redefinition; different type modifiers` (NOTE: in order to see this error, you'd have to scroll way back in your logs- it'll be in red). The error which shows at the end of the failed npm install will look something like this:
+```
+npm ERR! abp-filter-cpp@1.1.14 preinstall: ``npm install bloom-filter-cpp && npm install hashset-cpp``
+npm ERR! Exit status 1
+```
+
+You can try running `npm install -g node-gyp@3.4.0` and also following the work-around [detailed in the answer below (courtesy of stack overflow)](https://stackoverflow.com/questions/38149603/npm-install-fails-with-error-c2373-with-vs2015-update-3).
+
+```
+This error stays in relation with npm, node-gyp and Visual Studio 2015 and is already fixed
+in node-gyp@3.4.0, but npm is still pointing to an old version. As I workaround I can propose this:
+
+Go to your folder where npm is installed
+(ex: C:\Program Files\nodejs\node_modules\npm)
+
+Open package.json with notepad (elevated as admin)
+Bump version number to "~3.4.0" for node-gyp under dependencies
+Remove entry for node-gyp in bundleDependencies
+
+After those changes are done, open an admin prompt to the same location
+(ex: C:\Program Files\nodejs\node_modules\npm)
+
+Run `npm install` here to force the dependencies to update.
+```
