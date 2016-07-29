@@ -11,8 +11,8 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro for
 
 ## Data
 
-2. [ ] Make sure that data from the last version appears in the new version OK.
-4. [ ] Test that the previous version's cookies are preserved in the next version.
+1. [ ] Make sure that data from the last version appears in the new version OK.
+2. [ ] Test that the previous version's cookies are preserved in the next version.
 
 ## About pages
 
