@@ -90,8 +90,8 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro for
 
 ## Content tests
 
-1. [ ] Load twitter and click on a tweet so the popup div shows.   Click to dismiss and repeat with another div. Make sure it shows.
-2. [ ] Go to brianbondy.com and click on the twitter icon on the top right. Test that context menus work in the new twitter tab.
+1. [ ] Go to brianbondy.com and click on the twitter icon on the top right. Test that context menus work in the new twitter tab.
+2. [ ] Load twitter and click on a tweet so the popup div shows.   Click to dismiss and repeat with another div. Make sure it shows.
 3. [ ] Go to http://www.bennish.net/web-notifications.html and test that clicking on 'Show' pops up a notification asking for permission. Make sure that clicking 'Deny' leads to no notifications being shown.
 4. [ ] Go to https://trac.torproject.org/projects/tor/login and make sure that the password can be saved. Make sure the saved password shows up in `about:passwords`.
 5. [ ] Open a github issue and type some misspellings, make sure they are underlined.
