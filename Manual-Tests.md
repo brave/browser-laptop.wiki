@@ -46,7 +46,7 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro for
 
 ## Site hacks
 
-1. [ ] Test twitch.tv sub-page loads a video and you can play it
+1. [ ] Test https://www.twitch.tv/adobe sub-page loads a video and you can play it
 
 ## Downloads
 
@@ -75,13 +75,13 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro for
 ## Bravery settings
 
 1. [ ] Check that HTTPS Everywhere works by loading http://www.apple.com
-2. [ ] Turning HTTPS Everywhere off and shields off both disable the redirect to apple.com
+2. [ ] Turning HTTPS Everywhere off and shields off both disable the redirect to https://www.apple.com
 3. [ ] Check that ad replacement works on http://slashdot.org
 4. [ ] Check that toggling to blocking and allow ads works as expected.
-5. [ ] Test that clicking through a cert error in badssl.com works.
-6. [ ] Test that Safe Browsing works (excellentmovies.net)
-7. [ ] Turning Safe Browsing off and shields off both disable safe browsing for excellentmovies.net.
-8. [ ] Visit brianbondy.com and then turn on script blocking, nothing should load. Allow it from the script blocking UI in the URL bar and it should work.
+5. [ ] Test that clicking through a cert error in https://badssl.com/ works.
+6. [ ] Test that Safe Browsing works (http://excellentmovies.net/)
+7. [ ] Turning Safe Browsing off and shields off both disable safe browsing for http://excellentmovies.net/.
+8. [ ] Visit https://brianbondy.com/ and then turn on script blocking, nothing should load. Allow it from the script blocking UI in the URL bar and it should work.
 9. [ ] Test that about:preferences default Bravery settings take effect on pages with no site settings.
 10. [ ] Test that turning on fingerprinting protection in about:preferences shows 3 fingerprints blocked at https://jsfiddle.net/bkf50r8v/13/. Test that turning it off in the Bravery menu shows 0 fingerprints blocked.
 11. [ ] Test that 3rd party storage results are blank at https://jsfiddle.net/7ke9r14a/7/ when 3rd party cookies are blocked.
@@ -90,14 +90,14 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro for
 
 ## Content tests
 
-1. [ ] Go to brianbondy.com and click on the twitter icon on the top right. Test that context menus work in the new twitter tab.
+1. [ ] Go to https://brianbondy.com/ and click on the twitter icon on the top right. Test that context menus work in the new twitter tab.
 2. [ ] Load twitter and click on a tweet so the popup div shows.   Click to dismiss and repeat with another div. Make sure it shows.
 3. [ ] Go to http://www.bennish.net/web-notifications.html and test that clicking on 'Show' pops up a notification asking for permission. Make sure that clicking 'Deny' leads to no notifications being shown.
 4. [ ] Go to https://trac.torproject.org/projects/tor/login and make sure that the password can be saved. Make sure the saved password shows up in `about:passwords`.
 5. [ ] Open a github issue and type some misspellings, make sure they are underlined.
 6. [ ] Make sure that right clicking on a word with suggestions gives a suggestion and that clicking on the suggestion replaces the text.
 7. [ ] Make sure that Command + Click (Control + Click on Windows, Control + Click on Ubuntu) on a link opens a new tab but does NOT switch to it.  Click on it and make sure it is already loaded.
-8. [ ] Make sure that clicking links from gmail or inbox.google.com works.
+8. [ ] Make sure that clicking links from http://mail.google.com/ or inbox.google.com works.
 9. [ ] Test that PDF is loaded at http://www.orimi.com/pdf-test.pdf
 10. [ ] Test that https://mixed-script.badssl.com/ shows up as grey not red (no mixed content scripts are run).
 
