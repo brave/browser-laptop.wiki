@@ -97,7 +97,7 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro for
 5. [ ] Open a github issue and type some misspellings, make sure they are underlined.
 6. [ ] Make sure that right clicking on a word with suggestions gives a suggestion and that clicking on the suggestion replaces the text.
 7. [ ] Make sure that Command + Click (Control + Click on Windows, Control + Click on Ubuntu) on a link opens a new tab but does NOT switch to it.  Click on it and make sure it is already loaded.
-8. [ ] Make sure that clicking links from http://mail.google.com/ or inbox.google.com works.
+8. [ ] Make sure that clicking links in emails on http://mail.google.com/ or inbox.google.com works.
 9. [ ] Test that PDF is loaded at http://www.orimi.com/pdf-test.pdf
 10. [ ] Test that https://mixed-script.badssl.com/ shows up as grey not red (no mixed content scripts are run).
 
