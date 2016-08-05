@@ -1,4 +1,5 @@
 - webex
+- KeePassX autofill
 - Evernote
 - OneTab
 - [React-DevTools](https://github.com/facebook/react-devtools)
