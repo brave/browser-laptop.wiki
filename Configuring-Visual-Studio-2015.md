@@ -7,7 +7,7 @@ Building Brave on Windows requires that you have Visual Studio installed. There 
 
 2) Set the [environment variable](http://www.computerhope.com/issues/ch000549.htm), GYP_MSVS_VERSION=2015
 
-3) Install [Python 2.7](https://www.python.org/downloads/)
+3) Install [Python 2.7](https://www.python.org/downloads/). Make sure to add the install path to your PATH environment variable (default path is C:\Python27).
 
 4) Open a shell and run the following
 * npm config set python python2.7
