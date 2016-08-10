@@ -4,4 +4,4 @@
 - OneTab
 - [React-DevTools](https://github.com/facebook/react-devtools)
 - [Markdown Link Generator](https://chrome.google.com/webstore/detail/markdown-link-generator/nckkdgnncmnkpgjliombbmadaiejdckd) (along with ability to create custom shortcut)
--Privacy Badger
+- Privacy Badger (by EFF)
