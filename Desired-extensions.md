@@ -12,3 +12,4 @@ If there's already an open issue, follow the link and use the `Add your reaction
 - [React-DevTools](https://github.com/facebook/react-devtools) - tracked with [issue #2716](https://github.com/brave/browser-laptop/issues/2716)
 - [Markdown Link Generator](https://chrome.google.com/webstore/detail/markdown-link-generator/nckkdgnncmnkpgjliombbmadaiejdckd) (along with ability to create custom shortcut)
 - Privacy Badger (by EFF)
+- [Selection Search](https://chrome.google.com/webstore/detail/selection-search/gipnlpdeieaidmmeaichnddnmjmcakoe) 
