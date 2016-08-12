@@ -112,8 +112,7 @@ This phase adds more privacy features and will allow users to control/override b
 - [ ] Android - Tab based UI
 - [ ] Android - Testing framework
 - [ ] Import from other browsers
-- [ ] iOS - Reader Mode
-- [ ] iOS - HTTP Basic Auth and other major parity features
+- [ ] iOS - HTTPSE performance
 - [ ] Multi channel for more stability on release and beta but slower updates
 
 ### Releases
