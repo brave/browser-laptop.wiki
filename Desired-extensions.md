@@ -14,4 +14,5 @@ If there's already an open issue, follow the link and use the `Add your reaction
 - Privacy Badger (by EFF)
 - [Selection Search](https://chrome.google.com/webstore/detail/selection-search/gipnlpdeieaidmmeaichnddnmjmcakoe)
 - Pinboard
+- Xmarks
  
