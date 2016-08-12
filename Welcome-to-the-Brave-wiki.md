@@ -1,6 +1,8 @@
-We have a [development timeline](https://github.com/brave/browser-laptop/wiki/Brave-Development-Timeline) if you'd like to see what features are planned and which are coming soon.
+We have a [development timeline](https://github.com/brave/browser-laptop/wiki/Brave-Development-Timeline) if you'd like to see what features are planned and which are coming soon
 
-For specific issues, see the navigation bar over here =========>>
+If you're curious about the features Brave offers, [check out the Frequently Asked Questions (FAQ)](https://github.com/brave/browser-laptop/wiki/End-User-FAQ)
+
+*For other specific issues, see the navigation bar over here* =========>>
 
 ## I'm having a problem loading a website
 If you're experiencing an error, let's try a few troubleshooting steps:
