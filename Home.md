@@ -37,10 +37,10 @@ There are always bugs creeping out there and we'll do our best job to address th
   * When you create an issue, let's make sure we capture the following info
     * Version of Brave you're using (can be found in hamburger menu: `Help` > `About Brave`
     * Which OS you're using and which version (pro? 64 bit? for Linux, which window manager?)
-    * Screenshots are helpful
+    * Screenshots can be helpful
 
 * If you'd rather contact us directly, you always have that option too
-  * Use the built in Help menu (Help > Report an Issue) to describe your issue to us
+  * Use the built in Help menu (`Help` > `Report an Issue`) to describe your issue to us
   * Similar to reporting an issue, please try to include as many details as possible about your situation
 
 ## Contributing
