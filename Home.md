@@ -29,7 +29,7 @@ There are always bugs creeping out there and we'll do our best job to address th
 * Use the [issues tab here in GitHub](https://github.com/brave/browser-laptop/issues) to see if there's already an issue reported for the site you're having problems with. Since there are a lot of issues, you might find it handy to [filter based on the webcompat tag](https://github.com/brave/browser-laptop/issues?q=is%3Aissue+is%3Aopen+label%3Awebcompat).
 * If there is already an open issue in GitHub:
   * Sometimes folks will describe a work-around. This might help you get back up and running!
-  * use the new *Add your reaction* feature to give it a +1 or leave a comment letting us know. This helps us not only know about the issue, but how the problem impacts you.
+  * use the new `Add your reaction` feature to give it a +1 or leave a comment letting us know. This helps us not only know about the issue, but how the problem impacts you.
   * consider sharing specific details- does the problem happen all the time? Are there any errors in the browser's developer console? Do you have a screenshot that might be helpful?
 
 * If there is NOT an open issue in GitHub: 
@@ -44,7 +44,7 @@ There are always bugs creeping out there and we'll do our best job to address th
   * Similar to reporting an issue, please try to include as many details as possible about your situation
 
 ## Contributing
-We've got a great community and encourage everybody to help :smile: 
+We've got a great community and encourage everybody to help :smile:
 
 ### Help triage issues
   * One of the easiest ways to help is to [look through our issues tab](https://github.com/brave/browser-laptop/issues)
@@ -54,20 +54,12 @@ We've got a great community and encourage everybody to help :smile:
 
 ### Updating documentation
 Documentation is extremely important. There are lots of areas we can improve:
-* Having more clear instructions in our README.md
+* Having more clear or up-to-date instructions in our [README.md](https://github.com/brave/browser-laptop/blob/master/README.md).
 * Updating the wiki pages here with helpful info
 
 ### Work on the code
   * The [repo's README.md](https://github.com/brave/browser-laptop/blob/master/README.md) has basic instructions on getting your development environment setup
   * Windows users will want to read the [Visual Studio configuration page](https://github.com/brave/browser-laptop/wiki/Configuring-Visual-Studio-2015) for specific details needed to get up and running
-  * Once you're up and running, find an issue to fix.
-  * Submit a PR (pull request)
-    * The pull request template has some good guidelines:
-      * Ensure there's an issue to track the issue that you're providing a fix for
-      * Use auto-closing keywords like "Fixes #1234" in your commit/PR
-      * Run a rebase to squash your commits and get rid of merge commits
-    * Tests are encouraged, especially if the code being changed already has tests
-    * Ask for feedback in your PR
-  * Review existing PRs
-    * If you don't have time to implement a feature by yourself, consider reviewing existing pull requests
-    * Does the code work for you? It may have only been tested on another platform
+  * Check out the [troubleshooting page](https://github.com/brave/browser-laptop/wiki/Troubleshooting) if you get stuck
+  * Once you're up and running, find an issue to fix
+  * Check out our [contributors documentation](https://github.com/brave/browser-laptop/blob/master/.github/CONTRIBUTING.md) for helpful tips
