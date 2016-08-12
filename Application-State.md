@@ -1,1 +1,0 @@
-Moved to: https://github.com/brave/browser-laptop/blob/master/docs/state.md
