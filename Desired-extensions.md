@@ -1,7 +1,14 @@
+Please feel free to edit this and add an extension you'd like to see in Brave :smile: 
+
+If there's already an open issue, follow the link and use the `Add your reaction` button to +1 the issue or leave a comment so that we know it's important to you
+
+## Extensions we'd like to have support for
+
+- [Pocket](https://getpocket.com/welcome) - tracked with [issue #516](https://github.com/brave/browser-laptop/issues/516)
 - webex
-- KeePassX autofill
+- KeePassX autofill - tracked with [issue #2060](https://github.com/brave/browser-laptop/issues/2060)
 - Evernote
 - OneTab
-- [React-DevTools](https://github.com/facebook/react-devtools)
+- [React-DevTools](https://github.com/facebook/react-devtools) - tracked with [issue #2716](https://github.com/brave/browser-laptop/issues/2716)
 - [Markdown Link Generator](https://chrome.google.com/webstore/detail/markdown-link-generator/nckkdgnncmnkpgjliombbmadaiejdckd) (along with ability to create custom shortcut)
 - Privacy Badger (by EFF)
