@@ -21,6 +21,8 @@ You can bring up the developer console to see if the page you're running has any
 * On Windows, you can bring this up with `F12`
 * On macOS, you can bring the tools up with `Command+Option+I`
 
+If you're using a dev channel build, you can open a console that will show application output (errors initializing electron, etc).  This can be brought up with `Shift+F8`.
+
 ### Let us know about it
 There are always bugs creeping out there and we'll do our best job to address them :smiley: 
 
