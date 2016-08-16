@@ -6,10 +6,10 @@ Be super sure that <version> is replaced with the version you wish to use.
 ## Release Commands
 ### First-time Setup
 1. [ ] git clone git@github.com:brave/vault-updater && cd vault-updater
-2. [ ] npm install
-3. [ ] install the heroku toolbelt https://toolbelt.heroku.com/ , ask @mrose17 to add you
-4. [ ] git remote add heroku-staged https://git.heroku.com/brave-laptop-updates-pre.git
-5. [ ] (optional) you can check logs : heroku logs --tail --app brave-laptop-updates-pre
+- [ ] npm install
+- [ ] install the heroku toolbelt https://toolbelt.heroku.com/ , ask @mrose17 to add you
+- [ ] git remote add heroku-staged https://git.heroku.com/brave-laptop-updates-pre.git
+- [ ] *(optional) you can check logs : heroku logs --tail --app brave-laptop-updates-pre
 
 ### Every time thereafter
 1. [ ] git checkout -b dev-<version>
