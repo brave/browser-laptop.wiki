@@ -37,6 +37,13 @@ Be super sure that <version> is replaced with the version you wish to use.
 ## Push To Production
 1. [ ] git push heroku
 
+## Update crash server
+
+1. [ ] Modify BRAVE_VERSIONS env. var. on brave-stats to include brave/electron version (at most three versions) (`BRAVE_VERSIONS='1.3.1 1.3.2 1.3.3'`)
+2. [ ] Modify NODE_MODULES_CACHE env. var. to force node_modules reload (`NODE_MODULES_CACHE=false`)
+3. [ ] Commit empty change for Heroku (`git commit -am 'install electron symbols for 1.3.3, remove old version' --allow-empty`)
+4. [ ] `heroku push master`
+
 ## Update Notes And Broadcast
 1. [ ] Edit the release notes title and uncheck the box to publish : https://github.com/brave/browser-laptop/releases
 2. [ ] Update dependency release notes as needed
