@@ -15,4 +15,4 @@ If there's already an open issue, follow the link and use the `Add your reaction
 - [Selection Search](https://chrome.google.com/webstore/detail/selection-search/gipnlpdeieaidmmeaichnddnmjmcakoe)
 - Pinboard
 - Xmarks
-- [Vimium](https://vimium.github.io) related to this issue, but maybe extension support > integrated support [#3220](https://github.com/brave/browser-laptop/issues/3220)
+- [Vimium](https://vimium.github.io) related to this issue, but maybe extension support > integrated support: [#3220](https://github.com/brave/browser-laptop/issues/3220)
