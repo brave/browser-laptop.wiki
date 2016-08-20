@@ -7,13 +7,15 @@ Building Brave on Windows requires that you have Visual Studio installed. There 
 
 2) Set the [environment variable](http://www.computerhope.com/issues/ch000549.htm), GYP_MSVS_VERSION=2015
 
-3) Install [Python 2.7](https://www.python.org/downloads/). Make sure to add the install path to your PATH environment variable (default path is `C:\Python27`).
+3) Install [Python 2.7](https://www.python.org/downloads/). Make sure to add the install path to your PATH environment variable (default path is `C:\Python27`). A system reboot is required if the path has been added manually.
 
 4) Open a shell and run the following
 * npm config set python python2.7
 * npm config set msvs_version 2015 --global
 
 If you've installed multiple versions of Visual Studio (even if you uninstalled the older ones), you may also run into issues where the build process in node-gyp uses an older version of MSBuild (ex: VS2013) but passes parameters for the new version (ex: VS2015), causing an error. To resolve that issue, please see the workaround documented in https://github.com/nodejs/node-gyp/issues/679#issuecomment-211117703.
+
+Note: If the setup fails with message `Error: Can't find "msbuild.exe"` , you will have to add the path `C:\Program Files (x86)\MSBuild\14.0\Bin` manually to the PATH environment variable. A system reboot requires for the changes to take effect. 
 
 ## Visual Studio 2015 update 3
 
