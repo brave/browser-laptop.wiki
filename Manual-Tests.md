@@ -21,6 +21,7 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro for
 3. [ ] Test that about:preferences changing a preference takes effect right away
 4. [ ] Test that about:preferences language change takes effect on re-start
 5. [ ] Test that about:passwords loads
+6. [ ] Test that about:history loads
 
 ## Bookmarks
 
