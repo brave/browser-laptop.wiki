@@ -116,10 +116,10 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro for
 ## Ledger
 1. [ ] Remove all `ledger-*.json` files from `~/Library/Application\ Support/Brave/`. Go to the Payments tab in about:preferences, enable payments, click on `create wallet`. Check that the `add funds` button appears after a wallet is created.
 2. [ ] Click on `add funds` and verify that adding funds through Coinbase increases the account balance.
-3. [ ] Repeat step 2 but add funds by scanning the QR code in a mobile bitcoin app instead of through Coinbase.
+3. [ ] Repeat the step above but add funds by scanning the QR code in a mobile bitcoin app instead of through Coinbase.
 4. [ ] Visit nytimes.com for a few seconds and make sure it shows up in the Payments table.
 5. [ ] Go to https://jsfiddle.net/LnwtLckc/5/ and click the register button. In the Payments tab, click `add funds`. Verify that the `transfer funds` button is visible and that clicking on `transfer funds` opens a jsfiddle URL in a new tab.
-6. Go to https://jsfiddle.net/LnwtLckc/5/ and click `unregister`. Verify that the `transfer funds` button no longer appears in the `add funds` modal.
+6. [ ] Go to https://jsfiddle.net/LnwtLckc/5/ and click `unregister`. Verify that the `transfer funds` button no longer appears in the `add funds` modal.
 7. [ ] Check that disabling payments and enabling them again does not lose state.
 
 ## Session storage
