@@ -126,6 +126,13 @@ Do not forget to make a backup of your entire `~/Library/Application\ Support/Br
 1. [ ] Make a backup of your profile, turn on all clearing in preferences and shut down.  Make sure when you bring the browser back up everything is gone that is specified.
 2. [ ] Go to http://samy.pl/evercookie/ and set an evercookie. Check that going to prefs, clearing site data and cache, and going back to the Evercookie site does not remember the old evercookie value.
 
+## Ledger
+1. [ ] Remove all `ledger-*.json` files from `~/Library/Application\ Support/Brave/`. Go to the Payments tab in about:preferences, enable payments, click on `create wallet`. Check that the `add funds` button appears after a wallet is created.
+2. [ ] Click on `add funds` and verify that adding funds through Coinbase increases the account balance.
+3. [ ] Visit nytimes.com for a few seconds and make sure it shows up in the Payments table.
+4. [ ] Go to https://jsfiddle.net/LnwtLckc/5/ and click the register button. In the Payments tab, click `add funds`. Verify that the `transfer funds` button is visible and that clicking on `transfer funds` opens a jsfiddle URL in a new tab. Then go to https://jsfiddle.net/LnwtLckc/5/ and click `unregister`.
+5. [ ] Check that disabling payments and enabling them again does not lose state.
+
 ## Update tests
 
 1. [ ] Test that updating using `BRAVE_UPDATE_VERSION=0.8.3` env variable works correctly.
