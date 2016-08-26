@@ -100,7 +100,7 @@ This phase adds more privacy features and will allow users to control/override b
 
 ---
 
-## 08/26/16
+## 09/16
 
 ### Major features in progress
 
