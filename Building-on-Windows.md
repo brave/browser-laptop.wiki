@@ -3,6 +3,12 @@
 ## Installing the prerequisites
 You'll need the following programs installed and configured before you can build and run Brave from source.
 
+### Git
+This is a personal choice- bottom line, you'll need a git client. Here are some popular ones to choose from:
+
+- [Download link - Git for Windows](https://git-for-windows.github.io/)
+- [Download link - GitHub desktop client](https://git-for-windows.github.io/)
+
 ### Visual Studio 2015 with SP2 or newer
 [Download link](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
 
@@ -42,8 +48,27 @@ NEEDS CLEANUP
 * npm config set python python2.7
 * npm config set msvs_version 2015 --global
 
+## Getting the code
+Open a new command window (make sure it's the shell you picked for your Git client). Pick a parent directory on your machine and run a `git clone`.
+```
+cd ~\Documents\GitHub\
+git clone git@github.com:brave/browser-laptop.git
+```
+
 ## Building
 
+**NOTE: please don't build Brave using Cygwin. Cygwin includes C/C++ compilers which causes complications when tasks are run which compile code (ex: `npm install`). Cygwin is fine to use for editing in vim, navigation, and git.**
+
+Before running this step, you may consider increasing the buffer size of your window, in case any errors show up. You can do this by right-clicking in the title and click properties (or for msys2 based shells like Git for Windows, right click > options, windows).
+
+In your command window, at the root of the project (the browser-laptop folder), run:
+`npm install`
+
+This step will take a while. It's going to install modules needed, some which need to be compiled from source. 
+
+This step can be tricky. There are some known issues and also some Powershell scripts to work around those known issues.
+
+NOTE: these scripts are not live yet
 ```
 npm run win-fixnpm
 npm run win-renpm
@@ -52,8 +77,8 @@ npm run win-renpm
 ## Running
 Normally, this is how you'd run Brave. You need to open two command line windows.
 - Window 1
- - npm run watch
+ - `npm run watch`
 - Window 2
- - npm start
+ - `npm start`
 
-Unfortunately, there are issues at the moment ([see this link for more details](https://github.com/brave/browser-laptop/issues/3142)).
+Unfortunately, there are issues at the moment ([see this link for more details](https://github.com/brave/browser-laptop/issues/3142)). In Window 2, instead of running `npm start`, try running `./node_modules/.bin/electron .`
