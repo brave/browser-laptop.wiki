@@ -1,5 +1,4 @@
 ## Installing the prerequisites
-You'll need the following programs installed and configured before you can build and run Brave from source.
 
 ### Git
 Here are some popular clients you can choose from:
@@ -18,7 +17,7 @@ Once the install is complete, you'll want to open a new command window to run th
 ### Visual Studio 2015 with update 2 or newer
 [Download link](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
 
-**NOTE**: If you download from the link above, you'll be OK. If you're installing from an ISO or physical media, make sure you download/install any updates (ex: update 3). [Electron has an issue compiling pre-update 2](https://groups.google.com/a/isocpp.org/forum/#!topic/std-discussion/9xHS_nx-3ig).
+_**NOTE**: If you download from the link above, you'll be OK. If you're installing from an ISO or physical media, make sure you download/install any updates (ex: update 3). [Electron has an issue compiling pre-update 2](https://groups.google.com/a/isocpp.org/forum/#!topic/std-discussion/9xHS_nx-3ig)._
 
 When the installer comes up, here are the items you need installed:
 * **everything** under `Programming Languages > Visual C++`
@@ -34,7 +33,7 @@ It's very important that you:
 * pick the correct version ([32-bit](https://slproweb.com/download/Win32OpenSSL-1_0_1t.exe) or [64-bit](https://slproweb.com/download/Win64OpenSSL-1_0_1t.exe), depending on your system)
 * don't change the install path. It must be left as the default.
 
-**NOTE: If you don't install this properly, you'll see an error like this when running npm install**:
+_**NOTE**: If you don't install this properly, you'll see an error like this when running npm install:_
 
 `LINK : fatal error LNK1181: cannot open input file 'C:\OpenSSL-Win64\lib\libeay32.lib' [C:\Users\brian\Documents\GitHub
 \browser-laptop\node_modules\secp256k1\build\secp256k1.vcxproj]`
@@ -76,7 +75,7 @@ cd browser-laptop
 
 ## Building
 
-**NOTE: If you're following this guide, please don't build Brave using Cygwin. Cygwin includes C/C++ compilers which causes complications when tasks are run which compile code (ex: `npm install`). Cygwin is fine to use for editing in vim, navigation, and git.**
+_**NOTE**: If you're following this guide, please don't build Brave using Cygwin. Cygwin includes C/C++ compilers which causes complications when tasks are run which compile code (ex: `npm install`). Cygwin is fine to use for editing in vim, navigation, and git._
 
 Before running this step, you may consider increasing the buffer size of your window, in case any errors show up. You can do this by right-clicking in the title and click properties (or for msys2 based shells like Git for Windows, right click > options, windows).
 
@@ -85,10 +84,10 @@ In your command window, at the root of the project (the browser-laptop folder), 
 
 This step will take a while. It's going to install modules needed, some which need to be compiled from source. 
 
-This step can be tricky. There are some known issues and also some Powershell scripts to work around those known issues.
+You may run into errors during the `npm install`. There are some known issues and also some Powershell scripts to work around those known issues.
 
 ### Work-around scripts
-**NOTE: these scripts are not live yet. They are in a pull request**:
+_**NOTE**: these scripts are not live yet. They are in a pull request:_
 https://github.com/brave/browser-laptop/pull/3493
 
 To run these, you'll need to open up a new Powershell prompt and navigate to the root of your project. If you've never ran Powershell before, you'll need to enable script execution.  You can do that by running:
@@ -105,7 +104,7 @@ npm ERR! Exit status 1
 ```
 This script implements a [fix described on Stack Overflow](https://stackoverflow.com/questions/38149603/npm-install-fails-with-error-c2373-with-vs2015-update-3). Once this is ran, your npm install will now work.
 
-**NOTE**: this script is safe to run multiple times; it won't modify anything unless it's necessary.
+_**NOTE**: this script is safe to run multiple times; it won't modify anything unless it's necessary._
 
 #### npm run win-renpm
 This task will clear your ~/.electron and ./node_modules folders and re-run `npm install`. Useful for when new versions of electron are released.
