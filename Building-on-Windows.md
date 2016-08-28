@@ -14,8 +14,8 @@ This is a personal choice- bottom line, you'll need a git client. Here are some 
 Please choose the CURRENT version (not the LTS version), which is 6.x (current version as of 2016 Aug 27 is 6.4.0). Also make sure you pick the right architecture for your machine (32-bit vs 64-bit)
 
 Once the install is complete, you'll want to open a new command window. In that window, please run the following:
-* npm config set python python2.7
-* npm config set msvs_version 2015 --global
+* `npm config set python python2.7`
+* `npm config set msvs_version 2015 --global`
 
 ### Visual Studio 2015 with update 2 or newer
 [Download link](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
@@ -49,11 +49,11 @@ Make sure to add the install path to your PATH environment variable (default pat
 ### Environment variables
 [Here's a link with more information](http://www.computerhope.com/issues/ch000549.htm) if you're not familiar with environment variables
 
-Let's set the following system variables:
-* CHANNEL=dev
-* GYP_MSVS_VERSION=2015
+Let's create the following system variables:
+* `CHANNEL` = `dev`
+* `GYP_MSVS_VERSION` = `2015`
 
-Let's check the PATH variable. Changes shouldn't be required if you followed the installer properly, but it can't hurt to check. If the values are NOT already there, you'll want to append:
+Let's check the system PATH variable. Changes **shouldn't be required if you followed the installer properly**, but it can't hurt to check. If the values are NOT already there, you'll want to append:
 * The PATH for your Python install (default is `C:\Python27`)
 * The PATH for your nodejs install (default is `C:\Program Files\nodejs\`)
 
@@ -64,11 +64,12 @@ Open a new command window (make sure it's the shell you picked for your Git clie
 ```
 cd ~\Documents\GitHub\
 git clone git@github.com:brave/browser-laptop.git
+cd browser-laptop
 ```
 
 ## Building
 
-**NOTE: please don't build Brave using Cygwin. Cygwin includes C/C++ compilers which causes complications when tasks are run which compile code (ex: `npm install`). Cygwin is fine to use for editing in vim, navigation, and git.**
+**NOTE: If you're following this guide, please don't build Brave using Cygwin. Cygwin includes C/C++ compilers which causes complications when tasks are run which compile code (ex: `npm install`). Cygwin is fine to use for editing in vim, navigation, and git.**
 
 Before running this step, you may consider increasing the buffer size of your window, in case any errors show up. You can do this by right-clicking in the title and click properties (or for msys2 based shells like Git for Windows, right click > options, windows).
 
@@ -79,11 +80,18 @@ This step will take a while. It's going to install modules needed, some which ne
 
 This step can be tricky. There are some known issues and also some Powershell scripts to work around those known issues.
 
+#### Work-around scripts
 NOTE: these scripts are not live yet
-```
-npm run win-fixnpm
-npm run win-renpm
-```
+
+To run these, you'll need to open up a new Powershell prompt and navigate to the root of your project. If you've never ran Powershell before, you'll need to enable script execution.  You can do that by running:
+`Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned -Force`
+
+Once you've ran that, you can run some of the scripts 
+
+* npm run win-fixnpm
+* npm run win-renpm
+* npm run win-fixelectron
+
 
 ## Running
 Normally, this is how you'd run Brave. You need to open two command line windows.
