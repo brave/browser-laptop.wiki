@@ -1,5 +1,3 @@
-(WORK IN PROGRESS)
-
 ## Installing the prerequisites
 You'll need the following programs installed and configured before you can build and run Brave from source.
 
@@ -80,18 +78,31 @@ This step will take a while. It's going to install modules needed, some which ne
 
 This step can be tricky. There are some known issues and also some Powershell scripts to work around those known issues.
 
-#### Work-around scripts
-NOTE: these scripts are not live yet
+### Work-around scripts
+**NOTE: these scripts are not live yet. They are in a pull request**:
+https://github.com/brave/browser-laptop/pull/3493
 
 To run these, you'll need to open up a new Powershell prompt and navigate to the root of your project. If you've never ran Powershell before, you'll need to enable script execution.  You can do that by running:
 `Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned -Force`
 
 Once you've ran that, you can run some of the scripts 
 
-* npm run win-fixnpm
-* npm run win-renpm
-* npm run win-fixelectron
+#### npm run win-fixnpm
+This task fixes an issue with current node.js installs and node-gyp. If you try to do an `npm install` without this, you'll run into the error:
+`error C2373: '__pfnDliNotifyHook2': redefinition; different type modifiers`. Of course, it's hard to see that error when npm buries that under the entire dependency tree and only shows the parent error:
+```
+npm ERR! abp-filter-cpp@1.1.14 preinstall: `npm install bloom-filter-cpp && npm install hashset-cpp`
+npm ERR! Exit status 1
+```
+This script implements a [fix described on Stack Overflow](https://stackoverflow.com/questions/38149603/npm-install-fails-with-error-c2373-with-vs2015-update-3). Once this is ran, your npm install will now work.
 
+#### npm run win-renpm
+This task will clear your ~/.electron and ./node_modules folders and re-run npm
+
+#### npm run win-fixelectron
+This task is currently needed because Windows builds are broken at the moment. This task will:
+- package Brave
+- copy the binaries generated over the ones in electron-prebuilt (under your node_modules) 
 
 ## Running
 Normally, this is how you'd run Brave. You need to open two command line windows.
