@@ -8,7 +8,8 @@ Here are some popular clients you can choose from:
 
 ### node.js
 [Download link](https://nodejs.org/en/)
-Please choose the CURRENT version (not the LTS version), which is 6.x (current version as of 2016 Aug 27 is 6.4.0). Also make sure you pick the right architecture for your machine (32-bit vs 64-bit)
+
+_**NOTE**: Please choose the CURRENT version (not the LTS version), which is 6.x (current version as of 2016 Aug 27 is 6.4.0). Also make sure you pick the right architecture for your machine (32-bit vs 64-bit)_
 
 Once the install is complete, you'll want to open a new command window to run the following:
 * `npm config set python python2.7`
