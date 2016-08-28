@@ -4,13 +4,23 @@
 You'll need the following programs installed and configured before you can build and run Brave from source.
 
 ### Git
-This is a personal choice- bottom line, you'll need a git client. Here are some popular ones to choose from:
+This is a personal choice- bottom line, you'll need a git client. Here are some popular ones you can choose from:
 
-- [Download link - Git for Windows](https://git-for-windows.github.io/)
-- [Download link - GitHub desktop client](https://git-for-windows.github.io/)
+* [Download link - Git for Windows](https://git-for-windows.github.io/)
+* [Download link - GitHub desktop client](https://git-for-windows.github.io/)
 
-### Visual Studio 2015 with SP2 or newer
+### node.js
+[Download link](https://nodejs.org/en/)
+Please choose the CURRENT version (not the LTS version), which is 6.x (current version as of 2016 Aug 27 is 6.4.0). Also make sure you pick the right architecture for your machine (32-bit vs 64-bit)
+
+Once the install is complete, you'll want to open a new command window. In that window, please run the following:
+* npm config set python python2.7
+* npm config set msvs_version 2015 --global
+
+### Visual Studio 2015 with update 2 or newer
 [Download link](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
+
+NOTE: If you follow the link above, you'll be OK. If you're installing from an ISO or disk, make sure you download/install any updates (ex: update 3). [Electron has an issue compiling pre-update 2](https://groups.google.com/a/isocpp.org/forum/#!topic/std-discussion/9xHS_nx-3ig).
 
 When the installer comes up, here are the items you need installed:
 * **everything** under `Programming Languages > Visual C++`
@@ -23,10 +33,10 @@ This install will take a while; kick it off, take a break, and come back later t
 [Download link](https://slproweb.com/products/Win32OpenSSL.html)
 
 It's very important that you:
-- pick the correct version ([32-bit](https://slproweb.com/download/Win32OpenSSL-1_0_1t.exe) or [64-bit](https://slproweb.com/download/Win64OpenSSL-1_0_1t.exe), depending on your system)
-- don't change the install path. It must be left as the default.
+* pick the correct version ([32-bit](https://slproweb.com/download/Win32OpenSSL-1_0_1t.exe) or [64-bit](https://slproweb.com/download/Win64OpenSSL-1_0_1t.exe), depending on your system)
+* don't change the install path. It must be left as the default.
 
-If you don't install this properly, you'll see an error like this when running `npm install`:
+**NOTE: If you don't install this properly, you'll see an error like this when running npm install**:
 
 `LINK : fatal error LNK1181: cannot open input file 'C:\OpenSSL-Win64\lib\libeay32.lib' [C:\Users\brian\Documents\GitHub
 \browser-laptop\node_modules\secp256k1\build\secp256k1.vcxproj]`
@@ -36,17 +46,18 @@ If you don't install this properly, you'll see an error like this when running `
 
 Make sure to add the install path to your PATH environment variable (default path is `C:\Python27`). A system reboot is required if the path has been added manually.
 
-
 ### Environment variables
-NEEDS CLEANUP
--Set the [environment variable](http://www.computerhope.com/issues/ch000549.htm), GYP_MSVS_VERSION=2015
+[Here's a link with more information](http://www.computerhope.com/issues/ch000549.htm) if you're not familiar with environment variables
 
--Make sure to add the install path to your PATH environment variable (default path is `C:\Python27`). A system reboot is required if the path has been added manually.
-- channel=dev
+Let's set the following system variables:
+* CHANNEL=dev
+* GYP_MSVS_VERSION=2015
 
-### other
-* npm config set python python2.7
-* npm config set msvs_version 2015 --global
+Let's check the PATH variable. Changes shouldn't be required if you followed the installer properly, but it can't hurt to check. If the values are NOT already there, you'll want to append:
+* The PATH for your Python install (default is `C:\Python27`)
+* The PATH for your nodejs install (default is `C:\Program Files\nodejs\`)
+
+Depending on your system, a system reboot may be required for these variable changes to take effect.
 
 ## Getting the code
 Open a new command window (make sure it's the shell you picked for your Git client). Pick a parent directory on your machine and run a `git clone`.
@@ -76,9 +87,9 @@ npm run win-renpm
 
 ## Running
 Normally, this is how you'd run Brave. You need to open two command line windows.
-- Window 1
- - `npm run watch`
-- Window 2
- - `npm start`
+* Window 1
+ * `npm run watch`
+* Window 2
+ * `npm start`
 
 Unfortunately, there are issues at the moment ([see this link for more details](https://github.com/brave/browser-laptop/issues/3142)). In Window 2, instead of running `npm start`, try running `./node_modules/.bin/electron .`
