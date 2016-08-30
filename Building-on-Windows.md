@@ -107,16 +107,9 @@ _**NOTE**: this script is safe to run multiple times; it won't modify anything u
 #### npm run win-renpm
 This task will clear your ~/.electron and ./node_modules folders and re-run `npm install`. Useful for when new versions of electron are released.
 
-#### npm run win-fixelectron
-This task is currently needed because [Windows builds are broken at the moment](https://github.com/brave/browser-laptop/issues/3142). This task will:
-- package Brave
-- copy the binaries generated over the ones in electron-prebuilt (under your node_modules) 
-
 ## Running
-Normally, this is how you'd run Brave. You need to open two command line windows.
+You need to open two command line windows.
 * Window 1
  * `npm run watch`
 * Window 2
  * `npm start`
-
-Unfortunately, there are issues at the moment ([see this link for more details](https://github.com/brave/browser-laptop/issues/3142)). In Window 2, instead of running `npm start`, try running `./node_modules/.bin/electron .`
