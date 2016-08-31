@@ -87,9 +87,11 @@ This step will take a while. It's going to install modules needed, some which ne
 
 You may run into errors during the `npm install`. There are some known issues and also some Powershell scripts to work around those known issues.
 
-### Work-around scripts/tasks
+### Useful scripts/tasks
 To run these, you'll need to open up a new Powershell prompt and navigate to the root of your project. If you've never ran Powershell before, you'll need to enable script execution.  You can do that by running:
 `Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned -Force`
+
+**NOTE**: _If you're on Windows 7, you may need to install [Windows Management Framework](https://www.microsoft.com/en-us/download/details.aspx?id=40855) (which includes a newer Powershell) before you can run the scripts._
 
 Once you've ran that, you can run some of the scripts:
 
