@@ -26,7 +26,8 @@ Be super sure that <version> is replaced with the version you wish to use.
 1. [ ] Log into Fastly and purge the cache
 
 ## Test Staging
-1. [ ] `BRAVE_UPDATE_HOST=https://laptop-updates-pre.brave.com open -a ./Brave.app`
+1. [ ] Install a prior version of the app
+2. [ ] `BRAVE_UPDATE_HOST=https://laptop-updates-pre.brave.com open -a ./Brave.app`
 
 ## Merge Into Master
 1. [ ] `git checkout master`
