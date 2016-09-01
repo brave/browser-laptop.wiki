@@ -15,7 +15,7 @@ Be super sure that <version> is replaced with the version you wish to use.
 0. [ ] `cd vault-updater`
 1. [ ] `git checkout -b dev-<version>`
 2. [ ] `npm run build`
-3. [ ] `node tools/update.js --version=<version> --notes="<message approved by @aekeus>`. More details: <link to release notes>" --channel=dev --overwrite
+3. [ ] `node tools/update.js --version=<version> --notes="<message approved by @aekeus>`. More details: <link to release notes>" `--channel=dev --overwrite`
 4. [ ] `git add -u`
 5. [ ] `git commit -m "<version>" -m "Auditors: @aekeus"`
 6. [ ] `git push (alternatively: git push --set-upstream origin dev-<version>)`
