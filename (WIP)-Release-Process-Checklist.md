@@ -12,18 +12,15 @@ Be super sure that <version> is replaced with the version you wish to use.
 - [ ] *(optional) you can check logs : `heroku logs --tail --app brave-laptop-updates-pre`
 
 ### Every time thereafter
-0. [ ] `cd vault-updater`
-1. [ ] `git checkout -b dev-<version>`
-2. [ ] `npm run build`
-3. [ ] `node tools/update.js --version=<version> --notes="<message approved by @aekeus>`. More details: `<link to release notes>`" `--channel=dev --overwrite`
-4. [ ] `git add -u`
-5. [ ] `git commit -m "<version>" -m "Auditors: @aekeus"`
-6. [ ] `git push (alternatively: git push --set-upstream origin dev-<version>)`
-6.a. [ ] Ask @bbondy to upload builds
-7. [ ] `git push heroku-staged dev-<version>:master`
-
-## Upload Builds
-1. [ ] ask @bbondy to upload builds
+1. [ ] `cd vault-updater`
+- [ ] `git checkout -b dev-<version>`
+- [ ] `npm run build`
+- [ ] `node tools/update.js --version=<version> --notes="<message approved by @aekeus>`. More details: `<link to release notes>`" `--channel=dev --overwrite`
+- [ ] `git add -u`
+- [ ] `git commit -m "<version>" -m "Auditors: @aekeus"`
+- [ ] `git push (alternatively: git push --set-upstream origin dev-<version>)`
+- [ ] Ask @bbondy to upload builds
+- [ ] `git push heroku-staged dev-<version>:master`
 
 ## Fastly
 1. [ ] Log into Fastly and purge the cache
