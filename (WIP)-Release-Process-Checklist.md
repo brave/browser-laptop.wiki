@@ -5,20 +5,21 @@ Be super sure that <version> is replaced with the version you wish to use.
 
 ## Release Commands
 ### First-time Setup
-1. [ ] git clone git@github.com:brave/vault-updater && cd vault-updater
-- [ ] npm install
-- [ ] install the heroku toolbelt https://toolbelt.heroku.com/ , ask @mrose17 to add you
-- [ ] git remote add heroku-staged https://git.heroku.com/brave-laptop-updates-pre.git
-- [ ] *(optional) you can check logs : heroku logs --tail --app brave-laptop-updates-pre
+1. [ ] `git clone git@github.com:brave/vault-updater && cd vault-updater`
+- [ ] `npm install`
+- [ ] `install the heroku toolbelt https://toolbelt.heroku.com/ , ask @mrose17 to add you`
+- [ ] `git remote add heroku-staged https://git.heroku.com/brave-laptop-updates-pre.git`
+- [ ] `*(optional) you can check logs : heroku logs --tail --app brave-laptop-updates-pre`
 
 ### Every time thereafter
-1. [ ] git checkout -b dev-<version>
-2. [ ] npm run build
-3. [ ] node tools/update.js --version=<version> --notes="<message approved by @aekeus>. More details: <link to release notes>" --channel=dev --overwrite
-4. [ ] git add -u
-5. [ ] git commit -m "<version>" -m "Auditors: @aekeus"
-6. [ ] git push (alternatively: git push --set-upstream origin dev-<version>)
-7. [ ] git push heroku-staged dev-<version>:master
+0. [ ] `cd vault-updater`
+1. [ ] `git checkout -b dev-<version>`
+2. [ ] `npm run build`
+3. [ ] `node tools/update.js --version=<version> --notes="<message approved by @aekeus>. More details: <link to release notes>" --channel=dev --overwrite`
+4. [ ] `git add -u`
+5. [ ] `git commit -m "<version>" -m "Auditors: @aekeus"`
+6. [ ] `git push (alternatively: git push --set-upstream origin dev-<version>)`
+7. [ ] `git push heroku-staged dev-<version>:master`
 
 ## Upload Builds
 1. [ ] ask @bbondy to upload builds
@@ -27,21 +28,21 @@ Be super sure that <version> is replaced with the version you wish to use.
 1. [ ] Log into Fastly and purge the cache
 
 ## Test Staging
-1. [ ] BRAVE_UPDATE_HOST=https://laptop-updates-pre.brave.com open -a ./Brave.app
+1. [ ] `BRAVE_UPDATE_HOST=https://laptop-updates-pre.brave.com open -a ./Brave.app`
 
 ## Merge Into Master
-1. [ ] git checkout master
-2. [ ] git merge dev-<version>
-3. [ ] git push
+1. [ ] `git checkout master`
+2. [ ] `git merge dev-<version>`
+3. [ ] `git push`
 
 ## Push To Production
-1. [ ] git push heroku
+1. [ ] `git push heroku`
 
 ## Update crash server
 
-1. [ ] Modify BRAVE_VERSIONS env. var. on brave-stats to include brave/electron version (at most three versions) (`BRAVE_VERSIONS='1.3.1 1.3.2 1.3.3'`)
-2. [ ] Modify NODE_MODULES_CACHE env. var. to force node_modules reload (`NODE_MODULES_CACHE=false`)
-3. [ ] Commit empty change for Heroku (`git commit -am 'install electron symbols for 1.3.3, remove old version' --allow-empty`)
+1. [ ] `Modify BRAVE_VERSIONS env. var. on brave-stats to include brave/electron version (at most three versions) (`BRAVE_VERSIONS='1.3.1 1.3.2 1.3.3'`)`
+2. [ ] `Modify NODE_MODULES_CACHE env. var. to force node_modules reload (`NODE_MODULES_CACHE=false`)`
+3. [ ] `Commit empty change for Heroku (`git commit -am 'install electron symbols for 1.3.3, remove old version' --allow-empty`)`
 4. [ ] `heroku push master`
 
 ## Update Notes And Broadcast
