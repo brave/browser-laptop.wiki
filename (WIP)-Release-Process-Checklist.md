@@ -9,13 +9,13 @@ Be super sure that <version> is replaced with the version you wish to use.
 - [ ] `npm install`
 - [ ] `install the heroku toolbelt https://toolbelt.heroku.com/ , ask @mrose17 to add you`
 - [ ] `git remote add heroku-staged https://git.heroku.com/brave-laptop-updates-pre.git`
-- [ ] `*(optional) you can check logs : heroku logs --tail --app brave-laptop-updates-pre`
+- [ ] *(optional) you can check logs : `heroku logs --tail --app brave-laptop-updates-pre`
 
 ### Every time thereafter
 0. [ ] `cd vault-updater`
 1. [ ] `git checkout -b dev-<version>`
 2. [ ] `npm run build`
-3. [ ] `node tools/update.js --version=<version> --notes="<message approved by @aekeus>. More details: <link to release notes>" --channel=dev --overwrite`
+3. [ ] `node tools/update.js --version=<version> --notes="<message approved by @aekeus>`. More details: <link to release notes>" --channel=dev --overwrite
 4. [ ] `git add -u`
 5. [ ] `git commit -m "<version>" -m "Auditors: @aekeus"`
 6. [ ] `git push (alternatively: git push --set-upstream origin dev-<version>)`
