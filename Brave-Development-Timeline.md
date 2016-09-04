@@ -104,8 +104,8 @@ This phase adds more privacy features and will allow users to control/override b
 
 ### Major features in progress
 
-- [ ] Form Autofill
-- [ ] History Management
+- [x] Form Autofill
+- [x] History Management
 
 ### Releases
 | Dev channel | Beta channel | Stable channel |
