@@ -100,10 +100,11 @@ This phase adds more privacy features and will allow users to control/override b
 
 ---
 
-## 09/06/16
+## 08/06/16
 
 ### Major features in progress
 
+- [x] Brave Payments
 - [x] Form Autofill
 - [x] History Management
 
