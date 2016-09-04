@@ -108,6 +108,7 @@ This phase adds more privacy features and will allow users to control/override b
 - [x] Form Autofill
 - [x] History Management
 - [x] Android - Adblock, Tracking Protection and HTTPSE
+- [x] iOS - HTTPSE performance
 
 ### Releases
 | Dev channel | Beta channel | Stable channel |
@@ -126,8 +127,7 @@ This phase adds more privacy features and will allow users to control/override b
 - [ ] Android - Tab based UI
 - [ ] Android - Fingerprinting protection, NoScript
 - [ ] Import from other browsers
-- [ ] iOS - HTTPSE performance
-- [ ] Multi channel for more stability on release and beta but slower updates
+- [ ] iOS - Localization
 
 ### Releases
 
