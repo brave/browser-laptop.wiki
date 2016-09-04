@@ -100,15 +100,27 @@ This phase adds more privacy features and will allow users to control/override b
 
 ---
 
+## 09/06/16
+
+### Major features in progress
+
+- [ ] Form Autofill
+- [ ] History Management
+
+### Releases
+| Dev channel | Beta channel | Stable channel |
+|-------------|--------------|----------------|
+| 0.12 Dev    | 0.11 Beta    | 0.10 Stable     |
+
+---
+
 ## 09/16
 
 ### Major features in progress
 
 - [ ] Draft spec for sync
 - [ ] New tab page
-- [ ] Form Autofill
 - [ ] HTML cosmetic filters
-- [ ] History Management
 - [ ] Android - Tab based UI
 - [ ] Android - Testing framework
 - [ ] Import from other browsers
