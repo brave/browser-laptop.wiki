@@ -107,6 +107,7 @@ This phase adds more privacy features and will allow users to control/override b
 - [x] Brave Payments
 - [x] Form Autofill
 - [x] History Management
+- [x] Android Chromium Adblock, Tracking Protection and HTTPSE
 
 ### Releases
 | Dev channel | Beta channel | Stable channel |
