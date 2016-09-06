@@ -114,7 +114,7 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro for
 1. [ ] Test each item in release notes for the release that's going out.
 
 ## Ledger
-1. [ ] Create a wallet with a value other than $5 selected in the monthly budget dropdown.
+1. [ ] Create a wallet with a value other than $5 selected in the monthly budget dropdown. Click on the 'Add Funds' button and check that Coinbase transactions are blocked.
 2. [ ] Remove all `ledger-*.json` files from `~/Library/Application\ Support/Brave/`. Go to the Payments tab in about:preferences, enable payments, click on `create wallet`. Check that the `add funds` button appears after a wallet is created.
 3. [ ] Click on `add funds` and verify that adding funds through Coinbase increases the account balance.
 4. [ ] Repeat the step above but add funds by scanning the QR code in a mobile bitcoin app instead of through Coinbase.
