@@ -4,7 +4,7 @@
 Here are some popular clients you can choose from:
 
 * [Download link - Git for Windows](https://git-for-windows.github.io/)
-* [Download link - GitHub desktop client](https://git-for-windows.github.io/)
+* [Download link - GitHub desktop client](https://desktop.github.com/)
 
 ### node.js
 [Download link](https://nodejs.org/en/)
