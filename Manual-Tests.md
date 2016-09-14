@@ -45,6 +45,10 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro for
 4. [ ] Test failed find shows 0 results
 5. [ ] Test match case find
 
+## Geolocation
+
+1. [ ] Check that https://developer.mozilla.org/en-US/docs/Web/API/Geolocation/Using_geolocation works
+
 ## Site hacks
 
 1. [ ] Test https://www.twitch.tv/adobe sub-page loads a video and you can play it
