@@ -37,6 +37,7 @@ There should be an option in `about:preferences#security` to disable Flash integ
 ## Troubleshooting Flash issues
 
 If Flash isn't working on a site, check the following before opening an issue:
+
 1. Is Flash for Brave installed from https://get.adobe.com/flashplayer? Even if Flash has been installed before, it may not be the version that is required for Brave.
 2. Is Flash enabled in Preferences > Security (about:preferences#security) in Brave?
 3. If a site still thinks Flash isn't installed and displays a link for you to install Flash, click the link. Brave should detect this and show a notification asking whether you want to run Flash on the site.
