@@ -38,9 +38,10 @@ Be super sure that <version> is replaced with the version you wish to use.
 1. [ ] `git push heroku`
 
 ## Update Notes And Broadcast
-1. [ ] Edit the release notes title and uncheck the box to publish : https://github.com/brave/browser-laptop/releases
-2. [ ] Update dependency release notes as needed
-3. [ ] Notify #browser, #community, #general, #pr, #testers of the latest release with a link to the release notes
+1. [ ] Wait for confirmtion that Windows live update works
+2. [ ] Edit the release notes title and uncheck the box to publish : https://github.com/brave/browser-laptop/releases
+3. [ ] Update dependency release notes as needed
+4. [ ] Notify #browser, #community, #general, #pr, #testers of the latest release with a link to the release notes
 4. [ ] Add a screenshot to the #pr channel for social broadcast
 
 ## Update crash server
