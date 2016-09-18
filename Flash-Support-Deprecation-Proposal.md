@@ -41,3 +41,7 @@ If Flash isn't working on a site, check the following before opening an issue:
 1. Is Flash for Brave installed from https://get.adobe.com/flashplayer? Even if Flash has been installed before, it may not be the version that is required for Brave.
 2. Is Flash enabled in Preferences > Security (about:preferences#security) in Brave?
 3. If a site still thinks Flash isn't installed and displays a link for you to install Flash, click the link. Brave should detect this and show a notification asking whether you want to run Flash on the site.
+
+If Brave does not detect your Flash installation on Linux:
+1. Create `/usr/lib/pepperflashplugin-nonfree/` if it doesn't already exist.
+2. In it, copy `libpepflashplayer.so` and `manifest.json` from a working Chrome/chromium profile directory.
