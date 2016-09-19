@@ -6,7 +6,7 @@ This page has various notes on troubleshooting the installation process and then
 
 Brave does not work with node.js < 5.0. Please use Node 6.1 and node-gyp 3.3.1
 
-See [Upgrading node.js on Debian and Ubuntu](https://github.com/brave/browser-laptop/wiki/Upgrading-node.js-on-Debian-and-Ubuntu)
+See [[Upgrading node.js on Debian and Ubuntu]]
 
 ## Npm issues
 
