@@ -59,7 +59,7 @@ Documentation is extremely important. There are lots of areas we can improve:
 
 ### Work on the code
   * The [repo's README.md](https://github.com/brave/browser-laptop/blob/master/README.md) has basic instructions on getting your development environment setup
-  * Windows users will want to read the [Visual Studio configuration page](https://github.com/brave/browser-laptop/wiki/Configuring-Visual-Studio-2015) for specific details needed to get up and running
+  * Windows users will want to read the [Building on Windows](https://github.com/brave/browser-laptop/wiki/Building-on-Windows) for specific details needed to get up and running
   * Check out the [troubleshooting page](https://github.com/brave/browser-laptop/wiki/Troubleshooting) if you get stuck
   * Once you're up and running, find an issue to fix
   * Check out our [contributors documentation](https://github.com/brave/browser-laptop/blob/master/.github/CONTRIBUTING.md) for helpful tips
