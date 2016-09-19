@@ -24,7 +24,7 @@ If you're inside a tmux session, you might encounter an issue when the `npm inst
 ### Windows specific npm issues
 If you're using Cygwin, npm currently has a [known issue which is considered wont-fix](https://github.com/npm/npm/issues/7357). While Cygwin is not supported by `npm, Inc`, you can resolve this issue yourself by [patching npm yourself](https://github.com/npm/npm/pull/12366). An alternative is to use the [GitHub for Windows shell](https://desktop.github.com/).
 
-Visual Studio 2015 may require additional configuration, [which you can read about here](https://github.com/brave/browser-laptop/wiki/Configuring-Visual-Studio-2015).
+Visual Studio 2015 may require additional configuration, [which you can read about here](https://github.com/brave/browser-laptop/wiki/Building-on-Windows).
 
 # Running issues
 
