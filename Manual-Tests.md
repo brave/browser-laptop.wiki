@@ -16,12 +16,16 @@ The tests should run for OS X, Windows x64, Windows ia32, and a Linux distro for
 
 ## About pages
 
-1. [ ] Test that about:bookmarks loads bookmarks
-2. [ ] Test that about:downloads loads downloads
-3. [ ] Test that about:preferences changing a preference takes effect right away
-4. [ ] Test that about:preferences language change takes effect on re-start
-5. [ ] Test that about:passwords loads
-6. [ ] Test that about:history loads
+1. [ ] Test that about:adblock loads
+2. [ ] Test that about:autofill loads
+3. [ ] Test that about:bookmarks loads bookmarks
+4. [ ] Test that about:downloads loads downloads
+5. [ ] Test that about:extensions loads
+6. [ ] Test that about:history loads history
+7. [ ] Test that about:passwords loads
+8. [ ] Test that about:preferences changing a preference takes effect right away
+9. [ ] Test that about:preferences language change takes effect on re-start
+
 
 ## Bookmarks
 
