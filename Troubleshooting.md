@@ -2,6 +2,22 @@
 
 This page has various notes on troubleshooting the installation process and then running the result when not installing from a pre-built package
 
+## Getting more detailed error information
+Starting Brave via the command line will help collect more info. Additionally, we have some environment variables which can be set prior to launch that will output more info.
+
+### Windows
+1. Start > Run > cmd.exe
+2. `cd %userprofile%\AppData\Local\brave`
+3. set any environment variables. For example, to collect more info useful for Brave Payments / ledger:
+  - `set LEDGER_PUBLISHER_VERBOSE = true`
+4. run `.\app-0.12.2\Brave.exe` (where app-0.12.2 is the current version of Brave)
+
+### Mac (Linux is similar, just different install path)
+1. Set environment variables ahead of time OR prepend them to the command ran in step 2
+2. Launch Brave
+  - `LEDGER_PUBLISHER_VERBOSE=true /Applications/Brave/Contents/MacOS/Brave
+
+
 ## Node version
 
 Brave does not work with node.js < 5.0. Please use Node 6.1 and node-gyp 3.3.1
