@@ -9,7 +9,7 @@ Starting Brave via the command line will help collect more info. Additionally, w
 1. Start > Run > cmd.exe
 2. `cd %userprofile%\AppData\Local\brave`
 3. set any environment variables. For example, to collect more info useful for Brave Payments / ledger:
-  - `set LEDGER_PUBLISHER_VERBOSE = true`
+  - `set LEDGER_PUBLISHER_VERBOSE=true`
 4. run `.\app-0.12.2\Brave.exe` (where app-0.12.2 is the current version of Brave)
 
 ### Mac (Linux is similar, just different install path)
