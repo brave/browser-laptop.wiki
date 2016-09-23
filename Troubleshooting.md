@@ -44,7 +44,7 @@ If you're using Cygwin, npm currently has a [known issue which is considered won
 
 Visual Studio 2015 may require additional configuration, [which you can read about here](https://github.com/brave/browser-laptop/wiki/Building-on-Windows).
 
-# Running issues
+# Problems when running the executable
 
 Since brave has a client and server section, it is necessary to ensure that the two communicate on an unused port. Brave uses port 8080 to communicate between its client and server sides by default. If you are using port 8080 for something else (e.g. a web proxy) then you can set the environment variable `BRAVE_PORT` to make it use a different one.
 
