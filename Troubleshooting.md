@@ -18,13 +18,13 @@ Starting Brave via the command line will help collect more info. Additionally, w
   - `LEDGER_PUBLISHER_VERBOSE=true /Applications/Brave/Contents/MacOS/Brave
 
 
-## Node version
+## What is the required Node version?
 
 Brave does not work with node.js < 5.0. Please use Node 6.1 and node-gyp 3.3.1
 
 See [[Upgrading node.js on Debian and Ubuntu]]
 
-## Npm issues
+## Issues seen with npm
 
 While running `npm install` you will likely see lines like the following which may be safely ignored
 
