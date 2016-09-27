@@ -1,0 +1,63 @@
+# Extension install / update 
+
+## Where extensions are installed to:
+
+Chrome installs extensions into:
+ ~/Library/Application\ Support/Google/Chrome/Default/Extensions/[extensionId]
+
+As of 0.12.3, Brave shares extensions witch each session partition (user tab) so installs into:
+~/Library/Application\ Support/brave/Extensions/[extensionId]
+
+Supported extensions are currently hard coded into Electron, but we can easily make this dynamic in the future. 
+
+
+## Setup
+
+To add more extensions you will need to use a custom build of electron brave/electron on github.
+
+Make sure you have the following directory layout:
+~/projects/brave/browser-laptop (cloned from https://github.com/brave/browser-laptop)
+~/projects/brave/electron (cloned from https://github.com/brave/electron) 
+
+Build electron by running `python script\bootstrap.py -v --target_arch=x64` followed by `npm run browser-build[-windows]` include -windows without brackets only if you are on windows. Use `-linux` if you are on linux.
+
+## Code changes needed to add new extensions
+
+Edit:  `<brave-electron>/brave/browser/component_updater/default_extensions.h` and add the new extension you’d like to add.
+In particular you will need to define the public key of the extension, and the extension ID.
+
+The easiest way to get the extension ID is just by going to about:extensions on Chrome.  Brave has a similar page, but ours is read only.
+To get the public key you need the CRX. You can download a CRX like this:
+
+1Password: aomjjhallfgjeglblehebfpbcfeobpgk
+https://clients2.google.com/service/update2/crx?response=redirect&prodversion=52.0.2743.116&x=id%3Daomjjhallfgjeglblehebfpbcfeobpgk%26uc
+
+Then you can use a handy python script to extract the public key:
+`./script/get-extension-public-key-sha256.py <crx-path>`
+
+Reference the new extension from ComponentUpdater::RegisterComponent in `brave/browser/api/brave_api_component_updater.cc` with a new condition like this:
+
+```
+ else if (extension_id == kOnePasswordId) {
+    RegisterComponentForUpdate(
+        kOnePasswordPublicKeyStr, registered_callback, ready_callback);
+  } 
+```
+
+The easiest way to get the extension installed from here (so you don’t need to look into how our update server works) is just to use Chrome’s update server to get the extension instead of our own. 
+That server already knows about the extension you’re adding. 
+
+Open `brave/browser/component_updater/brave_component_updater_configurator.cc` and modify `BraveConfigurator::UpdateUrl()` to use `return configurator_impl_.UpdateUrl();` instead of the laptop-updates.brave.com URL.
+
+From here you should be able to build electron and then `npm start` from browser-laptop.
+Open up a developer console with Shift+F8 and type in something like this:
+
+```
+require('electron').remote.componentUpdater.registerComponent('aomjjhallfgjeglblehebfpbcfeobpgk')
+require('electron').remote.componentUpdater.checkNow('aomjjhallfgjeglblehebfpbcfeobpgk')
+```
+
+But replacing the 1Password ID with the component you want to test. 
+
+
+
