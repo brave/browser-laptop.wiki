@@ -55,14 +55,19 @@ That server already knows about the extension you’re adding.
 Open `brave/browser/component_updater/brave_component_updater_configurator.cc` and modify `BraveConfigurator::UpdateUrl()` to use `return configurator_impl_.UpdateUrl();` instead of the laptop-updates.brave.com URL.
 
 From here you should be able to build electron and then `npm start` from browser-laptop.
-Open up a developer console with Shift+F8 and type in something like this:
+Open up a developer console with Shift+F8.
+
+Register the component for updates/install with:
 
 ```
 require('electron').remote.componentUpdater.registerComponent('aomjjhallfgjeglblehebfpbcfeobpgk')
+```
+
+And force an install now with:
+```
 require('electron').remote.componentUpdater.checkNow('aomjjhallfgjeglblehebfpbcfeobpgk')
 ```
 
-But replacing the 1Password ID with the component you want to test. 
 
 
 
