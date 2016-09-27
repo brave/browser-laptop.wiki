@@ -18,7 +18,8 @@ Supported extensions are currently hard coded into Electron, but we can easily m
 To add more extensions you will need to use a custom build of brave/electron from github.
 
 Make sure you have the following directory layout:
-~/projects/brave/browser-laptop (cloned from https://github.com/brave/browser-laptop)
+
+~/projects/brave/browser-laptop (cloned from https://github.com/brave/browser-laptop)  
 ~/projects/brave/electron (cloned from https://github.com/brave/electron) 
 
 Build electron by running `python script\bootstrap.py -v --target_arch=x64` followed by `npm run browser-build[-windows]` include -windows without brackets only if you are on windows. Use `-linux` if you are on linux.
