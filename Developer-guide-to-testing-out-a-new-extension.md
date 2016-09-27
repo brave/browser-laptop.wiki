@@ -20,6 +20,7 @@ registeredExtensions[<extension-id>] = true
 loadExtension(<extension-id>, <path-to-extension>)
 ```
 
+It should show up in about:extensions on the next browser startup.
 You can also take the longer path to try out an extension if you want to add it officially.
 
 ## Setup 
