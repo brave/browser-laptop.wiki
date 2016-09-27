@@ -15,7 +15,7 @@ Supported extensions are currently hard coded into Electron, but we can easily m
 
 ## Setup
 
-To add more extensions you will need to use a custom build of electron brave/electron on github.
+To add more extensions you will need to use a custom build of brave/electron from github.
 
 Make sure you have the following directory layout:
 ~/projects/brave/browser-laptop (cloned from https://github.com/brave/browser-laptop)
