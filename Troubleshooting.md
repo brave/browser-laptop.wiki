@@ -66,7 +66,7 @@ or on Mac OS X:
 pkill -f browser-laptop
 ```
 
-# Browser crashes and start errors
+# Browser crashes and startup errors
 
 ### Browser crashes with no stack trace and no dialog to report the error (macos)
 Needs more investigation
