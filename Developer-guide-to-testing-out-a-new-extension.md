@@ -10,10 +10,19 @@ As of 0.12.3, Brave shares extensions witch each session partition (user tab) so
 
 It's often easiest to install an extension in Chrome and inspect the extracted CRX code. You can alternatively download the CRX and unzip it (more info on how to download the CRX below).  Usually the code will be minified though. 
 
-Supported extensions are currently hard coded into Electron, but we can easily make this dynamic in the future. 
+## Quickly test out an extension
 
+Open `app/extension.js` and a block of code alongside the code for `braveExtensionId` similar to this:
 
-## Setup
+```
+// Manually install only the braveExtension
+registeredExtensions[<extension-id>] = true
+loadExtension(<extension-id>, <path-to-extension>)
+```
+
+You can also take the longer path to try out an extension if you want to add it officially.
+
+## Setup 
 
 To add more extensions you will need to use a custom build of brave/electron from github.
 
