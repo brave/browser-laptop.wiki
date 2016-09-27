@@ -24,6 +24,8 @@ Make sure you have the following directory layout:
 
 Build electron by running `python script\bootstrap.py -v --target_arch=x64` followed by `npm run browser-build[-windows]` include -windows without brackets only if you are on windows. Use `-linux` if you are on linux.
 
+The bootstrap command downloads the needed chromium sources and the `npm run browser-build` command will build and copy the browser to where it needs to go inside the browser-laptop project so that `npm start` will work.
+
 ## Code changes needed to add new extensions
 
 Edit:  `<brave-electron>/brave/browser/component_updater/default_extensions.h` and add the new extension you’d like to add.
