@@ -68,16 +68,16 @@ pkill -f browser-laptop
 
 # Browser crashes and start errors
 
-## Browser crashes with no stack trace and no dialog to report the error (macos)
+### Browser crashes with no stack trace and no dialog to report the error (macos)
 Needs more investigation
 
-## Browser crashes with no stack trace and you get a dialog to report the error (macos)
+### Browser crashes with no stack trace and you get a dialog to report the error (macos)
 Needs more investigation
 
-## Browser starts and shows a dialog for a javascript stack trace
+### Browser starts and shows a dialog for a javascript stack trace
 Needs more investigation
 
-## Browser crashes with javascript stack trace on the command line
+### Browser crashes with javascript stack trace on the command line
 Needs more investigation
 Example cause:
 ```
@@ -90,14 +90,14 @@ TypeError: Parameter "url" must be a string, not object
 ```
 Cause may be related to javascript errors occurring within a native callback
 
-## Browser starts and there is an icon in the dock (macos), but just hangs
+### Browser starts and there is an icon in the dock (macos), but just hangs
 Needs more investigation
 
-## Browser starts and there is an icon in the dock (macos), hangs for a while and then crashes with a dialog to report the error (macos)
+### Browser starts and there is an icon in the dock (macos), hangs for a while and then crashes with a dialog to report the error (macos)
 Needs more investigation
 
-## Browser starts and opens the window, but never loads the main frame and there is a stack trace in the browser dev console
+### Browser starts and opens the window, but never loads the main frame and there is a stack trace in the browser dev console
 This occurs when there is a javascript error in the main window and it is usually a problem with the react code. You can view the stack trace in the browser dev tools (cmd/ctrl-F8)
 
-## Tab displays unknown error message
+### Tab displays unknown error message
 This is a crash in the renderer process for the tab and is either a problem with a content script (usually produces a javascript error in the console and doesn't crash) or more likely an issue in electron.
