@@ -52,10 +52,10 @@ Reference the new extension from ComponentUpdater::RegisterComponent in `brave/b
 The easiest way to get the extension installed from here (so you don’t need to look into how our update server works) is just to use Chrome’s update server to get the extension instead of our own. 
 That server already knows about the extension you’re adding. 
 
-Open `brave/browser/component_updater/brave_component_updater_configurator.cc` and modify `BraveConfigurator::UpdateUrl()` to use `return configurator_impl_.UpdateUrl();` instead of the laptop-updates.brave.com URL.
+Open `brave/browser/component_updater/brave_component_updater_configurator.cc` and modify `BraveConfigurator::UpdateUrl()` to use `return configurator_impl_.UpdateUrl();` instead of the `laptop-updates.brave.com` URL.
 
 From here you should be able to build electron and then `npm start` from browser-laptop.
-Open up a developer console with Shift+F8.
+Open up a developer console with `Shift+F8`.
 
 Register the component for updates/install with:
 
