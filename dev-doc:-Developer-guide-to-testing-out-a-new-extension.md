@@ -31,7 +31,7 @@ The bootstrap command downloads the needed chromium sources and the `npm run bro
 Edit:  `<brave-electron>/brave/browser/component_updater/default_extensions.h` and add the new extension you’d like to test.
 In particular you will need to define the public key of the extension, and the extension ID.
 
-The easiest way to get the extension ID is just by going to about:extensions on Chrome.  Brave has a similar page, but ours is read only.
+The easiest way to get the extension ID is just by going to about:extensions on Chrome.  The about:extensions page will list all extensions with their IDs.  Brave has a similar page, but ours is read only.  
 To get the public key you need the CRX. You can download a CRX like this:
 
 1Password: aomjjhallfgjeglblehebfpbcfeobpgk
