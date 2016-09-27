@@ -8,7 +8,7 @@ Chrome installs extensions into:
 As of 0.12.3, Brave shares extensions witch each session partition (user tab) so installs into:
 `~/Library/Application\ Support/brave/Extensions/[extensionId]`
 
-It's often easiest to install an extension in Chrome and inspect it's extracted CRX code. You can alternatively download the CRX and unzip it (more info on how to download the CRX below).
+It's often easiest to install an extension in Chrome and inspect the extracted CRX code. You can alternatively download the CRX and unzip it (more info on how to download the CRX below).
 
 Supported extensions are currently hard coded into Electron, but we can easily make this dynamic in the future. 
 
