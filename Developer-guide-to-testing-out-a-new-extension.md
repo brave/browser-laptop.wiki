@@ -12,7 +12,7 @@ It's often easiest to install an extension in Chrome and inspect the extracted C
 
 ## Quickly test out an extension
 
-Open `app/extension.js` and a block of code alongside the code for `braveExtensionId` similar to this:
+Open `<browser-laptop>/app/extension.js` and a block of code alongside the code for `braveExtensionId` similar to this:
 
 ```
 // Manually install only the braveExtension
