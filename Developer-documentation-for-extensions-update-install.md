@@ -23,7 +23,7 @@ loadExtension(<extension-id>, <path-to-extension>)
 It should show up in about:extensions on the next browser startup.
 You can also take the longer path to try out an extension if you want to add it officially.
 
-## Setup 
+## Dev env setup for adding a new extension
 
 To add more extensions you will need to use a custom build of brave/electron from github.
 
