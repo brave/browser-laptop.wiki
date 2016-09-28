@@ -79,5 +79,12 @@ require('electron').remote.componentUpdater.checkNow('aomjjhallfgjeglblehebfpbcf
 ```
 
 
+## Server load
 
-
+- First install makes the request for PDFJS on first startup right away. 
+- There’s an initial delay for update checks / client after 360 seconds === 6 minutes,  
+Subsequent checks are every 21600 seconds === 6 hours.
+- If a user turns on a password manager, we do a request to install the extension.
+- If the user has a password manager already turned on from a previous version, their first startup will also do a request for that. 
+- Response size is <1kb of text XML.
+- Subsequent non first browser startups do not do an update check at startup time.
