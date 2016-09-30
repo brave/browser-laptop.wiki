@@ -12,16 +12,17 @@ It's often easiest to install an extension in Chrome and inspect the extracted C
 
 ## Quickly test out an extension
 
-Open `<browser-laptop>/app/extension.js` and a block of code alongside the code for `braveExtensionId` similar to this:
+Open `<browser-laptop>/app/extension.js` and add a block of code alongside the code for `braveExtensionId`, similar to this:
 
-```
+```js
 // Manually install only the braveExtension
 registeredExtensions[<extension-id>] = true
-loadExtension(<extension-id>, <path-to-extension>)
+loadExtension(<extension-id>, getExtensionsPath(<path-to-extension>))
 ```
 
-It should show up in about:extensions on the next browser startup.
-You can also take the longer path to try out an extension if you want to add it officially.
+The `getExtensionsPath` method attempts to locate the `manifest.json` file. The *Brave Extension* has a generated manifest, but Chrome extensions will have their manifest within `<extensionID>/<extensionVersion>`. Be sure to take this into consideration when providing the `<path-to-extension>` value.
+
+Restart Brave to find your extension in `about:extensions`. You can also take the longer path to try out an extension if you want to add it officially.
 
 ## Dev env setup for adding a new extension
 
@@ -32,9 +33,9 @@ Make sure you have the following directory layout:
 ~/projects/brave/browser-laptop (cloned from https://github.com/brave/browser-laptop)  
 ~/projects/brave/electron (cloned from https://github.com/brave/electron) 
 
-Build electron by running `python script\bootstrap.py -v --target_arch=x64` followed by `npm run browser-build[-windows]` include -windows without brackets only if you are on windows. Use `-linux` if you are on linux.
+Build electron by running `python script\bootstrap.py -v --target_arch=x64` followed by `npm run browser-build[-windows]`(_Include `-windows` without brackets only if you are on Windows. Use `-linux` if you are on Linux_).
 
-The bootstrap command downloads the needed chromium sources and the `npm run browser-build` command will build and copy the browser to where it needs to go inside the browser-laptop project so that `npm start` will work.
+The bootstrap command downloads the needed Chromium sources. The `npm run browser-build` command builds and copies the browser to where it needs to go (inside the browser-laptop project) so that `npm start` will work.
 
 ## Code changes needed to add new extensions
 
