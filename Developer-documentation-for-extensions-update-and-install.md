@@ -49,7 +49,8 @@ To get the public key you need the CRX. You can download a CRX like this:
 https://clients2.google.com/service/update2/crx?response=redirect&prodversion=52.0.2743.116&x=id%3Daomjjhallfgjeglblehebfpbcfeobpgk%26uc
 
 Then you can use a handy python script to extract the public key:
-`./script/get-extension-public-key-sha256.py <crx-path>`
+
+    python ./script/get-extension-public-key-sha256.py <crx-path>
 
 Reference the new extension from ComponentUpdater::RegisterComponent in `brave/browser/api/brave_api_component_updater.cc` with a new condition like this:
 
