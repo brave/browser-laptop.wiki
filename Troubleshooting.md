@@ -91,7 +91,7 @@ TypeError: Parameter "url" must be a string, not object
 Cause may be related to javascript errors occurring within a native callback
 
 ### Browser starts and there is an icon in the dock (macos), but just hangs
-Needs more investigation
+The exception occurred inside `loadAppStatePromise.then` - https://github.com/brave/browser-laptop/issues/4477
 
 ### Browser starts and there is an icon in the dock (macos), hangs for a while and then crashes with a dialog to report the error (macos)
 Needs more investigation
