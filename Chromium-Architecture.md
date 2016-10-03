@@ -12,6 +12,6 @@
 ## Processes and navigation
 - https://www.chromium.org/developers/design-documents/site-isolation
 
-## References, threads and callback
+## References, threads and callbacks
 - https://www.chromium.org/developers/design-documents/threading
 - https://www.chromium.org/developers/coding-style/important-abstractions-and-data-structures
