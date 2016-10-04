@@ -33,7 +33,13 @@ Make sure you have the following directory layout:
 ~/projects/brave/browser-laptop (cloned from https://github.com/brave/browser-laptop)  
 ~/projects/brave/electron (cloned from https://github.com/brave/electron) 
 
-Build electron by running `python script\bootstrap.py -v --target_arch=x64` followed by `npm run browser-build[-windows]`(_Include `-windows` without brackets only if you are on Windows. Use `-linux` if you are on Linux_).
+Build electron by doing the following:
+
+    > python script\bootstrap.py -v --target_arch=x64
+    > ...
+    > npm run browser-build-windows
+
+The _bootstrap.py_ script will take several minutes to complete. In the example above, our build targets Windows, which is why our command ends with `-windows`. Use `-linux` if you are on Linux. Building will take even longer than _bootstrapping_. Be prepared to wait several minutes for both of these commands to finish.
 
 The bootstrap command downloads the needed Chromium sources. The `npm run browser-build` command builds and copies the browser to where it needs to go (inside the browser-laptop project) so that `npm start` will work.
 
