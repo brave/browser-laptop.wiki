@@ -46,3 +46,8 @@ If Brave does not detect your Flash installation on Linux:
 
 1. Create `/usr/lib/pepperflashplugin-nonfree/` if it doesn't already exist.
 2. In it, copy `libpepflashplayer.so` and `manifest.json` from a working Chrome/chromium profile directory.
+
+To check if Flash is installed and enabled:
+
+1. Go to homestarrunner.com.
+2. You should see a placeholder telling you to right-click to run Flash.
