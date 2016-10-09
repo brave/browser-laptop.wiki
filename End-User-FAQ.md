@@ -51,7 +51,7 @@ Inside Brave:
 
 1. Navigate to `about:preferences` in Brave
 2. Go to the `Security` tab
-3. Check on `Use Dashlane (requires Dashlane Application)`
+3. From the dropdown, select `Dashlane (requires application)`
 
 
 Inside Dashlane on Windows (macOS requires no extra setup inside Dashlane):
@@ -68,7 +68,7 @@ To set it up please follow these steps:
 
 1. Navigate to `about:preferences` in Brave
 2. Go to the `Security` tab
-3. Check on `Use 1Password (requires 1Password Application)`
+3. From the dropdown, select `1Password (requires application)`
 
 1Password for Windows does not (yet) recognize the code signature for Brave, and until then you will need to disable the signature check on Windows with: `Help -> Advanced -> Verify web browser code signature`
 
