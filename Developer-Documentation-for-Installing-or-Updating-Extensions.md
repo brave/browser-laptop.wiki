@@ -1,6 +1,6 @@
-# Extension install / update 
+# Installing or Updating Extensions 
 
-## Where extensions are installed to:
+## Locating Extensions:
 
 Chrome installs extensions into:
  `~/Library/Application\ Support/Google/Chrome/Default/Extensions/[extensionId]`
