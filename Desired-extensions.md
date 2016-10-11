@@ -20,3 +20,4 @@ If there's already an open issue, follow the link and use the `Add your reaction
 - Video Speed Controls like [Video Speed Controller](https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk)
 - the ultimate for security would be NoScript; then something like Session Manager would be nice for convenience 
 - [FB Purity](http://www.fbpurity.com/)
+- [Norton Family] - tracked with [issue #4675] (https://github.com/brave/browser-laptop/issues/4675)
