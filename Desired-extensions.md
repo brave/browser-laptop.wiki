@@ -21,3 +21,5 @@ If there's already an open issue, follow the link and use the `Add your reaction
 - the ultimate for security would be NoScript; then something like Session Manager would be nice for convenience 
 - [FB Purity](http://www.fbpurity.com/)
 - [Norton Family] (https://chrome.google.com/webstore/detail/norton-family/napjheenlliimoedooldaalpjfidlidp) - tracked with [issue #4675] (https://github.com/brave/browser-laptop/issues/4675)
+- Grammarly
+- Enpass
