@@ -19,6 +19,7 @@
 	- [Do you support Linux?](#do-you-support-linux)
 	- [How do I turn on Browser Fingerprinting Protection and make sure that it's working?](#how-do-i-turn-on-browser-fingerprinting-protection-and-make-sure-that-its-working)
 	- [Updates are available but applying them doesn't work on macOS](#updates-are-available-but-applying-them-doesnt-work-on-macos)
+	- [Why is the address bar not working?](#why-is-the-address-bar-not-working)
 
 <!-- tocstop -->
 
@@ -157,3 +158,10 @@ This seems to be a problem that can happen very infrequently with Squirrel updat
 It should work now.
 
 Open a terminal ~/Library/Application\ Support/com.electron.brave.ShipIt/
+
+## Why is the address bar not working?
+
+This problem may occur if you have previously installed Brave 0.11.2. It was fixed in 0.11.3 ([#2956](https://github.com/brave/browser-laptop/issues/2956)) and 0.11.6 ([#3275](https://github.com/brave/browser-laptop/issues/3275)), but the issue still occurs for some users.
+
+1. Go to Preferences > Search (about:preferences#search).
+2. Select a search engine from the list.
