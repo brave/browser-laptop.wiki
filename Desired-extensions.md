@@ -25,3 +25,4 @@ If there's already an open issue, follow the link and use the `Add your reaction
 - Enpass
 - MyWot
 - uBlock Origin (or any other element blocking equivalent)
+- Magic Actions for YouTube
