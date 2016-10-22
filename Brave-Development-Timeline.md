@@ -124,9 +124,9 @@ This phase adds more privacy features and will allow users to control/override b
 - [ ] Draft spec for sync
 - [ ] New tab page
 - [ ] HTML cosmetic filters
-- [ ] Android - Tab based UI
+- [x] Android - Tab based UI
 - [ ] Android - Fingerprinting protection, NoScript
-- [ ] Import from other browsers
+- [x] Import from other browsers
 - [ ] iOS - Localization
 
 ### Releases
