@@ -29,3 +29,5 @@ If there's already an open issue, follow the link and use the `Add your reaction
 - uBlock Origin (or any other element blocking equivalent)
 - Magic Actions for YouTube
 - Lazarus Form Recovery
+- [Redux DevTools](https://github.com/zalmoxisus/redux-devtools-extension)
+- [React DevTools](https://github.com/facebook/react-devtools)
