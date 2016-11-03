@@ -31,7 +31,7 @@ This install will take a while. Kick it off, take a break, and come back later t
 [Download link](https://slproweb.com/products/Win32OpenSSL.html)
 
 It's very important that you:
-* pick the correct version ([32-bit](https://slproweb.com/download/Win32OpenSSL-1_0_1t.exe) or [64-bit](https://slproweb.com/download/Win64OpenSSL-1_0_1t.exe), depending on your system)
+* pick the correct version ([32-bit](https://slproweb.com/download/Win32OpenSSL-1_1_0b.exe) or [64-bit](https://slproweb.com/download/Win64OpenSSL-1_1_0b.exe), depending on your system)
 * don't change the install path. It must be left as the default.
 
 _**NOTE**: If you don't install this properly, you'll see an error like this when running npm install:_
