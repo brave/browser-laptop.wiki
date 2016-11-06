@@ -37,9 +37,10 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 5. [ ] Test that about:extensions loads
 6. [ ] Test that about:history loads history
 7. [ ] Test that about:passwords loads
-8. [ ] Test that about:preferences changing a preference takes effect right away
-9. [ ] Test that about:preferences language change takes effect on re-start
-10. [ ] Test that about.com without the http protocol is loaded from URL bar
+8. [ ] Test that about:styles loads
+9. [ ] Test that about:preferences changing a preference takes effect right away
+10. [ ] Test that about:preferences language change takes effect on re-start
+11. [ ] Test that about.com without the http protocol is loaded from URL bar
 
 
 ## Bookmarks
