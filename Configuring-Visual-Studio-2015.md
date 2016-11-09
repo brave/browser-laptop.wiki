@@ -1,1 +1,0 @@
-Please see the new wiki entry, [Building on Windows](https://github.com/brave/browser-laptop/wiki/Building-on-Windows)
