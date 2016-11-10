@@ -51,4 +51,4 @@ Be super sure that <version> is replaced with the version you wish to use.
 4. [ ] `git push heroku master`
 
 ## Update data files
-1. Push out data files to match the ones used in browser-laptop master.
+1. [ ] Push out data files to match the ones used in browser-laptop master.
