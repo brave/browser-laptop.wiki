@@ -49,3 +49,6 @@ Be super sure that <version> is replaced with the version you wish to use.
 2. [ ] Modify `NODE_MODULES_CACHE` env. var. to force node_modules reload (`NODE_MODULES_CACHE=false`)
 3. [ ] Commit empty change for Heroku (`git commit -am 'install electron symbols for 1.3.3, remove old version' --allow-empty`)
 4. [ ] `git push heroku master`
+
+## Update data files
+1. Push out data files to match the ones used in browser-laptop master.
