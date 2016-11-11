@@ -32,3 +32,5 @@ If there's already an open issue, follow the link and use the `Add your reaction
 - [Redux DevTools](https://github.com/zalmoxisus/redux-devtools-extension)
 - [React DevTools](https://github.com/facebook/react-devtools)
 - [SpeakIt](https://chrome.google.com/webstore/detail/speakit/pgeolalilifpodheeocdmbhehgnkkbak)
+- Pretty JSON view (Validate and view JSON documents)
+- Page translate using Google Translate
