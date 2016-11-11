@@ -20,7 +20,7 @@
 	- [How do I turn on Browser Fingerprinting Protection and make sure that it's working?](#how-do-i-turn-on-browser-fingerprinting-protection-and-make-sure-that-its-working)
 	- [Updates are available but applying them doesn't work on macOS](#updates-are-available-but-applying-them-doesnt-work-on-macos)
 	- [Why is the address bar not working?](#why-is-the-address-bar-not-working)
-
+        - [How do I set my default search engine?](#how-do-i-set-my-default-search-engine)
 <!-- tocstop -->
 
 
@@ -162,6 +162,8 @@ Open a terminal ~/Library/Application\ Support/com.electron.brave.ShipIt/
 ## Why is the address bar not working?
 
 This problem may occur if you have previously installed Brave 0.11.2. It was fixed in 0.11.3 ([#2956](https://github.com/brave/browser-laptop/issues/2956)) and 0.11.6 ([#3275](https://github.com/brave/browser-laptop/issues/3275)), but the issue still occurs for some users.
+
+## How do I set my default search engine?
 
 1. Go to Preferences > Search (about:preferences#search).
 2. Select a search engine from the list.
