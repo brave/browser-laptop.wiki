@@ -93,8 +93,9 @@ To run these, you'll need to open up a new Powershell prompt and navigate to the
 
 **NOTE**: _If you're on Windows 7, you may need to install [Windows Management Framework](https://www.microsoft.com/en-us/download/details.aspx?id=40855) (which includes a newer Powershell) before you can run the scripts._
 
+You'll also need rimraf: `npm install rimraf -g`
 
-Once you've ran that, you can run some of the scripts:
+Once you've done that, you can run some of the scripts:
 
 #### npm run win-fixnpm
 This task fixes an issue with the current version of node.js and node-gyp. If you try to do an `npm install` without this, you'll run into the error:
