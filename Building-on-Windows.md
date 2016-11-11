@@ -57,10 +57,6 @@ Let's check the system PATH variable. Changes **shouldn't be required if you fol
 
 Depending on your system, a reboot may be required for these variable changes to take effect.
 
-### Others
-* To run the PowerShell scripts, you'll need rimraf: `npm install rimraf -g`
-* You may need to install Windows SDK 8.1, for example if you're on Windows 10. [Download link](https://developer.microsoft.com/en-us/windows/downloads/windows-8-1-sdk)
-
 ## Getting the code
 Open a new command window (make sure it's the shell you picked for your Git client). Pick a parent directory on your machine and run a `git clone`.
 ```
@@ -96,6 +92,7 @@ To run these, you'll need to open up a new Powershell prompt and navigate to the
 `Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned -Force`
 
 **NOTE**: _If you're on Windows 7, you may need to install [Windows Management Framework](https://www.microsoft.com/en-us/download/details.aspx?id=40855) (which includes a newer Powershell) before you can run the scripts._
+
 
 Once you've ran that, you can run some of the scripts:
 
