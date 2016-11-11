@@ -20,7 +20,7 @@
 	- [How do I turn on Browser Fingerprinting Protection and make sure that it's working?](#how-do-i-turn-on-browser-fingerprinting-protection-and-make-sure-that-its-working)
 	- [Updates are available but applying them doesn't work on macOS](#updates-are-available-but-applying-them-doesnt-work-on-macos)
 	- [Why is the address bar not working?](#why-is-the-address-bar-not-working)
-        - [How do I set my default search engine?](#how-do-i-set-my-default-search-engine)
+	- [How do I set my default search engine?](#how-do-i-set-my-default-search-engine)
 <!-- tocstop -->
 
 
