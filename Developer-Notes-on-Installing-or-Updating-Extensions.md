@@ -41,7 +41,7 @@ Start by _cloning_ Brave's fork of Electron:
 
 Once you've cloned Electron, you will need to download all necessary build dependencies. Included in the `.\script` directory is `bootstrap.py`—a Python script that retrieve these dependencies for you.
 
-    > python script\bootstrap.py -v --target_arch=x64
+    > python script/bootstrap.py -v --target_arch=x64
 
 In the above example, we use the `-v` argument for _verbose output_, and the `--target_arch` parameter to specify the platform we're targeting. _Bootstrapping_ will take several minutes to complete.
 
