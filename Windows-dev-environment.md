@@ -1,10 +1,10 @@
 ## Installing the prerequisites
 
 ### Git
-Here are some popular clients you can choose from:
-
+Git for Windows is a good choice because it includes MinGW (Minimalist GNU for Windows)
 * [Download link - Git for Windows](https://git-for-windows.github.io/)
-* [Download link - GitHub desktop client](https://desktop.github.com/)
+
+Besides supporting all of the git commands you know and love, you can import your dotfiles from Mac or Linux to help make dev easier.
 
 ### node.js
 [Download link](https://nodejs.org/en/)
