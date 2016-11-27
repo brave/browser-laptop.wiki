@@ -23,3 +23,13 @@ Based on our understanding of Priority, we can triage issues accordingly:
 3. Medium Priority - Next major milestone. (1.1.0 instead of 1.0.1 for example)
 4. Low Priority - Next major milestone or contributor backlog.
 5. Won't Fix - Contributor backlog.
+
+## How to add/remove labels
+
+- Add `bug` to any bug (this will make it easy to find issues which should be fixed actually)
+- Add `Info-needed` to issues which additional information should be provided
+- Remove `Info-needed` from issues which additional information was provided
+- Add `Duplicate` to duping issues
+- Add labels under `feature` to major features (eg. `feature/autofill`)
+- Add labels under `misc` to minor/general features (eg. `misc/favicon`)
+- Add labels under `OS` to issues which are specific to each platform (eg. `OS/Windows`)
