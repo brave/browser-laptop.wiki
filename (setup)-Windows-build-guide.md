@@ -98,7 +98,7 @@ You'll also need rimraf: `npm install rimraf -g`
 Once you've done that, you can run some of the scripts:
 
 #### npm run win-fixnpm
-This task fixes an issue with the current version of node.js and node-gyp. If you try to do an `npm install` without this, you'll run into the error:
+This should no longer be needed; it fixes an issue that is [documented on GitHub in the nodejs/node repo](https://github.com/nodejs/node/issues/7286) (and has since been fixed). With previous versions of node.js and node-gyp. If you tried to do an `npm install` without this fix, you'll run into the error:
 `error C2373: '__pfnDliNotifyHook2': redefinition; different type modifiers`. Of course, it's hard to see that error when npm buries that under the entire dependency tree and only shows the parent error:
 ```
 npm ERR! abp-filter-cpp@1.1.14 preinstall: `npm install bloom-filter-cpp && npm install hashset-cpp`
