@@ -99,7 +99,10 @@ You'll also need rimraf: `npm install rimraf -g`
 
 Once you've done that, you can run some of the scripts:
 
-## npm run win-fixnpm
+## npm run win-renpm
+This task will clear your ~/.electron and ./node_modules folders and re-run `npm install`. Useful for when new versions of electron are released.
+
+## npm run win-fixnpm (older versions of node/npm)
 This should no longer be needed; it fixes an issue that is [documented on GitHub in the nodejs/node repo](https://github.com/nodejs/node/issues/7286) (and has since been fixed). With previous versions of node.js and node-gyp. If you tried to do an `npm install` without this fix, you'll run into the error:
 `error C2373: '__pfnDliNotifyHook2': redefinition; different type modifiers`. Of course, it's hard to see that error when npm buries that under the entire dependency tree and only shows the parent error:
 ```
@@ -109,9 +112,6 @@ npm ERR! Exit status 1
 This script implements a [fix described on Stack Overflow](https://stackoverflow.com/questions/38149603/npm-install-fails-with-error-c2373-with-vs2015-update-3). Once this is ran, your npm install will now work.
 
 _**NOTE**: this script is safe to run multiple times; it won't modify anything unless it's necessary._
-
-## npm run win-renpm
-This task will clear your ~/.electron and ./node_modules folders and re-run `npm install`. Useful for when new versions of electron are released.
 
 # Running
 You need to open two command line windows.
