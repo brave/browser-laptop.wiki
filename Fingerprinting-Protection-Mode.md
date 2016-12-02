@@ -10,6 +10,7 @@ Because most browser fingerprinting defense requires disabling web features that
 * [WebGL fingerprinting](https://amiunique.org/faq)
 * [AudioContext fingerprinting](https://audiofingerprint.openwpm.com/)
 * [WebRTC IP leakage](https://github.com/brave/browser-laptop/issues/260)
+* [Battery Status fingerprinting](https://github.com/brave/browser-laptop/issues/1885) (disabled in general, not just when FP mode is turned on)
 
 ## How to check that it's working
 
@@ -17,7 +18,6 @@ See https://github.com/brave/browser-laptop/wiki/End-User-FAQ#how-do-i-turn-on-b
 
 ## TODO
 
-* [Battery Status fingerprinting](https://github.com/brave/browser-laptop/issues/1885)
 * [Double-key HSTS/HPKP](https://trac.torproject.org/projects/tor/ticket/6458) (and cookies/localstorage)?
 * Decrease JS timer resolution
 * Differentiate between 3rd party and 1st party fingerprinting vectors. (We can be less strict about blocking 1st party fingerprinting for people who have 1st party cookies enabled anyway.)
