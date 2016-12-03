@@ -104,6 +104,7 @@ Pinned tabs are a handy way to keep your favorite sites one click away. When pin
 ## How do I make Brave my default browser?
 
 On **macOS** you can do this from System Preferences -> General -> Default web browser.
+![Default web browser](https://cloud.githubusercontent.com/assets/19424103/20857183/b0a00dd0-b8e9-11e6-9fcf-17620399d8a6.png)
 
 On **Windows** you can set the default browser from within Control Panel. On Windows 7 this is located at: `Control Panel\Programs\Default Programs\Set Default Programs`.
 
