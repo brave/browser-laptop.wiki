@@ -14,7 +14,6 @@
 	- [Pinned tabs](#pinned-tabs)
 	- [How do I make Brave my default browser?](#how-do-i-make-brave-my-default-browser)
 	- [Do you have developer tools?](#do-you-have-developer-tools)
-	- [Where are the developer tools?](#where-are-the-developer-tools)
 	- [Can I have Brave in my language?](#can-i-have-brave-in-my-language)
 	- [Do you support Linux?](#do-you-support-linux)
 	- [How do I turn on Browser Fingerprinting Protection and make sure that it's working?](#how-do-i-turn-on-browser-fingerprinting-protection-and-make-sure-that-its-working)
@@ -116,11 +115,7 @@ On **Windows 10** there is an option under Default apps (search for "default pro
 
 ## Do you have developer tools?
 
-Yes, the same as Chrome's developer tools. They are accessible via the menu: `View -> Toggle Developer Tools menu` (if you're on Windows hit Alt to show the menu).
-
-## Where are the developer tools?
-
-The developer tools may be accessed via the View menu or through the CMD+ALT+i and CMD+ALT+j shortcut keys.
+Yes, the same as Chrome's developer tools. They are accessible via the menu `View -> Toggle Developer Tools` (if you're on Windows hit <kbd>Alt</kbd> to show the menu) or through the shortcut keys <kbd>Ctrl+Alt+I</kbd> and <kbd>Ctrl+Alt+J</kbd> (<kbd>Cmd+Alt+I</kbd> and <kbd>Cmd+Alt+J</kbd> on macOS).
 
 ## Can I have Brave in my language?
 
