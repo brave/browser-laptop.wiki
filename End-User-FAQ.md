@@ -161,7 +161,7 @@ Open a terminal ~/Library/Application\ Support/com.electron.brave.ShipIt/
 
 ## Why is the address bar not working?
 
-This problem may occur if you have previously installed Brave 0.11.2. It was fixed in 0.11.3 ([#2956](https://github.com/brave/browser-laptop/issues/2956)) and 0.11.6 ([#3275](https://github.com/brave/browser-laptop/issues/3275)), but the issue still occurs for some users.
+This problem may occur if you have previously installed Brave 0.11.2. It was fixed in 0.11.3 ([#2956](https://github.com/brave/browser-laptop/issues/2956)) and 0.11.6 ([#3275](https://github.com/brave/browser-laptop/issues/3275)), but the issue still occurs for some users. To fix the problem, please follow [the steps below](#how-do-i-set-my-default-search-engine) to set your default search engine.
 
 ## How do I set my default search engine?
 
