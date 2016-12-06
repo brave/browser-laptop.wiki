@@ -25,7 +25,6 @@ If there's already an open issue, follow the link and use the `Add your reaction
 - [Norton Family] (https://chrome.google.com/webstore/detail/norton-family/napjheenlliimoedooldaalpjfidlidp) - tracked with [issue #4675] (https://github.com/brave/browser-laptop/issues/4675)
 - Grammarly
 - Enpass
-- MyWot
 - uBlock Origin (or any other element blocking equivalent)
 - Magic Actions for YouTube
 - Lazarus Form Recovery
