@@ -35,12 +35,12 @@ It is often easiest to install an extension in Chrome, and inspect the extracted
 
 ## Quickly test out an extension
 
-Open `<browser-laptop>/app/extension.js` and add a block of code alongside the code for `braveExtensionId`, similar to this:
+Open `<browser-laptop>/app/extension.js` and add a block of code after the code for `braveExtensionId`, similar to this:
 
 ```js
-// Manually install only the braveExtension
-registeredExtensions[<extension-id>] = true
-loadExtension(<extension-id>, getExtensionsPath(<path-to-extension>))
+// Test the following extension for support
+extensionInfo.setState('<extension-id>', extensionStates.REGISTERED)
+loadExtension('<extension-id>', getExtensionsPath('<path-to-extension>'))
 ```
 
 The `getExtensionsPath` method attempts to locate the `manifest.json` file. The *Brave Extension* has a generated manifest, but Chrome extensions will have their manifest within `<extensionID>/<extensionVersion>`. Be sure to take this into consideration when providing the `<path-to-extension>` value.
