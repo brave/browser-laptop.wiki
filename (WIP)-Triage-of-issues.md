@@ -32,7 +32,7 @@ DO
 - Remove `Info-needed` from issues which additional information was provided
 - Add `Duplicate` to duping issues
 - Add labels under `feature` to major features (eg. `feature/autofill`)
-- Add labels under `misc` to minor/general features (eg. `misc/favicon`)
+- Add labels under `misc` to minor or general features (eg. `misc/favicon`)
 - Add labels under `OS` to issues which are specific to each platform (eg. `OS/Windows`)
 
 DO NOT
