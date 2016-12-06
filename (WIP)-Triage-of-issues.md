@@ -26,6 +26,7 @@ Based on our understanding of Priority, we can triage issues accordingly:
 
 ## How to add/remove labels
 
+DO
 - Add `bug` to any bug (this will make it easy to find issues which should be fixed actually)
 - Add `Info-needed` to issues which additional information should be provided
 - Remove `Info-needed` from issues which additional information was provided
@@ -33,3 +34,7 @@ Based on our understanding of Priority, we can triage issues accordingly:
 - Add labels under `feature` to major features (eg. `feature/autofill`)
 - Add labels under `misc` to minor/general features (eg. `misc/favicon`)
 - Add labels under `OS` to issues which are specific to each platform (eg. `OS/Windows`)
+
+DO NOT
+- Remove the other labels, if any, from issues labelled with `Duplicate`
+- Add labels under `OS` to multi-platform issues
