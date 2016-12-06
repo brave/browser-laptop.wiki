@@ -21,11 +21,12 @@ If there's already an open issue, follow the link and use the `Add your reaction
 - RSS subscription tool(s), ideally allowing user choice of readers like [RSS Subscription Extension](https://chrome.google.com/webstore/detail/rss-subscription-extensio/bmjffnfcokiodbeiamclanljnaheeoke)
 - Video Speed Controls like [Video Speed Controller](https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk)
 - the ultimate for security would be NoScript; then something like Session Manager would be nice for convenience 
+- uBlock Origin (or any other element blocking equivalent)
+- [uMatrix](https://github.com/gorhill/uMatrix) like functionality (allow user to block elements by type as well as domain, and support fine grained rules), tracked by [issue #1691](https://github.com/brave/browser-laptop/issues/1691)
 - [FB Purity](http://www.fbpurity.com/)
 - [Norton Family] (https://chrome.google.com/webstore/detail/norton-family/napjheenlliimoedooldaalpjfidlidp) - tracked with [issue #4675] (https://github.com/brave/browser-laptop/issues/4675)
 - Grammarly
 - Enpass
-- uBlock Origin (or any other element blocking equivalent)
 - Magic Actions for YouTube
 - Lazarus Form Recovery
 - [Redux DevTools](https://github.com/zalmoxisus/redux-devtools-extension)
