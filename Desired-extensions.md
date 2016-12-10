@@ -8,7 +8,12 @@ If there's already an open issue, follow the link and use the `Add your reaction
 - Silverlight
 - Nanomsg
 - WebEx
+- RoboForm
+- Avira Browser Safety
+- AddToAny
+- Web Of Trust
 - KeePassX autofill - tracked with [issue #2060](https://github.com/brave/browser-laptop/issues/2060)
+- Discoverly for Gmail
 - Evernote
 - OneTab
 - [React Developer Tools](https://github.com/facebook/react-devtools) - tracked with [issue #2716](https://github.com/brave/browser-laptop/issues/2716)
