@@ -96,7 +96,7 @@ There are two key locations to remember:
 - `%APPDATA%\brave`: this is where the SESSION data gets installed to
 
 The binaries are in a directory structure like this:
-- %USERPROFILE%\AppData\Local\brave
+- `%USERPROFILE%\AppData\Local\brave`
   - app-0.12.13
     - Brave.exe
     - all other files created in the packaging process
@@ -111,11 +111,37 @@ The binaries are in a directory structure like this:
   - Update.VisualElementsManifest.xml
 
 With the exception of a log file, nothing in the SESSION directory is touched by Squirrel. Here are some files that are included there:
-- %APPDATA%\brave
+- `%APPDATA%\brave`
   - session-store-1 _(contains all your bookmarks, current windows, most recently closed windows, preferences and really important settings. [See our docs to learn more](https://github.com/brave/browser-laptop/blob/master/docs/state.md))_
   - updateLog.log _(contains logs captured when updates were checked during program execution)_
   - ledger-* _(files used for Brave Payments)_
 
 ## How does Brave know to update itself?
+There is a [file called Updater.js](https://github.com/brave/browser-laptop/blob/master/app/updater.js) which has the logic to check for updates and (when ready) to quit / install / re-launch Brave.  This wraps the `electron.autoUpdater` functionality exposed by electron and is used in `app/index.js`. The important parts of this file you'll want to see (just search for these):
+- `checkForUpdate`
+- `autoUpdater.on('update-downloaded'`
+- `quitAndInstall`
 
 ## What happen when an update is available?
+When the above (Updater.js) finds an update, it'll ask the user if they want to restart with the latest update. At this point, it's put the downloaded content into the `%USERPROFILE%\AppData\Local\brave\packages` folder.
+
+If the user says "Yes", Brave will immediately [dump it's state and quit the program](https://github.com/brave/browser-laptop/blob/master/app/index.js#L213). It's important to note that the quitAndInstall method gets called in Electron, which starts the next part of the process.
+
+## The actual upgrade
+This is where the new directory gets created with the contents of the nupkg. Squirrel then updates any shortcuts that exist with the new location (since it has moved). It's VERY important to note that for this to work, [we have to call setAppUserModelId](https://github.com/brave/browser-laptop/blob/master/app/windowsInit.js#L61).  This basically ties all the shortcuts together using the app ID set by Squirrel.  In our case, this is `com.squirrel.brave.Brave`.
+
+During the install / upgrade process, logs will be updated showing what was updated (notice that multiple shortcuts are updated auto-magically!):
+```
+2016-12-07 13:21:41> ApplyReleasesImpl: Writing files to app directory: C:\Users\brian\AppData\Local\brave\app-0.12.13
+2016-12-07 13:21:45> ApplyReleasesImpl: Squirrel Enabled Apps: [C:\Users\brian\AppData\Local\brave\app-0.12.13\Brave.exe,C:\Users\brian\AppData\Local\brave\app-0.12.13\Brave_ExecutionStub.exe]
+2016-12-07 13:21:47> ApplyReleasesImpl: Processing shortcut 'C:\Users\brian\AppData\Roaming\Microsoft\Internet Explorer\Quick Launch\User Pinned\TaskBar\Brave.lnk'
+2016-12-07 13:21:47> ApplyReleasesImpl: Old shortcut target: 'C:\Users\brian\AppData\Local\brave\Update.exe'
+2016-12-07 13:21:47> ApplyReleasesImpl: New shortcut target: 'C:\Users\brian\AppData\Local\brave\Update.exe'
+2016-12-07 13:21:47> ApplyReleasesImpl: Old iconPath is: 'C:\Users\brian\AppData\Local\brave\app-0.12.13\Brave.exe'
+2016-12-07 13:21:47> ApplyReleasesImpl: Setting iconPath to: 'C:\Users\brian\AppData\Local\brave\app-0.12.13\Brave.exe'
+```
+
+## Can we hook into install/upgrade events?
+Why yes, we can. [We have a script specifically for doing that](https://github.com/brave/browser-laptop/blob/master/app/windowsInit.js). This makes use of a Brave owned fork of [Electron Squirrel Startup](https://github.com/brave/electron-squirrel-startup). A good example of where we needed this logic was to prevent a shortcut from being put on the desktop after every release.
+
+This would be the place we want to investigate resetting the default browser setting (which is lost during the upgrade). For more info, see https://github.com/brave/browser-laptop/issues/5246  
