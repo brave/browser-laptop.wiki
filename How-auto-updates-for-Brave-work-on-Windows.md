@@ -1,0 +1,90 @@
+# TL;DR
+The Windows version of Brave uses the open source library [Squirrel](https://github.com/Squirrel/Squirrel.Windows) for keeping itself up-to-date
+
+# The much longer version
+
+## Creating a package
+Here's everything you need to know to start from scratch.
+- Setup your environment (clone / npm install). [Check this doc for help if you're having trouble](https://github.com/brave/browser-laptop/wiki/(setup)-Windows-build-guide)
+```
+git clone git@github.com:brave/browser-laptop.git
+cd browser-laptop
+npm install
+```
+- build the package and then build the installer
+```
+set CHANNEL=dev
+npm run build-package
+```
+
+The package gets put into a folder like `.\Brave-win32-x64\`. This will contain all the files you need to actually run Brave without having to use `npm run watch` and `npm start`. These files are what get put into the installer.
+
+## Building the installer
+
+**NOTE**: _you won't be able to build the installer unless you are an employee of Brave Software since it uses an authenticode certificate which must be kept private_
+```
+set CERT="c:\path-to-cert-here"
+set CERT_PASSWORD="authenticode cert password here"
+npm run build-installer
+```
+
+Running the above will execute [`tools/buildInstaller.js`](https://github.com/brave/browser-laptop/blob/cfd2b5ddb9faa7901709610f5b03ea269b21d392/tools/buildInstaller.js#L64) which uses the [Electron Installer](https://github.com/electron/windows-installer/) package to build the signed installers. Here's what the code for that looks like:
+```javascript
+var electronInstaller = require('electron-winstaller')
+var resultPromise = electronInstaller.createWindowsInstaller({
+  appDirectory: buildDir,
+  outputDirectory: outDir,
+  title: 'Brave',
+  authors: 'Brave Software',
+  loadingGif: 'res/brave_splash_installing.gif',
+  setupIcon: 'res/brave_installer.ico',
+  iconUrl: 'https://brave.com/favicon.ico',
+  signWithParams: format('-a -fd sha256 -f "%s" -p "%s" -t http://timestamp.verisign.com/scripts/timstamp.dll', path.resolve(cert), certPassword),
+  exe: 'Brave.exe'
+})
+resultPromise.then(() => {
+  cmds = [
+    `mv ${outDir}/Setup.exe ${outDir}/BraveSetup-${arch}.exe`,
+    `mv ${outDir}/Setup.msi ${outDir}/BraveSetup-${arch}.msi`
+  ]
+  execute(cmds, {}, console.log.bind(null, 'done'))
+}, (e) => console.log(`No dice: ${e.message}`))
+```
+
+At the end of this snippet, you'll have an EXE and MSI installer.
+
+## What happens when the installer is being built?
+It's important to note that behind the scenes, the `electronInstaller` object is configuring a nuget package which includes [Squirrel](https://github.com/Squirrel/Squirrel.Windows). The file which contains the important stuff is called `template.nuspectemplate` and looks like this:
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id><%- name %></id>
+    <title><%- title %></title>
+    <version><%- version %></version>
+    <authors><%- authors %></authors>
+    <owners><%- owners %></owners>
+    <iconUrl><%- iconUrl %></iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description><%- description %></description>
+    <copyright><%- copyright %></copyright>
+  </metadata>
+  <files>
+    <file src="locales\**" target="lib\net45\locales" />
+    <file src="resources\**" target="lib\net45\resources" />
+    <file src="*.bin" target="lib\net45" />
+    <file src="*.dll" target="lib\net45" />
+    <file src="*.pak" target="lib\net45" />
+    <file src="*.txt" target="lib\net45" />
+    <file src="Update.exe" target="lib\net45\squirrel.exe" />
+    <file src="icudtl.dat" target="lib\net45\icudtl.dat" />
+    <file src="LICENSE" target="lib\net45\LICENSE" />
+    <file src="LICENSES.chromium.html" target="lib\net45\LICENSES.chromium.html" />
+    <file src="<%- exe %>" target="lib\net45\<%- exe %>" />
+  </files>
+</package>
+```
+
+These fields get filled out by the code in the electronInstaller object.  There are a few important fields under the files section:
+- Update.exe: this is key to how Squirrel gets used. Instead of launching into your executable, you launch into this Squirrel executable which can check for updates. Launching this will get you to the most recent version of the product.
+- <%- exe %>: this gets filled in when the installer is being created and in our case would be `Brave.exe`.
