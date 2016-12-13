@@ -88,3 +88,34 @@ It's important to note that behind the scenes, the `electronInstaller` object is
 These fields get filled out by the code in the electronInstaller object.  There are a few important fields under the files section:
 - Update.exe: this is key to how Squirrel gets used. Instead of launching into your executable, you launch into this Squirrel executable which can check for updates. Launching this will get you to the most recent version of the product.
 - <%- exe %>: this gets filled in when the installer is being created and in our case would be `Brave.exe`.
+
+## Where does this get installed to?
+
+There are two key locations to remember:
+- `%USERPROFILE%\AppData\Local\brave`: this is where the binaries get installed to
+- `%APPDATA%\brave`: this is where the SESSION data gets installed to
+
+The binaries are in a directory structure like this:
+- %USERPROFILE%\AppData\Local\brave
+  - app-0.12.13
+    - Brave.exe
+    - all other files created in the packaging process
+  - app-0.12.14
+    - Brave.exe
+    - all other files created in the packaging process
+  - packages
+    - temp files; for example the nupkg file, the RELEASE file, etc.
+  - app.ico
+  - SquirrelSetup.log _(contains lots of great info for troubleshooting! these are the logs from when the install or upgrade takes place)_
+  - Update.exe _(our entry point into Brave)_
+  - Update.VisualElementsManifest.xml
+
+With the exception of a log file, nothing in the SESSION directory is touched by Squirrel. Here are some files that are included there:
+- %APPDATA%\brave
+  - session-store-1 _(contains all your bookmarks, current windows, most recently closed windows, preferences and really important settings. [See our docs to learn more](https://github.com/brave/browser-laptop/blob/master/docs/state.md))_
+  - updateLog.log _(contains logs captured when updates were checked during program execution)_
+  - ledger-* _(files used for Brave Payments)_
+
+## How does Brave know to update itself?
+
+## What happen when an update is available?
