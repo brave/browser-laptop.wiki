@@ -1,6 +1,8 @@
-We have a [development timeline](https://github.com/brave/browser-laptop/wiki/Brave-Development-Timeline) if you'd like to see what features are planned and which are coming soon
+- We have a [development timeline](https://github.com/brave/browser-laptop/wiki/Brave-Development-Timeline) if you'd like to see what features are planned and which are coming soon
 
-If you have questions about the features Brave offers, [check out the FAQ](https://github.com/brave/browser-laptop/wiki/End-User-FAQ)
+- We also have a community which you can participate in! [Come join us](https://community.brave.com/) if you run into a bug, have questions, want to request a feature, or if you just want to say hi :blush: 
+
+If you have questions about the features Brave offers, please [check out the FAQ](https://github.com/brave/browser-laptop/wiki/End-User-FAQ)
 
 *For other specific issues, see the navigation bar over here* =========>>
 
