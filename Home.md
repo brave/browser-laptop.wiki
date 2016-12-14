@@ -65,3 +65,10 @@ Documentation is extremely important. There are lots of areas we can improve:
   * Check out the [troubleshooting page](https://github.com/brave/browser-laptop/wiki/Troubleshooting) if you get stuck
   * Once you're up and running, find an issue to fix
   * Check out our [contributors documentation](https://github.com/brave/browser-laptop/blob/master/.github/CONTRIBUTING.md) for helpful tips
+
+## Deep dive: technical documentation
+While detailed documentation is limited, we have a few great wiki entries which may help you understand the code-base and the behavior of Brave. Please feel free to edit them or add new pages as you learn more :smile: 
+
+- [Overview of the siteDetail object](https://github.com/brave/browser-laptop/wiki/Overview-of-the-siteDetail-object)
+
+- [How auto updates for Brave work on Windows](https://github.com/brave/browser-laptop/wiki/How-auto-updates-for-Brave-work-on-Windows)
