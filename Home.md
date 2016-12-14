@@ -72,3 +72,5 @@ While detailed documentation is limited, we have a few great wiki entries which 
 - [Overview of the siteDetail object](https://github.com/brave/browser-laptop/wiki/Overview-of-the-siteDetail-object)
 
 - [How auto updates for Brave work on Windows](https://github.com/brave/browser-laptop/wiki/How-auto-updates-for-Brave-work-on-Windows)
+
+- [Chromium Architecture](https://github.com/brave/browser-laptop/wiki/Chromium-Architecture)
