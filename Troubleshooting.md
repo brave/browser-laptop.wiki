@@ -99,5 +99,20 @@ Needs more investigation
 ### Browser starts and opens the window, but never loads the main frame and there is a stack trace in the browser dev console
 This occurs when there is a javascript error in the main window and it is usually a problem with the react code. You can view the stack trace in the browser dev tools (cmd/ctrl-F8)
 
+Also if you are trying to launch Brave with another Electron app such as the Hyper terminal you may experience this problem and see an error like:
+
+```
+Uncaught ReferenceError: AIzaSyAQfxPJiounkhOjODEO5ZieffeBv6yft2Q is not defined browser.js:148
+```
+
+in the browser dev tools. This is caused by both Electron apps setting the same env variable GOOGLE_API_KEY.
+
+You can fix this by running
+
+```
+unset GOOGLE_API_KEY
+```
+
+in your terminal. You can also add that line to your ~/.bashrc so it unsets automatically on terminal load.
 ### Tab displays unknown error message
 This is a crash in the renderer process for the tab and is either a problem with a content script (usually produces a javascript error in the console and doesn't crash) or more likely an issue in electron.
