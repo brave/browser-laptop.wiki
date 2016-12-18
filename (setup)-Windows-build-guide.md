@@ -1,6 +1,8 @@
 - [Installing the prerequisites](#user-content-installing-the-prerequisites)
 - [Getting the code](#user-content-getting-the-code)
 - [Building](#user-content-building)
+- [Useful scripts/tasks](#user-content-useful-scriptstasks)
+- [Running](#user-content-running)
 
 # Installing the prerequisites
 
