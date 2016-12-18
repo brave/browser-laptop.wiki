@@ -5,6 +5,7 @@ If there's already an open issue, follow the link and use the `Add your reaction
 ## Extensions we'd like to have support for
 
 - [Pocket](https://getpocket.com/welcome) - tracked with [issue #516](https://github.com/brave/browser-laptop/issues/516)
+- [toby] (http://www.gettoby.com) - tab manager
 - Silverlight
 - Nanomsg
 - WebEx
