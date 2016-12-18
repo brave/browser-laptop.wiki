@@ -1,3 +1,7 @@
+- [Installing the prerequisites](https://github.com/brave/browser-laptop/wiki/%28setup%29-Windows-build-guide#user-content-installing-the-prerequisites)
+- [Getting the code](https://github.com/brave/browser-laptop/wiki/%28setup%29-Windows-build-guide#user-content-getting-the-code)
+- [Building](https://github.com/brave/browser-laptop/wiki/%28setup%29-Windows-build-guide#user-content-building)
+
 # Installing the prerequisites
 
 ## Git
