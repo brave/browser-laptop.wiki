@@ -1,4 +1,4 @@
-## Testing Brave Payments with Testnet Bitcoin
+## Testing Brave Payments with Testnet Bitcoin (out-of-date)
 **Warning: This page is out of date. The ledger server needs updates to support testnet again, I think -- maybe very small.**
 
 ### Why
