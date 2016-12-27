@@ -1,4 +1,6 @@
 ## Testing Brave Payments with Testnet Bitcoin
+**Warning: This page is out of date. The ledger server needs updates to support testnet again, I think -- maybe very small.**
+
 ### Why
 While testing/developing for Brave Payments, one must buy at least $5 of Bitcoin to get started. 
 Every time browsing data is updated with the Ledger server, >= $5 of Bitcoin must be contributed again.
@@ -24,8 +26,8 @@ Breaking this into a few steps and giving suggested values:
 export TESTNET_DATA_DIR="~/.config/brave-testnet"
 mkdir $TESTNET_DATA_DIR
 
- # define a Ledger server pointed at Bitcoin Testnet, e.g. mine at `ledger-testnet.entropi.info`
-export TESTNET_LEDGER_SERVER_URL="http://ledger-testnet.entropi.info"
+ # define a Ledger server pointed at Bitcoin Testnet, e.g. mine at `ledger-testnet.entropi.info` (NO LONGER AVAILABLE)
+export TESTNET_LEDGER_SERVER_URL="http://ledger-testnet.entropi.info" # NO LONGER AVAILABLE
 
  # run Brave pointing at **TESTNET data directory** and **TESTNET ledger server**
 NODE_ENV=development BRAVE_USER_DATA_DIR=$TESTNET_DATA_DIR LEDGER_SERVER_URL=$TESTNET_LEDGER_SERVER_URL npm run start
