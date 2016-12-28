@@ -142,6 +142,6 @@ During the install / upgrade process, logs will be updated showing what was upda
 ```
 
 ## Can we hook into install/upgrade events?
-Why yes, we can. [We have a script specifically for doing that](https://github.com/brave/browser-laptop/blob/master/app/windowsInit.js). This makes use of a Brave owned fork of [Electron Squirrel Startup](https://github.com/brave/electron-squirrel-startup). A good example of where we needed this logic was to prevent a shortcut from being put on the desktop after every release.
+Why yes, we can. [We have a script specifically for doing that](https://github.com/brave/browser-laptop/blob/master/app/windowsInit.js). This makes use of a Brave owned fork of [Electron Squirrel Startup](https://github.com/brave/electron-squirrel-startup). A good example of where we needed this logic is used is to execute braveDefaults.exe which is used so that Windows sees our application as an HTTP/HTTPS handler.
 
 This would be the place we want to investigate resetting the default browser setting (which is lost during the upgrade). For more info, see https://github.com/brave/browser-laptop/issues/5246  
