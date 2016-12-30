@@ -1,6 +1,6 @@
 - [I'm having a problem loading a website](https://github.com/brave/browser-laptop/wiki#im-having-a-problem-loading-a-website)
 
-- [Contributing code or time](https://github.com/brave/browser-laptop/wiki#contributing)
+- [Contributing code or time](https://github.com/brave/browser-laptop/wiki/Contributing)
 
 - [Deep dive: technical documentation](https://github.com/brave/browser-laptop/wiki#deep-dive-technical-documentation)
 
