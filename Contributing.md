@@ -5,6 +5,7 @@ We've got a great community and encourage everybody to help :smile:
   * Does the issue still happen? Sometimes we fix the problem and don't always close the issue
   * Are there clear steps to reproduce the issue? If not, let's find and document some
   * Is the issue a duplicate? If so, share the issue that is being duplicated in the conversation
+  * See our [Triage of issues page](https://github.com/brave/browser-laptop/wiki/(WIP)-Triage-of-issues) for more info
 
 ## Updating documentation
 Documentation is extremely important. There are lots of areas we can improve:
