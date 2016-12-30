@@ -51,27 +51,6 @@ There are always bugs creeping out there and we'll do our best job to address th
   * Use the built in Help menu (`Help` > `Report an Issue`) to describe your issue to us
   * Similar to reporting an issue, please try to include as many details as possible about your situation
 
-## Contributing
-We've got a great community and encourage everybody to help :smile:
-
-### Help triage issues
-  * One of the easiest ways to help is to [look through our issues tab](https://github.com/brave/browser-laptop/issues)
-  * Does the issue still happen? Sometimes we fix the problem and don't always close the issue
-  * Are there clear steps to reproduce the issue? If not, let's find and document some
-  * Is the issue a duplicate? If so, share the issue that is being duplicated in the conversation
-
-### Updating documentation
-Documentation is extremely important. There are lots of areas we can improve:
-* Having more clear or up-to-date instructions in our [README.md](https://github.com/brave/browser-laptop/blob/master/README.md).
-* Updating the wiki pages here with helpful info
-
-### Work on the code
-  * The [repo's README.md](https://github.com/brave/browser-laptop/blob/master/README.md) has basic instructions on getting your development environment setup
-  * Windows users will want to read the [Building on Windows](https://github.com/brave/browser-laptop/wiki/(setup)-Windows-build-guide) for specific details needed to get up and running
-  * Check out the [troubleshooting page](https://github.com/brave/browser-laptop/wiki/Troubleshooting) if you get stuck
-  * Once you're up and running, find an issue to fix
-  * Check out our [contributors documentation](https://github.com/brave/browser-laptop/blob/master/.github/CONTRIBUTING.md) for helpful tips
-
 ## Deep dive: technical documentation
 While detailed documentation is limited, we have a few great wiki entries which may help you understand the code-base and the behavior of Brave. Please feel free to edit them or add new pages as you learn more :smile: 
 
