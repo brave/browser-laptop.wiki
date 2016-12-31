@@ -31,6 +31,7 @@ DO
 - Add `Info-needed` to issues which additional information should be provided
 - Remove `Info-needed` from issues which additional information was provided
 - Add `Duplicate` to duping issues
+- Add `QA\no qa needed` to issues and PRs which do not require QA tests
 - Add labels under `feature` to major features (eg. `feature/autofill`)
 - Add labels under `misc` to minor or general features (eg. `misc/favicon`)
 - Add labels under `OS` to issues which are specific to each platform (eg. `OS/Windows`)
