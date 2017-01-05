@@ -58,4 +58,6 @@ While detailed documentation is limited, we have a few great wiki entries which 
 
 - [How auto updates for Brave work on Windows](https://github.com/brave/browser-laptop/wiki/How-auto-updates-for-Brave-work-on-Windows)
 
+- [Custom titlebar and menu (Windows only)](https://github.com/brave/browser-laptop/wiki/Custom-titlebar-and-menu-(Windows-only))
+
 - [Chromium Architecture](https://github.com/brave/browser-laptop/wiki/Chromium-Architecture)
