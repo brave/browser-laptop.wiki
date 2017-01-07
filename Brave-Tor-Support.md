@@ -4,9 +4,9 @@ Brave should include an extra-hardened mode suitable for use with Tor, providing
 
 ## Blockers
 
-1. Auto-updating on Linux
+1. Auto-updating on Linux (done)
 2. Use system proxy for Windows auto-updater (https://github.com/brave/browser-laptop/issues/2103)
-3. Renderer sandboxing on Linux
+3. Renderer sandboxing on Linux (in progress)
 
 ## Non-blockers
 
