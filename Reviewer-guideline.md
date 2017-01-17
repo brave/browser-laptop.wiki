@@ -8,9 +8,9 @@ Sometimes a user that is not a reviewer can be used if it is a very localized ch
 
 # Guidelines for reviewing
 
-1. Make sure we want the change, just because there is a PR doesn't mean it's a feature we should be doing.
-2. Make sure it passes existing tests.
-3. Make sure it has new tests if possible, prefer unittests when possible.  We'd rather have features land slower than have untested features.
-4. Try the change if it is testable, this helps make it easier for understanding the code as well.
+1. Make sure we want the change; just because there is a PR doesn't mean it's a feature we should be doing.
+2. Make sure it passes existing tests (check travis-ci logs).
+3. Make sure it has new tests if possible, prefer unit tests when possible.  We'd rather have features land slower than have un-tested features.
+4. Try the change out yourself if it is testable, this helps make it easier for understanding the code as well.
 5. Make sure things are labeled correctly and make sure to add the milestone the PR is being merged into.
-6. Front end: If styles are being added, make sure it is using aphrodite.
+6. Front end: If styles are being added, make sure it is using [Aphrodite](https://github.com/Khan/aphrodite). For more information, please see our [style guidelines](https://github.com/brave/browser-laptop/blob/master/docs/style.md).
