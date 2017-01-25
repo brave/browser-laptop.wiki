@@ -45,3 +45,4 @@ If there's already an open issue, follow the link and use the `Add your reaction
 - Clicky for Slack (https://chrome.google.com/webstore/detail/clicky-for-slack/bllgmdlgbbmijcoecbnmgeoekhebgmac)
 - [Octotree](https://github.com/buunguyen/octotree) & [OctoLinker](https://github.com/OctoLinker/browser-extension)
 - [Stylish](https://userstyles.org/)
+- [WhatFont](https://chrome.google.com/webstore/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm?hl=en)
