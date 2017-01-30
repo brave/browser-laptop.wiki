@@ -136,5 +136,4 @@ The root cause appears to be that Chromium is having a problem with hardware acc
 3. Click Apply and close the window
 4. Launch the shortcut you just changed
 
-Screenshot:
 ![screen shot 2017-01-29 at 10 53 40 pm](https://cloud.githubusercontent.com/assets/4733304/22413542/166aed92-e676-11e6-913a-0346704a5e6e.png)
