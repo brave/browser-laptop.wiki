@@ -125,6 +125,7 @@ This is a crash in the renderer process for the tab and is either a problem with
 This has been reported with several issues:
 - [#1471 - Blank Page on Ubuntu](https://github.com/brave/browser-laptop/issues/1471)
 - [#3180 - Brave does not run properly in Linux Mint 18 XFCE in Virtual Box](https://github.com/brave/browser-laptop/issues/3180)
+- [#3663 - Blank pages after using brave for some minutes](https://github.com/brave/browser-laptop/issues/3663)
 - [#3787 - When opening new tabs web pages are not shown.](https://github.com/brave/browser-laptop/issues/3787)
 - [#4113 - All Pages White, Maybe Crash?](https://github.com/brave/browser-laptop/issues/4113)
 - [#4928 - Consistent blank pages (possible driver issue)](https://github.com/brave/browser-laptop/issues/4928)
