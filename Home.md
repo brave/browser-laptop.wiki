@@ -1,5 +1,7 @@
 - [I'm having a problem loading a website](https://github.com/brave/browser-laptop/wiki#im-having-a-problem-loading-a-website)
 
+- [Brave is always showing a blank page (page is solid white or black)](https://github.com/brave/browser-laptop/wiki/Troubleshooting#window-is-solid-black-or-solid-white-looks-like-a-blank-page)
+
 - [Contributing code or time](https://github.com/brave/browser-laptop/wiki/Contributing)
 
 - [Deep dive: technical documentation](https://github.com/brave/browser-laptop/wiki#deep-dive-technical-documentation)
