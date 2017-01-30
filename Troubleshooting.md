@@ -1,8 +1,8 @@
-[Getting more detailed error information](https://github.com/brave/browser-laptop/wiki/Troubleshooting#getting-more-detailed-error-information)
-[What is the required Node version?](https://github.com/brave/browser-laptop/wiki/Troubleshooting#what-is-the-required-node-version)
-[Issues seen with npm](https://github.com/brave/browser-laptop/wiki/Troubleshooting#issues-seen-with-npm)
-[Browser crashes and startup errors](https://github.com/brave/browser-laptop/wiki/Troubleshooting#browser-crashes-and-startup-errors)
-[Problems when running the executable](https://github.com/brave/browser-laptop/wiki/Troubleshooting#problems-when-running-the-executable)
+- [Getting more detailed error information](https://github.com/brave/browser-laptop/wiki/Troubleshooting#getting-more-detailed-error-information)
+- [What is the required Node version?](https://github.com/brave/browser-laptop/wiki/Troubleshooting#what-is-the-required-node-version)
+- [Issues seen with npm](https://github.com/brave/browser-laptop/wiki/Troubleshooting#issues-seen-with-npm)
+- [Browser crashes and startup errors](https://github.com/brave/browser-laptop/wiki/Troubleshooting#browser-crashes-and-startup-errors)
+- [Problems when running the executable](https://github.com/brave/browser-laptop/wiki/Troubleshooting#problems-when-running-the-executable)
 
 This page has various notes on troubleshooting the installation process and then running the result when not installing from a pre-built package
 
@@ -120,3 +120,22 @@ unset GOOGLE_API_KEY
 in your terminal. You can also add that line to your ~/.bashrc so it unsets automatically on terminal load.
 ## Tab displays unknown error message
 This is a crash in the renderer process for the tab and is either a problem with a content script (usually produces a javascript error in the console and doesn't crash) or more likely an issue in electron.
+
+# Window is solid black or solid white; looks like a blank page
+
+This has been reported with several issues:
+- [#1471 - Blank Page on Ubuntu](https://github.com/brave/browser-laptop/issues/1471)
+- [#3180 - Brave does not run properly in Linux Mint 18 XFCE in Virtual Box](https://github.com/brave/browser-laptop/issues/3180)
+- [#6022 - Blank page when 2 tabs or more](https://github.com/brave/browser-laptop/issues/6022)
+
+The root cause appears to be that Chromium is having a problem with hardware acceleration. Disabling hardware acceleration in our preferences screen (if you're able to get that far) doesn't always work. [We do have a documented issue to make this easier to try](https://github.com/brave/browser-laptop/issues/5513)... but in the meantime, here are some steps you can take.
+
+## Windows
+
+1. Right click the Brave shortcut and pick properties
+2. In the `Target` area, paste in `--disable-gpu` at the end
+3. Click Apply and close the window
+4. Launch the shortcut you just changed
+
+Screenshot:
+![screen shot 2017-01-29 at 10 53 40 pm](https://cloud.githubusercontent.com/assets/4733304/22413542/166aed92-e676-11e6-913a-0346704a5e6e.png)
