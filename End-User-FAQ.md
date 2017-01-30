@@ -20,7 +20,7 @@
 	- [Updates are available but applying them doesn't work on macOS](#updates-are-available-but-applying-them-doesnt-work-on-macos)
 	- [Why is the address bar not working?](#why-is-the-address-bar-not-working)
 	- [How do I set my default search engine?](#how-do-i-set-my-default-search-engine)
-        - [How to set multiple home pages](#how-to-set-multiple-home-pages)
+	- [How to set multiple home pages](#how-to-set-multiple-home-pages)
 <!-- tocstop -->
 
 
