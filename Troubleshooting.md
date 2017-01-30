@@ -1,30 +1,34 @@
-# Troubleshooting
+[Getting more detailed error information](https://github.com/brave/browser-laptop/wiki/Troubleshooting#getting-more-detailed-error-information)
+[What is the required Node version?](https://github.com/brave/browser-laptop/wiki/Troubleshooting#what-is-the-required-node-version)
+[Issues seen with npm](https://github.com/brave/browser-laptop/wiki/Troubleshooting#issues-seen-with-npm)
+[Browser crashes and startup errors](https://github.com/brave/browser-laptop/wiki/Troubleshooting#browser-crashes-and-startup-errors)
+[Problems when running the executable](https://github.com/brave/browser-laptop/wiki/Troubleshooting#problems-when-running-the-executable)
 
 This page has various notes on troubleshooting the installation process and then running the result when not installing from a pre-built package
 
-## Getting more detailed error information
+# Getting more detailed error information
 Starting Brave via the command line will help collect more info. Additionally, we have some environment variables which can be set prior to launch that will output more info.
 
-### Windows
+## Windows
 1. Start > Run > cmd.exe
 2. `cd %userprofile%\AppData\Local\brave`
 3. set any environment variables. For example, to collect more info useful for Brave Payments / ledger:
   - `set LEDGER_PUBLISHER_VERBOSE=true`
 4. run `.\app-0.12.2\Brave.exe` (where app-0.12.2 is the current version of Brave)
 
-### Mac (Linux is similar, just different install path)
+## Mac (Linux is similar, just different install path)
 1. Set environment variables ahead of time OR prepend them to the command ran in step 2
 2. Launch Brave
   - `LEDGER_PUBLISHER_VERBOSE=true /Applications/Brave/Contents/MacOS/Brave
 
 
-## What is the required Node version?
+# What is the required Node version?
 
-Brave does not work with node.js < 5.0. Please use Node 6.1 and node-gyp 3.3.1
+Brave does not work with node.js < 5.0. Please use Node 7 or newer
 
 See [[Upgrading node.js on Debian and Ubuntu]]
 
-## Issues seen with npm
+# Issues seen with npm
 
 While running `npm install` you will likely see lines like the following which may be safely ignored
 
@@ -35,11 +39,11 @@ If this fails on Linux with an error related to `abp-filter-parser-cpp`, try upd
 
 If installing on a new machine with little or no node.js previously installed this can take a long time, especially if you are outside the USA and/or have limited bandwidth. In such cases you may also get timeouts which result in failures due to ECONNRESET messages or similar. If this happens. you should simply rerun the `npm install` command until these stop
 
-### Mac specific npm issues
+## Mac specific npm issues
 If you're inside a tmux session, you might encounter an issue when the `npm install` gets to showing the toast notification when the webpack build is complete. If you exit out of tmux and instead use iTerm2 to split your panes, it should work as expected. If you'd like to keep using tmux, you should be able to control+c when the npm install gets to that part (since the build is finished).
 
 
-### Windows specific npm issues
+## Windows specific npm issues
 If you're using Cygwin, npm currently has a [known issue which is considered wont-fix](https://github.com/npm/npm/issues/7357). While Cygwin is not supported by `npm, Inc`, you can resolve this issue yourself by [patching npm yourself](https://github.com/npm/npm/pull/12366). An alternative is to use the [GitHub for Windows shell](https://desktop.github.com/).
 
 Visual Studio 2015 may require additional configuration, [which you can read about here](https://github.com/brave/browser-laptop/wiki/Building-on-Windows).
@@ -68,16 +72,16 @@ pkill -f browser-laptop
 
 # Browser crashes and startup errors
 
-### Browser crashes with no stack trace and no dialog to report the error (macos)
+## Browser crashes with no stack trace and no dialog to report the error (macos)
 Needs more investigation
 
-### Browser crashes with no stack trace and you get a dialog to report the error (macos)
+## Browser crashes with no stack trace and you get a dialog to report the error (macos)
 Needs more investigation
 
-### Browser starts and shows a dialog for a javascript stack trace
+## Browser starts and shows a dialog for a javascript stack trace
 Needs more investigation
 
-### Browser crashes with javascript stack trace on the command line
+## Browser crashes with javascript stack trace on the command line
 Needs more investigation
 Example cause:
 ```
@@ -90,13 +94,13 @@ TypeError: Parameter "url" must be a string, not object
 ```
 Cause may be related to javascript errors occurring within a native callback
 
-### Browser starts and there is an icon in the dock (macos), but just hangs
+## Browser starts and there is an icon in the dock (macOS), but just hangs
 The exception occurred inside `loadAppStatePromise.then` - https://github.com/brave/browser-laptop/issues/4477
 
-### Browser starts and there is an icon in the dock (macos), hangs for a while and then crashes with a dialog to report the error (macos)
+## Browser starts and there is an icon in the dock (macOS), hangs for a while and then crashes with a dialog to report the error (macOS)
 Needs more investigation
 
-### Browser starts and opens the window, but never loads the main frame and there is a stack trace in the browser dev console
+## Browser starts and opens the window, but never loads the main frame and there is a stack trace in the browser dev console
 This occurs when there is a javascript error in the main window and it is usually a problem with the react code. You can view the stack trace in the browser dev tools (cmd/ctrl-F8)
 
 Also if you are trying to launch Brave with another Electron app such as the Hyper terminal you may experience this problem and see an error like:
@@ -114,5 +118,5 @@ unset GOOGLE_API_KEY
 ```
 
 in your terminal. You can also add that line to your ~/.bashrc so it unsets automatically on terminal load.
-### Tab displays unknown error message
+## Tab displays unknown error message
 This is a crash in the renderer process for the tab and is either a problem with a content script (usually produces a javascript error in the console and doesn't crash) or more likely an issue in electron.
