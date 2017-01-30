@@ -20,7 +20,7 @@
 	- [Updates are available but applying them doesn't work on macOS](#updates-are-available-but-applying-them-doesnt-work-on-macos)
 	- [Why is the address bar not working?](#why-is-the-address-bar-not-working)
 	- [How do I set my default search engine?](#how-do-i-set-my-default-search-engine)
-	- [How to set multiple home pages](#how-to-set-multiple-home-pages)
+	- [How to set up multiple home pages](#how-to-set-up-multiple-home-pages)
 <!-- tocstop -->
 
 
@@ -165,6 +165,6 @@ This problem may occur if you have previously installed Brave 0.11.2. It was fix
 1. Go to Preferences > Search (about:preferences#search).
 2. Select a search engine from the list.
 
-## How to set multiple home pages?
+## How to set up multiple home pages?
 1. Go to Preferences > General
-2. In `My home page is` section enter your home pages, separating them with `|`. For example: `https://brave.com|https://github.com`
+2. In `My home page is` section enter your home pages, separating them with delimiter `|`. For example: `https://brave.com|https://github.com`
