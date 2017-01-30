@@ -130,6 +130,7 @@ This has been reported with several issues:
 - [#4113 - All Pages White, Maybe Crash?](https://github.com/brave/browser-laptop/issues/4113)
 - [#4928 - Consistent blank pages (possible driver issue)](https://github.com/brave/browser-laptop/issues/4928)
 - [#6022 - Blank page when 2 tabs or more](https://github.com/brave/browser-laptop/issues/6022)
+- [#6861 - Blinking black and white screen](https://github.com/brave/browser-laptop/issues/6861)
 
 The root cause appears to be that Chromium is having a problem with hardware acceleration. Disabling hardware acceleration in our preferences screen (if you're able to get that far) doesn't always work. [We do have a documented issue to make this easier to try](https://github.com/brave/browser-laptop/issues/5513)... but in the meantime, here are some steps you can take.
 
