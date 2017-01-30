@@ -9,9 +9,17 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 2. [ ] Check signature: If OS Run `spctl --assess --verbose /Applications/Brave.app/` and make sure it returns `accepted`.  If Windows right click on the installer exe and go to Properties, go to the Digital Signatures tab and double click on the signature.  Make sure it says "The digital signature is OK" in the popup window.
 3. [ ] Check Brave, electron, and libchromiumcontent version in About and make sure it is EXACTLY as expected.
 
+## Last changeset test
+
+1. [ ] Test what is covered by the last changeset (you can find this by clicking on the SHA in about:brave).
+
 ## Per release specialty tests
 
 1. [ ] Test each item in release notes for the release that's going out.
+
+## Widevine/Netflix test
+
+1. [ ] Test that you can log into Netflix and watch a show.
 
 ## Ledger
 1. [ ] Create a wallet with a value other than $5 selected in the monthly budget dropdown. Click on the 'Add Funds' button and check that Coinbase transactions are blocked.
