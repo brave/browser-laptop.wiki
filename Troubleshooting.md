@@ -133,13 +133,13 @@ This has been reported with several issues:
 The root cause appears to be that Chromium is having a problem with hardware acceleration. Disabling hardware acceleration in our preferences screen (if you're able to get that far) doesn't always work. [We do have a documented issue to make this easier to try](https://github.com/brave/browser-laptop/issues/5513)... but in the meantime, here are some steps you can take.
 
 ## Command line flags and their impact
-- `--ignore-gpu-blacklist`: Chromium may have your GPU blacklisted which can cause display problems. This removes it from that list and should still keep hardware acceleration (important for media like WebGL)
-- `--disable-gpu`: This is a more extreme option; this disables GPU support (essentially turning off hardware acceleration)
+- `--ignore-gpu-blacklist`: Per Chromium: `"Ignores GPU blacklist."`. If your GPU is blacklisted you likely will have display problems. This removes it from that list and *should* still keep hardware acceleration (important for media like WebGL)
+- `--disable-gpu`: Per Chromium: `"Disables GPU hardware acceleration. If software renderer is not in place, then the GPU process won't launch."`. This is a more extreme option
 
 ## Windows
 
 1. Right click the Brave shortcut and pick properties
-2. In the `Target` area, paste in the command line flag at the end (see above). For example, `--ignore-gpu-blacklist`
+2. In the `Target` area, paste in the command line flag at the end (see above). For example, the screenshot below shows the more extreme option, `--disable-gpu`
 3. Click Apply and close the window
 4. Launch the shortcut you just changed
 
