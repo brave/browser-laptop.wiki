@@ -3,6 +3,7 @@
 - [Issues seen with npm](https://github.com/brave/browser-laptop/wiki/Troubleshooting#issues-seen-with-npm)
 - [Browser crashes and startup errors](https://github.com/brave/browser-laptop/wiki/Troubleshooting#browser-crashes-and-startup-errors)
 - [Problems when running the executable](https://github.com/brave/browser-laptop/wiki/Troubleshooting#problems-when-running-the-executable)
+- [Window is solid black or solid white; looks like a blank page](https://github.com/brave/browser-laptop/wiki/Troubleshooting#window-is-solid-black-or-solid-white-looks-like-a-blank-page)
 
 This page has various notes on troubleshooting the installation process and then running the result when not installing from a pre-built package
 
