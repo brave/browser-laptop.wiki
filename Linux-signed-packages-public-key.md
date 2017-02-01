@@ -1,3 +1,4 @@
+```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 Version: GnuPG v1
 
@@ -30,3 +31,4 @@ hONCHyHPCcAHeRT5NZYDptSQrw6SIsrFIZCyYXL/HtjRrIMUhxP+mQmn/q0cLaSx
 n2iYC5LwJjzOTTIBlI2Ws+86DO9/Aej5yUO3Tg==
 =ylWS
 -----END PGP PUBLIC KEY BLOCK-----
+```
