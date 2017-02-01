@@ -146,3 +146,14 @@ The root cause appears to be that Chromium is having a problem with hardware acc
 4. Launch the shortcut you just changed
 
 ![screen shot 2017-01-29 at 10 53 40 pm](https://cloud.githubusercontent.com/assets/4733304/22413542/166aed92-e676-11e6-913a-0346704a5e6e.png)
+
+## Linux
+
+1. Open a terminal (CTRL + ALT + T on many distributions)
+2. Locate the Brave desktop file using `locate brave.desktop`.
+3. Open the file in an editor as root. Example: `sudo nano /usr/share/applications/brave.desktop`.
+4. Append either `--ignore-gpu-blacklist` or `--disable-gpu` to the `Exec=brave %U` line.
+5. Save the file and exit the editor. In nano, this is done with CTRL + O then CTRL + X.
+6. (Re)start Brave.
+
+![Linux screenshot editing brave.desktop](https://i.imgur.com/2RDj6vl.png)
