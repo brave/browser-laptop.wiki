@@ -28,6 +28,7 @@ Be super sure that <version> is replaced with the version you wish to use.
 ## Test Staging
 1. [ ] Install a prior version of the app
 2. [ ] `BRAVE_UPDATE_HOST=https://laptop-updates-pre.brave.com open -a ./Brave.app`
+3. [ ] Confirm SHA in about:brave matches expectations
 
 ## Merge Into Master
 1. [ ] `git checkout master`
