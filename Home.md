@@ -63,3 +63,5 @@ While detailed documentation is limited, we have a few great wiki entries which 
 - [Custom titlebar and menu (Windows only)](https://github.com/brave/browser-laptop/wiki/Custom-titlebar-and-menu-(Windows-only))
 
 - [Chromium Architecture](https://github.com/brave/browser-laptop/wiki/Chromium-Architecture)
+
+- [Refactoring styles to Aphrodite](https://github.com/brave/browser-laptop/wiki/Refactoring-styles-to-Aphrodite)
