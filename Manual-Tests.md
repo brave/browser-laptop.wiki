@@ -15,7 +15,7 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 
 ## Per release specialty tests
 
-1. [ ] Test each item in release notes for the release that's going out.
+1. [ ] Test each closed issues to which `QA/step-specified` were added for the release that's going out.
 
 ## Widevine/Netflix test
 
