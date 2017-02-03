@@ -19,7 +19,7 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 
 ## Widevine/Netflix test
 
-1. [ ] Test that you can log into Netflix and watch a show.
+1. [ ] Test that you can log into Netflix and start a show.
 
 ## Ledger
 1. [ ] Create a wallet with a value other than $5 selected in the monthly budget dropdown. Click on the 'Add Funds' button and check that Coinbase transactions are blocked.
