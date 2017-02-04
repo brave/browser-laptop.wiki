@@ -97,6 +97,25 @@ const styles = Stylesheet.create({
 })
 ```
 
+While refactoring please bear in mind to avoid using hardcoded values (width, height, size, etc) and consider to import from `globalStyles`.
+
+Also, please make sure `commonStyles` does not have the styles to be specified. If does, please import them from it in this way:
+
+```jsx
+
+const commonStyles = require('./styles/commonStyles')
+
+<button
+  className={
+  css(
+    commonStyles.browserButton
+    ...
+    )
+  }
+/>
+```
+
+
 ## Thinking different with Aphrodite
 
 While refactoring to Aphrodite, there are some things you should consider:
