@@ -99,7 +99,7 @@ const styles = Stylesheet.create({
 
 While refactoring please bear in mind to avoid using hardcoded values (width, height, size, etc) and consider to import from `globalStyles` as far as possible.
 
-Also, please make sure `commonStyles` does not already have the styles to be specified. If does, please import them from it in this way:
+Also, please search `commonStyles` for the styles you are going to specify. If they were already specified, please import them from it like this way:
 
 ```jsx
 
