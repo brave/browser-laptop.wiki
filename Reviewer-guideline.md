@@ -14,3 +14,4 @@ Sometimes a user that is not a reviewer can be used if it is a very localized ch
 4. Try the change out yourself if it is testable, this helps make it easier for understanding the code as well.
 5. Make sure things are labeled correctly and make sure to add the milestone the PR is being merged into.
 6. Front end: If styles are being added, make sure it is using [Aphrodite](https://github.com/Khan/aphrodite). For more information, please see our [style guidelines](https://github.com/brave/browser-laptop/blob/master/docs/style.md).
+7. Make sure the issue itself has the Test plan filled out before accepting
