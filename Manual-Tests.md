@@ -63,7 +63,7 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 1. [ ] Make sure context menu items in the URL bar work
 2. [ ] Make sure context menu items on content work with no selected text.
 3. [ ] Make sure context menu items on content work with selected text.
-4. [ ] Make sure context menu items on content work inside an editable control on about:styles (input, textarea, or contenteditable).
+4. [ ] Make sure context menu items on content work inside an editable control on `about:styles` (input, textarea, or contenteditable).
 
 ## Find on page
 
