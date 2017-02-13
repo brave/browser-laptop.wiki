@@ -46,7 +46,7 @@ render () {
 
 ...
 
-const styles = Stylesheet.create({
+const styles = StyleSheet.create({
   orangeLink: {
     color: 'orange',
     textDecoration: 'underline'
@@ -56,7 +56,7 @@ const styles = Stylesheet.create({
 
 ## Refactor time
 
-The first thing you should look before starting your refactor, is which classes does the component requires. We currently use `classSet` module (`cx`)
+The first thing you should look before starting your refactor is which classes does the component requires. We currently use `classSet` module (`cx`)
  to apply style classes. `cx` allows us to dynamically set a given class, for example:
 
 
@@ -87,7 +87,7 @@ render () {
   )}
 }
 
-const styles = Stylesheet.create({
+const styles = StyleSheet.create({
   tabArea: {
     // ... tabArea styles here
   },
@@ -122,7 +122,7 @@ While refactoring to Aphrodite, there are some things you should consider:
 
 ### 1. Declared class names changes after rendering
 
-If you have a component with class `.tab`, Aphrodite will change its name to something else that makes sense to Aphrodite itself. It's an important thing to know if you plan to test a new component, you can't rely on class names. In this case you'll need to create a custom property, like `data-test-id='tab'` to make your assertions.
+If you have a component with class `.tab`, Aphrodite will change its name to something else that makes sense to Aphrodite itself. It's an important thing to know if you plan to test a new component, you can't rely on class names. In this case, you'll need to create a custom property, like `data-test-id='tab'` to make your assertions.
 
 ### 2. No support for pre-generated classes and Aphrodite classes on the same component
 
