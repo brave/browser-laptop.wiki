@@ -1,5 +1,3 @@
-# Refactoring styles to Aphrodite
-
 We are moving our LESS codebase to a styled-component approach with Aphrodite.
 
 Styled components allow us to have a more consistent style. This way you can
