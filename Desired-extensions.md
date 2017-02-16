@@ -1,8 +1,8 @@
 Please feel free to edit this and add an extension you'd like to see in Brave :smile: 
 
-If there's already an open issue, follow the link and use the `Add your reaction` button to +1 the issue or leave a comment so that we know it's important to you
+If there's already an open issue, follow the link and use the `Add your reaction` button to +1 the issue or leave a comment so that we know it's important to you.
 
-## Extensions we'd like to have support for
+## Requests for Extensions
 
 - [Pocket](https://getpocket.com/welcome) - tracked with [issue #516](https://github.com/brave/browser-laptop/issues/516)
 - [Toby] (http://www.gettoby.com) - tab manager
