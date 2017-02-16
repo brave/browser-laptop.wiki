@@ -35,6 +35,7 @@ If there's already an open issue, follow the link and use the `Add your reaction
 - [Norton Family] (https://chrome.google.com/webstore/detail/norton-family/napjheenlliimoedooldaalpjfidlidp) - tracked with [issue #4675] (https://github.com/brave/browser-laptop/issues/4675)
 - Grammarly
 - Enpass
+- MyWoT - (Comment by [@robfla](https://github.com/robfla): This Extension is saving all your visited sites including date and time on foreign servers and selling the data packets to third parties. Your not even anonymous, in many cases the saved data can be attributed to a specific person. Source: German journalists of NDR investigated this a couple of weeks ago. Highly recommend to uninstall, if you are using it with other browser.)
 - Magic Actions for YouTube
 - Lazarus Form Recovery
 - [Redux DevTools](https://github.com/zalmoxisus/redux-devtools-extension)
