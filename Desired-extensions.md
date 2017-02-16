@@ -2,6 +2,8 @@ Please feel free to edit this and add an extension you'd like to see in Brave :s
 
 If there's already an open issue, follow the link and use the `Add your reaction` button to +1 the issue or leave a comment so that we know it's important to you.
 
+If you have any objections (security concerns etc), please leave a comment next to the extension title instead of deleting requests.
+
 ## Requests for Extensions
 
 - [Pocket](https://getpocket.com/welcome) - tracked with [issue #516](https://github.com/brave/browser-laptop/issues/516)
