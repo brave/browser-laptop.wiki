@@ -6,49 +6,50 @@ If you have any objections (security concerns etc), please leave a comment next 
 
 ## Requests for Extensions
 
-- [Pocket](https://getpocket.com/welcome) - tracked with [issue #516](https://github.com/brave/browser-laptop/issues/516)
-- [Toby] (http://www.gettoby.com) - tab manager
-- Silverlight
-- Nanomsg
-- WebEx
-- RoboForm
-- Avira Browser Safety
 - AddToAny
-- KeePassX autofill - tracked with [issue #2060](https://github.com/brave/browser-laptop/issues/2060)
-- Discoverly for Gmail
-- [Gmelius](https://gmelius.com/)
+- Avira Browser Safety
 - [Checker Plus for Gmail](https://jasonsavard.com/Checker-Plus-for-Gmail)
+- Clicky for Slack (https://chrome.google.com/webstore/detail/clicky-for-slack/bllgmdlgbbmijcoecbnmgeoekhebgmac)
+- [Copy All Urls](https://chrome.google.com/webstore/detail/copy-all-urls/djdmadneanknadilpjiknlnanaolmbfk?hl=en)
+- Discoverly for Gmail
+- Enpass
 - Evernote
-- OneTab
-- [React Developer Tools](https://github.com/facebook/react-devtools) - tracked with [issue #2716](https://github.com/brave/browser-laptop/issues/2716)
+- [FB Purity](http://www.fbpurity.com/)
+- [FrankerFaceZ](https://chrome.google.com/webstore/detail/frankerfacez/fadndhdgpmmaapbmfcknlfgcflmmmieb)
+- [Gmelius](https://gmelius.com/)
+- Grammarly
+- KeePassX autofill - tracked with [issue #2060](https://github.com/brave/browser-laptop/issues/2060)
+- Lazarus Form Recovery
+- Magic Actions for YouTube
 - [Markdown Link Generator](https://chrome.google.com/webstore/detail/markdown-link-generator/nckkdgnncmnkpgjliombbmadaiejdckd) (along with ability to create custom shortcut)
-- Privacy Badger (by EFF)
-- [Selection Search](https://chrome.google.com/webstore/detail/selection-search/gipnlpdeieaidmmeaichnddnmjmcakoe)
+- MyWoT - (Comment by [@robfla](https://github.com/robfla): This Extension is saving all your visited sites including date and time on foreign servers and selling the data packets to third parties. Your not even anonymous, in many cases the saved data can be attributed to a specific person. Source: German journalists of NDR investigated this a couple of weeks ago. Highly recommend to uninstall, if you are using it with other browser.)
+- Nanomsg
+- [Norton Family] (https://chrome.google.com/webstore/detail/norton-family/napjheenlliimoedooldaalpjfidlidp) - tracked with [issue #4675] (https://github.com/brave/browser-laptop/issues/4675)
+- NoScript
+- [Octotree](https://github.com/buunguyen/octotree) & [OctoLinker](https://github.com/OctoLinker/browser-extension)
+- OneTab
+- Page translate using Google Translate
+- [Papier](https://chrome.google.com/webstore/detail/papier/hhjeaokafplhjoogdemakihhdhffacia?hl=en)
 - Pinboard
-- Xmarks
-- [Vimium](https://vimium.github.io) related to this issue, but maybe extension support > integrated support: [#3220](https://github.com/brave/browser-laptop/issues/3220)
+- [Pocket](https://getpocket.com/welcome) - tracked with [issue #516](https://github.com/brave/browser-laptop/issues/516)
+- Pretty JSON view (Validate and view JSON documents)
+- Privacy Badger (by EFF)
+- [React Developer Tools](https://github.com/facebook/react-devtools) - tracked with [issue #2716](https://github.com/brave/browser-laptop/issues/2716)
+- [Reddit Enhancement Suite] (https://chrome.google.com/webstore/detail/reddit-enhancement-suite/kbmfpngjjgdllneeigpgjifpgocmfgmb)
+- [Redux DevTools](https://github.com/zalmoxisus/redux-devtools-extension)
+- RoboForm
 - RSS subscription tool(s), ideally allowing user choice of readers like [RSS Subscription Extension](https://chrome.google.com/webstore/detail/rss-subscription-extensio/bmjffnfcokiodbeiamclanljnaheeoke)
-- Video Speed Controls like [Video Speed Controller](https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk)
-- the ultimate for security would be NoScript; then something like Session Manager would be nice for convenience 
+- [Selection Search](https://chrome.google.com/webstore/detail/selection-search/gipnlpdeieaidmmeaichnddnmjmcakoe)
+- Session Manager
+- Signal Private Messenger (Whisper Systems)
+- Silverlight
+- [SpeakIt](https://chrome.google.com/webstore/detail/speakit/pgeolalilifpodheeocdmbhehgnkkbak)
+- [Stylish](https://userstyles.org/)
+- [Toby] (http://www.gettoby.com) - tab manager
 - uBlock Origin (or any other element blocking equivalent)
 - [uMatrix](https://github.com/gorhill/uMatrix) like functionality (allow user to block elements by type as well as domain, and support fine grained rules), tracked by [issue #1691](https://github.com/brave/browser-laptop/issues/1691)
-- [FB Purity](http://www.fbpurity.com/)
-- [Norton Family] (https://chrome.google.com/webstore/detail/norton-family/napjheenlliimoedooldaalpjfidlidp) - tracked with [issue #4675] (https://github.com/brave/browser-laptop/issues/4675)
-- Grammarly
-- Enpass
-- MyWoT - (Comment by [@robfla](https://github.com/robfla): This Extension is saving all your visited sites including date and time on foreign servers and selling the data packets to third parties. Your not even anonymous, in many cases the saved data can be attributed to a specific person. Source: German journalists of NDR investigated this a couple of weeks ago. Highly recommend to uninstall, if you are using it with other browser.)
-- Magic Actions for YouTube
-- Lazarus Form Recovery
-- [Redux DevTools](https://github.com/zalmoxisus/redux-devtools-extension)
-- [SpeakIt](https://chrome.google.com/webstore/detail/speakit/pgeolalilifpodheeocdmbhehgnkkbak)
-- Pretty JSON view (Validate and view JSON documents)
-- Page translate using Google Translate
-- Signal Private Messenger (Whisper Systems)
-- Clicky for Slack (https://chrome.google.com/webstore/detail/clicky-for-slack/bllgmdlgbbmijcoecbnmgeoekhebgmac)
-- [Octotree](https://github.com/buunguyen/octotree) & [OctoLinker](https://github.com/OctoLinker/browser-extension)
-- [Stylish](https://userstyles.org/)
+- Video Speed Controls like [Video Speed Controller](https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk)
+- [Vimium](https://vimium.github.io) related to this issue, but maybe extension support > integrated support: [#3220](https://github.com/brave/browser-laptop/issues/3220)
+- WebEx
 - [WhatFont](https://chrome.google.com/webstore/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm?hl=en)
-- [Copy All Urls](https://chrome.google.com/webstore/detail/copy-all-urls/djdmadneanknadilpjiknlnanaolmbfk?hl=en)
-- [Papier](https://chrome.google.com/webstore/detail/papier/hhjeaokafplhjoogdemakihhdhffacia?hl=en)
-- [FrankerFaceZ](https://chrome.google.com/webstore/detail/frankerfacez/fadndhdgpmmaapbmfcknlfgcflmmmieb)
-- [Reddit Enhancement Suite] (https://chrome.google.com/webstore/detail/reddit-enhancement-suite/kbmfpngjjgdllneeigpgjifpgocmfgmb)
+- Xmarks
