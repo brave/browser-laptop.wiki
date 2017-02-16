@@ -14,7 +14,6 @@ If you have any objections (security concerns etc), please leave a comment next 
 - RoboForm
 - Avira Browser Safety
 - AddToAny
-- Web Of Trust
 - KeePassX autofill - tracked with [issue #2060](https://github.com/brave/browser-laptop/issues/2060)
 - Discoverly for Gmail
 - [Gmelius](https://gmelius.com/)
