@@ -36,8 +36,12 @@ npm ERR! not with npm itself.
 Run `sudo apt-get install g++ libgnome-keyring-dev` to get the missing packages needed for node-gyp rebuild.
 
 
-Finally run it:
+Open two terminal windows/tabs and finally run it:
 
-    npm run
-
+```
+npm run watch
+```
+```
+npm start
+```
 [node-package-manager]: https://nodejs.org/en/download/package-manager/
