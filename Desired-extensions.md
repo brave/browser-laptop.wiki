@@ -15,6 +15,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - Enpass
 - Evernote
 - [FB Purity](http://www.fbpurity.com/)
+- Feedly Notifier
 - [FrankerFaceZ](https://chrome.google.com/webstore/detail/frankerfacez/fadndhdgpmmaapbmfcknlfgcflmmmieb)
 - [Gmelius](https://gmelius.com/)
 - Grammarly
@@ -46,8 +47,10 @@ If you have any objections (security concerns etc), please leave a comment next 
 - [SpeakIt](https://chrome.google.com/webstore/detail/speakit/pgeolalilifpodheeocdmbhehgnkkbak)
 - [Stylish](https://userstyles.org/)
 - [Toby] (http://www.gettoby.com) - tab manager
+- Twitter Notifier
 - uBlock Origin (or any other element blocking equivalent)
 - [uMatrix](https://github.com/gorhill/uMatrix) like functionality (allow user to block elements by type as well as domain, and support fine grained rules), tracked by [issue #1691](https://github.com/brave/browser-laptop/issues/1691)
+- Vanilla Cookie Manager
 - Video Speed Controls like [Video Speed Controller](https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk)
 - [Vimium](https://vimium.github.io) related to this issue, but maybe extension support > integrated support: [#3220](https://github.com/brave/browser-laptop/issues/3220)
 - WebEx
