@@ -97,6 +97,19 @@ const styles = StyleSheet.create({
 
 While refactoring please bear in mind to avoid using hardcoded values (width, height, size, etc) and consider to import from `globalStyles` as far as possible.
 
+If your style is conditional and has more than one condition, consider putting them in a constant to make it clearer/more readable:
+
+```
+// Bad
+className={css(this.navBar && this.braveLogo && styles.braveLogoImage)}
+```
+
+```
+// Good
+const navBarBraveLogo = this.navBar && this.braveLogo
+className={css(navBarBraveLogo && styles.braveLogoImage)}
+```
+
 Also, please search `commonStyles` for the styles you are going to specify. If they were already specified, please import them from it like this way:
 
 ```jsx
