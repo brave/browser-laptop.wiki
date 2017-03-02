@@ -5,7 +5,6 @@
 * [Using Brave Shields for ad blocking and tracking protection in the Brave Browser](https://github.com/brave/browser-laptop/wiki/All-About-Ad-Blocking#using-brave-shields-for-ad-blocking-and-tracking-protection-in-the-brave-browser)
 * [Reporting an ad that displays with Brave Shields enabled](https://github.com/brave/browser-laptop/wiki/All-About-Ad-Blocking#reporting-an-ad-that-displays-with-brave-shields-enabled) 
 * [Suggestions if Brave Shields prevent content from displaying](https://github.com/brave/browser-laptop/wiki/All-About-Ad-Blocking#suggestions-if-ad-blocking-prevents-content-from-displaying) 
-* [Why ads that were previously blocked are now displaying](https://github.com/brave/browser-laptop/wiki/All-About-Ad-Blocking#why-ads-that-were-previously-blocked-are-now-displaying)
 * [Want to help Brave hunt and resolve ad issues?](https://github.com/brave/browser-laptop/wiki/All-About-Ad-Blocking#want-to-help-brave-hunt-and-resolve-ad-issues)
 
 ## How ads are blocked in Brave 
