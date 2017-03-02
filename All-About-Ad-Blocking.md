@@ -1,4 +1,5 @@
 # All About Ad Blocking
+* **Brave Shields** are used for blocking ads, offering tracking protection and other enhanced privacy features for Brave users.
 * [How ads are blocked in Brave](https://github.com/brave/browser-laptop/wiki/(WIP)-All-About-Ad-Blocking#how-ads-are-blocked-in-brave)
 * [How to block ads in Brave](https://github.com/brave/browser-laptop/wiki/(WIP)-All-About-Ad-Blocking#how-to-block-ads-in-brave)
 * [What to do if an ad displays with Brave Shields Up](https://github.com/brave/browser-laptop/wiki/(WIP)-All-About-Ad-Blocking#what-to-do-if-an-ad-displays-with-brave-shields-up) 
@@ -7,17 +8,16 @@
 * [Want to help Brave hunt and resolve ad issues?](https://github.com/brave/browser-laptop/wiki/(WIP)-All-About-Ad-Blocking#want-to-help-brave-hunt-and-resolve-ad-issues)
 
 ## How ads are blocked in Brave 
-* Brave blocks 3rd party ads using the Easylist blocklist.
-* Brave samples blocking rules from uBlock Origin.
-* Brave uses the Disconnect.me tracking protection list. 
-* Brave applies custom blocking rules and site hacks as conditions require.
+* Brave blocks 3rd party ads using filters from the AdBlock Easylist and uBlock Origin filter lists, using the `brave/adblock` blocking engine.
+* The `brave/tracking-protection` engine uses the Disconnect.me tracking protection list. 
+* Brave applies custom blocking rules and site hacks when needed.
 * As a standard practice, Brave doesn't use CSS blocking rules to hide DOM elements.  
 
-### Brave ad blocking in Github
+### Brave Shields in Github
 [**brave/adblock-lists**](https://github.com/brave/adblock-lists)
 * Maintains adblock lists that Brave uses.
 * Additional blocking rules can be submitted and merged [here](https://github.com/brave/adblock-lists/blob/master/brave-unbreak.txt) using AdBlock EasyList filter syntax.
-* Enter about:adblock into the URL bar in Brave to test custom filter rules.
+* Enter `about:adblock` into the URL bar in Brave to test custom filter rules.
 
 [**brave/adblock**](https://github.com/brave/ad-block)
 * Ad blocking engine used in the Brave browser for ABP filter syntax based lists like EasyList.
