@@ -7,7 +7,7 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 
 1. [ ] Check that installer is close to the size of last release.
 2. [ ] Check signature: If OS Run `spctl --assess --verbose /Applications/Brave.app/` and make sure it returns `accepted`.  If Windows right click on the installer exe and go to Properties, go to the Digital Signatures tab and double click on the signature.  Make sure it says "The digital signature is OK" in the popup window.
-3. [ ] Check Brave, electron, and libchromiumcontent version in About and make sure it is EXACTLY as expected.
+3. [ ] Check Brave, muon, and libchromiumcontent version in About and make sure it is EXACTLY as expected.
 
 ## Last changeset test
 
