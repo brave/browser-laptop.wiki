@@ -10,7 +10,7 @@
 * Brave blocks 3rd party ads using the Easylist blocklist.
 * Brave samples blocking rules from uBlock Origin.
 * Brave uses the Disconnect.me tracking protection list. 
-* Brave applies custom blocking rules and site hacks when conditions require them.
+* Brave applies custom blocking rules and site hacks as conditions require.
 * As a standard practice, Brave doesn't use CSS blocking rules to hide DOM elements.  
 
 ### Brave ad blocking in Github
