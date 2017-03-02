@@ -1,12 +1,12 @@
 # All About Ad Blocking
 **Brave Shields** are used within the Brave Browser for blocking ads, offering tracking protection and other enhanced privacy features. Brave Shields are enabled by default when users install the Brave Browser, allowing for an ad-free experience with protection from 3rd party tracking. Users can also choose to use enhance or disable Brave Shield settings for individual sites, or for all sites in the browser.
 
-* [How ads are blocked in Brave](https://github.com/brave/browser-laptop/wiki/(WIP)-All-About-Ad-Blocking#how-ads-are-blocked-in-brave)
-* [How to block ads in Brave](https://github.com/brave/browser-laptop/wiki/(WIP)-All-About-Ad-Blocking#how-to-block-ads-in-brave)
-* [Reporting an ad that displays with Brave Shields enabled](https://github.com/brave/browser-laptop/wiki/(WIP)-All-About-Ad-Blocking#what-to-do-if-an-ad-displays-with-brave-shields-up) 
-* [Steps to take if Brave Shields prevent content from displaying](https://github.com/brave/browser-laptop/wiki/(WIP)-All-About-Ad-Blocking#suggestions-if-ad-blocking-prevents-content-from-displaying) 
-* [Why ads that were previously blocked are now displaying](https://github.com/brave/browser-laptop/wiki/(WIP)-All-About-Ad-Blocking#why-ads-that-were-previously-blocked-are-now-displaying)
-* [Want to help Brave hunt and resolve ad issues?](https://github.com/brave/browser-laptop/wiki/(WIP)-All-About-Ad-Blocking#want-to-help-brave-hunt-and-resolve-ad-issues)
+* [How ads are blocked in Brave](https://github.com/brave/browser-laptop/wiki/All-About-Ad-Blocking#how-ads-are-blocked-in-brave)
+* [Using Brave Shields for ad blocking and tracking protection in the Brave Browser](https://github.com/brave/browser-laptop/wiki/All-About-Ad-Blocking#using-brave-shields-for-ad-blocking-and-tracking-protection-in-the-brave-browser)
+* [Reporting an ad that displays with Brave Shields enabled](https://github.com/brave/browser-laptop/wiki/All-About-Ad-Blocking#reporting-an-ad-that-displays-with-brave-shields-enabled) 
+* [Suggestions if Brave Shields prevent content from displaying](https://github.com/brave/browser-laptop/wiki/All-About-Ad-Blocking#suggestions-if-ad-blocking-prevents-content-from-displaying) 
+* [Why ads that were previously blocked are now displaying](https://github.com/brave/browser-laptop/wiki/All-About-Ad-Blocking#why-ads-that-were-previously-blocked-are-now-displaying)
+* [Want to help Brave hunt and resolve ad issues?](https://github.com/brave/browser-laptop/wiki/All-About-Ad-Blocking#want-to-help-brave-hunt-and-resolve-ad-issues)
 
 ## How ads are blocked in Brave 
 * Brave blocks 3rd party ads using filters from the AdBlock Easylist and uBlock Origin filter lists, using the `brave/adblock` blocking engine.
