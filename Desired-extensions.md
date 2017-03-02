@@ -22,14 +22,16 @@ If you have any objections (security concerns etc), please leave a comment next 
 - Grammarly
 - KeePassX autofill - tracked with [issue #2060](https://github.com/brave/browser-laptop/issues/2060)
 - Lazarus Form Recovery
+- [League of Legends Match History Fix](https://chrome.google.com/webstore/detail/league-of-legends-match-h/mdgeabipdapmbcpdldplafegigjhpain?hl=en)
 - Magic Actions for YouTube
 - [Markdown Link Generator](https://chrome.google.com/webstore/detail/markdown-link-generator/nckkdgnncmnkpgjliombbmadaiejdckd) (along with ability to create custom shortcut)
 - MyWoT - (Comment by [@robfla](https://github.com/robfla): This Extension is saving all your visited sites including date and time on foreign servers and selling the data packets to third parties. Your not even anonymous, in many cases the saved data can be attributed to a specific person. Source: German journalists of NDR investigated this a couple of weeks ago. Highly recommend to uninstall, if you are using it with other browser.)
 - Nanomsg
+- [New Xkit](https://new-xkit-extension.tumblr.com) - [A Chrome Extension](https://chrome.google.com/webstore/detail/new-xkit/inobiceghmpkaklcknpniboilbjmlald?hl=en-US)
 - [Norton Family] (https://chrome.google.com/webstore/detail/norton-family/napjheenlliimoedooldaalpjfidlidp) - tracked with [issue #4675] (https://github.com/brave/browser-laptop/issues/4675)
 - NoScript
 - [Octotree](https://github.com/buunguyen/octotree) & [OctoLinker](https://github.com/OctoLinker/browser-extension)
-- OneTab
+- [OneTab](https://www.one-tab.com)
 - Page translate using Google Translate
 - [Papier](https://chrome.google.com/webstore/detail/papier/hhjeaokafplhjoogdemakihhdhffacia?hl=en)
 - Pinboard
@@ -37,6 +39,8 @@ If you have any objections (security concerns etc), please leave a comment next 
 - Pretty JSON view (Validate and view JSON documents)
 - Privacy Badger (by EFF)
 - [React Developer Tools](https://github.com/facebook/react-devtools) - tracked with [issue #2716](https://github.com/brave/browser-laptop/issues/2716)
+- [Reader View](https://chrome.google.com/webstore/detail/reader-view/iibolhpkjjmoepndefdmdlmbpfhlgjpl?hl=en)
+- [RealDonaldContext](https://chrome.google.com/webstore/detail/realdonaldcontext/ddbkmnomngnlcdglabflidgmhmcafogn?hl=en-US)
 - [Reddit Enhancement Suite] (https://chrome.google.com/webstore/detail/reddit-enhancement-suite/kbmfpngjjgdllneeigpgjifpgocmfgmb)
 - [Redux DevTools](https://github.com/zalmoxisus/redux-devtools-extension)
 - RoboForm
@@ -47,6 +51,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - Silverlight
 - [SpeakIt](https://chrome.google.com/webstore/detail/speakit/pgeolalilifpodheeocdmbhehgnkkbak)
 - [Stylish](https://userstyles.org/)
+- [Tumblr Savior](https://chrome.google.com/webstore/detail/tumblr-savior/oefddkjnflmjbclpnnoegglmmdfkidip?hl=en)
 - [Toby] (http://www.gettoby.com) - tab manager
 - Twitter Notifier
 - uBlock Origin (or any other element blocking equivalent)
