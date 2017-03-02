@@ -1,5 +1,6 @@
 # All About Ad Blocking
-* **Brave Shields** are used for blocking ads, offering tracking protection and other enhanced privacy features for Brave users.
+**Brave Shields** are used within the Brave Browser for blocking ads, offering tracking protection and other enhanced privacy features. Brave Shields are enabled by default when users install the Brave Browser, allowing for an ad-free experience with protection from 3rd party tracking. Users can also choose to use enhanced Brave Shield privacy settings, or disable Brave Shield settings for the browser, or for individual sites. 
+
 * [How ads are blocked in Brave](https://github.com/brave/browser-laptop/wiki/(WIP)-All-About-Ad-Blocking#how-ads-are-blocked-in-brave)
 * [How to block ads in Brave](https://github.com/brave/browser-laptop/wiki/(WIP)-All-About-Ad-Blocking#how-to-block-ads-in-brave)
 * [What to do if an ad displays with Brave Shields Up](https://github.com/brave/browser-laptop/wiki/(WIP)-All-About-Ad-Blocking#what-to-do-if-an-ad-displays-with-brave-shields-up) 
