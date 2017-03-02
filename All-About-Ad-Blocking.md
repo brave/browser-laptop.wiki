@@ -49,7 +49,16 @@
 
 
 ## Reporting an ad that displays with Brave Shields enabled
+Ad blocking can be a cat and mouse game at times, and more vendors are providing options to evade ad blocking and serve ads to the page. This can sometimes result in a domain showing an ad that may have been blocked in the past. At Brave, we encourage users to let us know when and where ads show up when Brave Shields are enabled, so we can work to resolve them and restore an ad-free experience. 
 
+If an ad is observed on a site when Brave Shields are enabled: 
+* Check the Site shields settings panel by clicking on the Brave Lion, and make sure that the Block Ads and Block 3rd Party Cookies options are enabled. 
+* If you are outside of the US, enter about:adblock into the URL bar to make sure that the regional blocklist for your area is enabled. 
+* Copy the URL for the page that the ad was observed from, and go to https://www.github.com/brave/brave-browser/issues to search and see if the issue has been reported already. 
+* If an issue has been filed, please comment and let us know you have seen an ad, and include the URL for the page that the ad was observed from. 
+* If an issue has not been filed, please open a new issue and follow the steps in the issue template to report the ad. 
+* Simply reporting the page URL in a new issue will help us to investigate and resolve the issue, if one does not already exist. 
+* We'll take it from there, and will update the issue once we've submitted a fix to resolve the issue. 
 
 
 ## Suggestions if ad blocking prevents content from displaying 
