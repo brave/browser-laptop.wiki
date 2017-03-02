@@ -54,17 +54,20 @@ Ad blocking can be a cat and mouse game at times, and more vendors are providing
 If an ad is observed on a site when Brave Shields are enabled: 
 * Check the Site shields settings panel by clicking on the Brave Lion, and make sure that the Block Ads and Block 3rd Party Cookies options are enabled. 
 * If you are outside of the US, enter about:adblock into the URL bar to make sure that the regional blocklist for your area is enabled. 
-* Copy the URL for the page that the ad was observed from, and go to https://www.github.com/brave/brave-browser/issues to search and see if the issue has been reported already. 
-* If an issue has been filed, please comment and let us know you have seen an ad, and include the URL for the page that the ad was observed from. 
-* If an issue has not been filed, please open a new issue and follow the steps in the issue template to report the ad. 
-* Simply reporting the page URL in a new issue will help us to investigate and resolve the issue, if one does not already exist. 
+* Copy the URL for the page that the ad was observed from, and go to https://www.github.com/brave/brave-browser/issues to search and see if the issue has been opened for the site. 
+* If an issue has been opened, please comment and let us know you have seen an ad, and include the URL for the page that the ad was observed from. 
+* If an issue has not been opened, please open a new issue and follow the steps in the issue template to report the ad. 
+* While having as many details as possible in the new issue template helps, simply reporting the page URL in a new issue will help us to investigate and resolve the issue, if one is not already opened. 
 * We'll take it from there, and will update the issue once we've submitted a fix to resolve the issue. 
 
 
 ## Suggestions if ad blocking prevents content from displaying 
-
-
-## Why ads that were previously blocked are now displaying
-
+* If Brave Shields are causing content on a site to be blocked, for a short term fix, disable Brave Shields from the Site Shields settings panel (the Brave Lion icon). 
+* Copy the URL where the Brave Shields are blocking the content, and go to https://www.github.com/brave/brave-browser/issues to search and see if the issue has been reported already. 
+* If an issue has been opened, please comment and let us know you've also observed the issue, and include the URL for the page that the issue was observed from. 
+* If an issue has not been opened, please open a new issue and follow the steps in the new issue template so we can investigate.  
+* While having as many details as possible in the new issue template helps, simply reporting the page URL in a new issue will help us to investigate and resolve the issue, if one is not already opened. 
+* We'll take it from there, and will update the issue once we've submitted a fix to resolve the issue.
 
 ## Want to help Brave hunt and resolve ad issues?
+Check back in with this section of the wiki, as we'll be providing more info for how you can help troubleshoot and investigate ad issues in the Brave Browser. 
