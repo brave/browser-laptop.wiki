@@ -38,12 +38,15 @@
 
 ### Controlling Brave Shields settings for all sites
 * Click to expand the main browser menu.
-* Hover over the `Shields` sub-menu.
-* Click to select the `Site Shields Settings...` option.
+* Click to select the `Settings...` option. 
+* This will open the General settings panel. Click to select the `Shields` settings option from the vertical menu on the left side of the window. 
+* The Shields settings panel contains the controls that allow users to customize Brave Shields settings for all sites.  
 
 ### Controlling Brave Shields settings for individual websites
+* Click on the Brave Lion icon to expand the Site Shields settings panel. 
+* The Site shields settings panel also displays counts for ad blocking, trackers blocked and https upgrades.
+* There is an Advanced settings option that can be expanded at the bottom of the Sites shields settings panel for enhanced Fingerprinting Protection, and options for blocking scripts, phishing/malware and controlling HTTPS Everywhere upgrades.  
 
-### Enhancing Brave Shields Protection
 
 ## What to do if an ad displays with Brave Shields Up
 
