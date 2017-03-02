@@ -1,10 +1,10 @@
 # All About Ad Blocking
-* How ads are blocked in Brave
-* How to block ads in Brave
-* What to do if an ad displays with Brave Shields Up 
-* Suggestions if ad blocking prevents content from displaying 
-* Why ads that were previously blocked are now displaying
-* __Want to help Brave hunt and resolve ad issues?__
+* [How ads are blocked in Brave](https://github.com/brave/browser-laptop/wiki/(WIP)-All-About-Ad-Blocking#how-ads-are-blocked-in-brave)
+* [How to block ads in Brave](https://github.com/brave/browser-laptop/wiki/(WIP)-All-About-Ad-Blocking#how-to-block-ads-in-brave)
+* [What to do if an ad displays with Brave Shields Up](https://github.com/brave/browser-laptop/wiki/(WIP)-All-About-Ad-Blocking#what-to-do-if-an-ad-displays-with-brave-shields-up) 
+* [Suggestions if ad blocking prevents content from displaying](https://github.com/brave/browser-laptop/wiki/(WIP)-All-About-Ad-Blocking#suggestions-if-ad-blocking-prevents-content-from-displaying) 
+* [Why ads that were previously blocked are now displaying](https://github.com/brave/browser-laptop/wiki/(WIP)-All-About-Ad-Blocking#why-ads-that-were-previously-blocked-are-now-displaying)
+* [Want to help Brave hunt and resolve ad issues?](https://github.com/brave/browser-laptop/wiki/(WIP)-All-About-Ad-Blocking#want-to-help-brave-hunt-and-resolve-ad-issues)
 
 ## How ads are blocked in Brave 
 * Brave blocks 3rd party ads using the Easylist blocklist.
