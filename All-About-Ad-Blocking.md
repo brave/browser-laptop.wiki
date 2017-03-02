@@ -29,8 +29,17 @@
 * Site-level blocking measures for issues that require custom blocking.
 * Typically reserved for cases when standard blocking engines are unable to resolve. 
 
-## How to block ads in Brave
+## Controlling ad blocking with Brave Shields
+### Brave Shields are enabled by default.
+* Brave users have ad blocking and 3rd party tracking protection enabled when Brave is installed. 
+* There are no small check boxes to uncheck to disable "non-intrusive" or "acceptable" ads. 
+* Brave Shields can be adjusted for users that choose to do so.
 
+### Controlling Brave Shields for the browser
+
+### Controlling Brave Shields for individual websites
+
+### Enhancing Brave Shields Protection
 
 ## What to do if an ad displays with Brave Shields Up
 
