@@ -34,11 +34,11 @@
 ### Brave Shields are enabled by default.
 * Brave users have ad blocking and 3rd party tracking protection enabled when Brave is installed. 
 * There are no small check boxes to uncheck to disable "non-intrusive" or "acceptable" ads. 
-* Brave Shields can be adjusted for users that choose to do so.
+* Users can choose the enhance or disable Brave Shield settings for individual sites, or for all sites in the browser. 
 
-### Controlling Brave Shields for the browser
+### Controlling Brave Shields settings for all sites
 
-### Controlling Brave Shields for individual websites
+### Controlling Brave Shields settings for individual websites
 
 ### Enhancing Brave Shields Protection
 
