@@ -20,7 +20,7 @@
 * Enter `about:adblock` into the URL bar in Brave to test custom filter rules.
 * Some examples of the filter syntax for custom filters are available [here](https://github.com/brave/adblock-lists/wiki/Brave-Adblock-References:-Syntax-&-Examples) for reference. 
 
-[**brave/adblock**](https://github.com/brave/ad-block)
+[**brave/ad-block**](https://github.com/brave/ad-block)
 * Ad blocking engine used in the Brave browser for ABP filter syntax based lists like EasyList.
 
 [**brave/tracking-protection**](https://github.com/brave/tracking-protection)
