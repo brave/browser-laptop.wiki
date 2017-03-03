@@ -8,7 +8,7 @@
 * [Want to help Brave hunt and resolve ad issues?](https://github.com/brave/browser-laptop/wiki/All-About-Ad-Blocking#want-to-help-brave-hunt-and-resolve-ad-issues)
 
 ## How ads are blocked in Brave 
-* Brave blocks 3rd party ads using filters from the AdBlock Easylist and uBlock Origin filter lists, using the `brave/adblock` blocking engine.
+* Brave blocks 3rd party ads using filters from the AdBlock Easylist and uBlock Origin filter lists, using the `brave/ad-block` blocking engine.
 * The `brave/tracking-protection` engine uses the Disconnect.me tracking protection list. 
 * Brave applies custom blocking rules and site hacks when needed.
 * As a standard practice, Brave doesn't use CSS blocking rules to hide DOM elements.  
