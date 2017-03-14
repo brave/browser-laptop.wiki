@@ -32,6 +32,14 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 7. [ ] Go to https://jsfiddle.net/LnwtLckc/5/ and click `unregister`. Verify that the `transfer funds` button no longer appears in the `add funds` modal.
 8. [ ] Check that disabling payments and enabling them again does not lose state.
 
+## Sync
+1. [ ] Verify you are able to sync two devices using the secret code
+2. [ ] Visit a site on device 1 and change shield setting, ensure that the saved site preference is synced to device 2
+3. [ ] Enable Browsing history sync on device 1, ensure the history is shown on device 2 
+4. [ ] Import/Add bookmarks on device 1, ensure it is synced on device 2 
+5. [ ] Ensure imported bookmark folder structure is maintained on device 2
+6. [ ] Ensure bookmark favicons are shown after sync
+
 ## Data
 
 1. [ ] Make sure that data from the last version appears in the new version OK.
