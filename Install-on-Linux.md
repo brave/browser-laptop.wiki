@@ -1,3 +1,5 @@
+**NOTE: Unless you are installing for development, this document is obsoleted by https://github.com/brave/browser-laptop/blob/master/docs/linuxInstall.md**
+
 # Install step
 
 Please target instructions **for end-users**, not high-level JS-linux wizard. So we can work toward automation install scripts.
