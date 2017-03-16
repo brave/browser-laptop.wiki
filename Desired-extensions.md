@@ -8,7 +8,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 
 - AddToAny
 - Avira Browser Safety
-- [Blur] (https://abine.com/index.html) - Chrome [extension](https://chrome.google.com/webstore/detail/blur/epanfjkfahimkgomnigadpkobaefekcd)
+- [Blur](https://abine.com/index.html) - Chrome [extension](https://chrome.google.com/webstore/detail/blur/epanfjkfahimkgomnigadpkobaefekcd)
 - [Checker Plus for Gmail](https://jasonsavard.com/Checker-Plus-for-Gmail)
 - Clicky for Slack (https://chrome.google.com/webstore/detail/clicky-for-slack/bllgmdlgbbmijcoecbnmgeoekhebgmac)
 - [Copy All Urls](https://chrome.google.com/webstore/detail/copy-all-urls/djdmadneanknadilpjiknlnanaolmbfk?hl=en)
@@ -28,7 +28,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - MyWoT - (Comment by [@robfla](https://github.com/robfla): This Extension is saving all your visited sites including date and time on foreign servers and selling the data packets to third parties. Your not even anonymous, in many cases the saved data can be attributed to a specific person. Source: German journalists of NDR investigated this a couple of weeks ago. Highly recommend to uninstall, if you are using it with other browser.)
 - Nanomsg
 - [New Xkit](https://new-xkit-extension.tumblr.com) - [A Chrome Extension](https://chrome.google.com/webstore/detail/new-xkit/inobiceghmpkaklcknpniboilbjmlald?hl=en-US)
-- [Norton Family] (https://chrome.google.com/webstore/detail/norton-family/napjheenlliimoedooldaalpjfidlidp) - tracked with [issue #4675] (https://github.com/brave/browser-laptop/issues/4675)
+- [Norton Family](https://chrome.google.com/webstore/detail/norton-family/napjheenlliimoedooldaalpjfidlidp) - tracked with [issue #4675](https://github.com/brave/browser-laptop/issues/4675)
 - NoScript
 - [Octotree](https://github.com/buunguyen/octotree) & [OctoLinker](https://github.com/OctoLinker/browser-extension)
 - [OneTab](https://www.one-tab.com)
@@ -41,7 +41,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - [React Developer Tools](https://github.com/facebook/react-devtools) - tracked with [issue #2716](https://github.com/brave/browser-laptop/issues/2716)
 - [Reader View](https://chrome.google.com/webstore/detail/reader-view/iibolhpkjjmoepndefdmdlmbpfhlgjpl?hl=en)
 - [RealDonaldContext](https://chrome.google.com/webstore/detail/realdonaldcontext/ddbkmnomngnlcdglabflidgmhmcafogn?hl=en-US)
-- [Reddit Enhancement Suite] (https://chrome.google.com/webstore/detail/reddit-enhancement-suite/kbmfpngjjgdllneeigpgjifpgocmfgmb)
+- [Reddit Enhancement Suite](https://chrome.google.com/webstore/detail/reddit-enhancement-suite/kbmfpngjjgdllneeigpgjifpgocmfgmb)
 - [Redux DevTools](https://github.com/zalmoxisus/redux-devtools-extension)
 - RoboForm
 - RSS subscription tool(s), ideally allowing user choice of readers like [RSS Subscription Extension](https://chrome.google.com/webstore/detail/rss-subscription-extensio/bmjffnfcokiodbeiamclanljnaheeoke)
@@ -52,7 +52,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - [SpeakIt](https://chrome.google.com/webstore/detail/speakit/pgeolalilifpodheeocdmbhehgnkkbak)
 - [Stylish](https://userstyles.org/)
 - [Tumblr Savior](https://chrome.google.com/webstore/detail/tumblr-savior/oefddkjnflmjbclpnnoegglmmdfkidip?hl=en)
-- [Toby] (http://www.gettoby.com) - tab manager
+- [Toby](http://www.gettoby.com) - tab manager
 - Twitter Notifier
 - uBlock Origin (or any other element blocking equivalent)
 - [uMatrix](https://github.com/gorhill/uMatrix) like functionality (allow user to block elements by type as well as domain, and support fine grained rules), tracked by [issue #1691](https://github.com/brave/browser-laptop/issues/1691)
