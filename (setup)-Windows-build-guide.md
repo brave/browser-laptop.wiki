@@ -35,12 +35,11 @@ This install will take a while. Kick it off, take a break, and come back later t
 
 ## OpenSSL
 This is required for secp256k1-node
-[Download link](https://slproweb.com/products/Win32OpenSSL.html)
 
 It's very important that you:
-* pick the correct version ([32-bit](https://slproweb.com/download/Win32OpenSSL-1_0_2j.exe) or [64-bit](https://slproweb.com/download/Win64OpenSSL-1_0_2j.exe), depending on your system)
+* Download ([32-bit](https://slproweb.com/download/Win32OpenSSL-1_0_2j.exe) or [64-bit](https://s3.amazonaws.com/brave-deps/OpenSSL/Win64OpenSSL-1_0_2j.zip), depending on your system)
 * don't change the install path. It must be left as the default.
-* pick an older version (pre-1.1.0) which includes libeay32.lib. We have [filed an issue with secp256k1-node which you can see here](https://github.com/cryptocoinjs/secp256k1-node/issues/108). 
+* We have [filed an issue with secp256k1-node which you can see here](https://github.com/cryptocoinjs/secp256k1-node/issues/108) so we can use a newer version from [here](https://slproweb.com/products/Win32OpenSSL.html). 
 
 _**NOTE**: If you don't install this properly, you'll see an error like this when running npm install:_
 
