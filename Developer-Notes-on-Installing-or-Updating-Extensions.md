@@ -9,7 +9,7 @@ Chrome installs extensions in:
 | Mac | `~/Library/Application\ Support/Google/Chrome/Default/Extensions/<id>` | `~/Library/Application\ Support/brave/Extensions/<id>`
 | Windows | `C:\Users\name\AppData\Local\Google\Chrome\User Data\Default\Extensions\<id>` | `C:\Users\name\AppData\Roaming\brave\Extensions\<id>` |
 | Linux | `~/.config/google-chrome/Default/Extensions/<id>` | `~/.config/brave/Extensions/<id>`| 
-Linux (Chromium) | `~/.config/chromium/Profile 1/Extensions/<id>` | `~/.config/brave/Extensions/<id>`
+Linux (Chromium) | `~/.config/chromium/Profile\ 1/Extensions/<id>` | `~/.config/brave/Extensions/<id>`
 
 As of `0.12.3`, Brave shares extensions with each session partition (user tab) so installs into:
 
