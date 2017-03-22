@@ -4,31 +4,15 @@
 
 Chrome installs extensions in:
 
-Mac:
+| Platform | Source Path | Brave Path (>=`0.12.3`) |
+| --- | --- | --- | 
+| Mac | `~/Library/Application\ Support/Google/Chrome/Default/Extensions/<id>` | `~/Library/Application\ Support/brave/Extensions/<id>`
+| Windows | `C:\Users\name\AppData\Local\Google\Chrome\User Data\Default\Extensions\<id>` | `C:\Users\name\AppData\Roaming\brave\Extensions\<id>` |
+| Linux | `~/.config/google-chrome/Default/Extensions/<id>` | `~/.config/brave/Extensions/<id>`| 
+Linux (Chromium) | `~/.config/chromium/Profile 1/Extensions/<id>` | `~/.config/brave/Extensions/<id>`
 
-_~/Library/Application\ Support/Google/Chrome/Default/Extensions/[extensionId]_.
+As of `0.12.3`, Brave shares extensions with each session partition (user tab) so installs into:
 
-Windows:
-
-_C:\Users\name\AppData\Local\Google\Chrome\User Data\Default\Extensions\[extensionId]_.
-
-Linux:
-
-_~/.config/google-chrome/Default/Extensions/[extensionId]_
-
-As of 0.12.3, Brave shares extensions with each session partition (user tab) so installs into:
-
-Mac:
-
-_~/Library/Application\ Support/brave/Extensions/[extensionId]_. 
-
-Windows:
-
-_C:\Users\name\AppData\Roaming\brave\Extensions\[extensionId]_.
-
-Linux:
-
-_~/.config/brave/Extensions/[extensionId]_
 
 
 It is often easiest to install an extension in Chrome, and inspect the extracted CRX code. Alternatively, you can download the CRX and unzip it (more info on how to download the CRX below). Usually the code will be minified. 
