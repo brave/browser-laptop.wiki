@@ -24,7 +24,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - KeePassX autofill - tracked with [issue #2060](https://github.com/brave/browser-laptop/issues/2060)
 - Lazarus Form Recovery
 - [League of Legends Match History Fix](https://chrome.google.com/webstore/detail/league-of-legends-match-h/mdgeabipdapmbcpdldplafegigjhpain?hl=en)
-- ![password manager for paranoid](https://cloud.githubusercontent.com/assets/1212392/23706167/630ec272-040d-11e7-8601-40fdf42748eb.png)[LessPass](https://github.com/lesspass/lesspass/) - Stateless **Open Source** Password Manager: 
+- ![password manager for paranoid](https://cloud.githubusercontent.com/assets/1212392/23706167/630ec272-040d-11e7-8601-40fdf42748eb.png)[LessPass](https://github.com/lesspass/lesspass/) - Stateless **Open Source** Password Manager ([upvote #7846](brave/browser-laptop#7846)): 
   > uses a site, a login and a master password to generate a unique password. No more need to sync between devices.
 - Magic Actions for YouTube
 - [Markdown Link Generator](https://chrome.google.com/webstore/detail/markdown-link-generator/nckkdgnncmnkpgjliombbmadaiejdckd) (along with ability to create custom shortcut)
