@@ -1,3 +1,5 @@
+## Creating the binaries and installer
+
 In order do run any build commands, you'll need an environment variable set for `CHANNEL` (set to `'dev'`, `'beta'`, or `'stable'`).
 
 For more information, see [docs/buildingReleases.md](https://github.com/brave/browser-laptop/blob/master/docs/buildingReleases.md) which has a more detailed overview of our release process.
@@ -45,3 +47,50 @@ Finally run:
     npm run build-installer
 
 You will see a .deb and .rpm files in dist/
+
+## Creating a release - the official build process
+These notes are for Brave Software employees. Resources like our certificates are protected (not publicly available) because we are the only entity which can sign our builds. 
+
+### 1) One time setup
+- In GitHub, open up the [Personal Access Tokens area](https://github.com/settings/tokens) (under settings).
+- Click `Generate new token` and give the token these permissions: 
+  - admin:org_hook
+  - admin:repo_hook
+  - read:gpg_key
+  - read:org
+  - read:public_key
+  - read:user
+  - repo
+  - user:email
+- Save the token somewhere secure. It won't be shown to you again.
+
+#### Windows
+- Get a copy of the certificate from a Brave team member
+- Create a `CERT` environment variable which has the value set to the location of the file.  ex: `C:\brave.pfx`. It's important that you do NOT store the certificate inside the folder where your `browser-laptop` code is.
+- Python should already be installed; be sure to install the `requests` pip package. You can do this via `pip install requests
+
+#### macOS
+- Get a copy of the certificate from a Brave team member
+- Open Keychain Access and then open the `My Certificates` section
+- Drag the certificate file from the finder into Keychain Access and (when prompted) enter the password
+
+#### Linux
+- Setup a VM or have a native instance running Ubuntu 14.04 (64 bit)
+- `sudo apt-get install build-essential clang libdbus-1-dev libgtk2.0-dev libnotify-dev libgnome-keyring-dev libgconf2-dev libasound2-dev libcap-dev libcups2-dev libxtst-dev libxss1 libnss3-dev gcc-multilib g++-multilib curl gperf bison libgnome-keyring-dev build-essential rpm ninja-build`
+
+### 2) Creating the binaries
+- Update the package.json with the new version
+- Update Muon version, if needed
+#### Windows
+- For 64-bit, run `BUILD=Preview7 GITHUB_TOKEN=token-here CHANNEL=dev CERT_PASSWORD='password-here' TARGET_ARCH=x64 ./tools/cibuild.py`
+- For 32-bit, run `BUILD=Preview7 GITHUB_TOKEN=token-here CHANNEL=dev CERT_PASSWORD='password-here' TARGET_ARCH=ia32 ./tools/cibuild.py`
+#### macOS
+- BUILD=Preview7 GITHUB_TOKEN=token-here IDENTIFIER=certificate-identifer-here CHANNEL=dev ./tools/cibuild.py
+#### Linux
+- BUILD=Preview7 GITHUB_TOKEN=token-here CHANNEL=dev ./tools/cibuild.py
+
+### 3) Publishing
+- [Visit our releases page](https://github.com/brave/browser-laptop/releases) and verify the binaries build with step 2 are shown
+- Once all binaries are uploaded, click "Edit" next to the release title
+- If this is a preview release or release candidate (ex: not a customer facing release), **be sure to check the "This is a pre-release" checkbox**
+- Announce the release to folks
