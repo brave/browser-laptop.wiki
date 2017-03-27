@@ -17,10 +17,17 @@ The following issues need to be resolved:
 - [Unhide bitwarden password manager](https://github.com/brave/browser-laptop/issues/7921)
 
 # adding support for a new password manager
+## Add support to [browser-laptop](https://github.com/brave/browser-laptop)
+Here are some examples:
+- [adding Enpass](https://github.com/brave/browser-laptop/pull/6493)
+- [adding bitwarden](https://github.com/brave/browser-laptop/pull/6918)
+
 ## Add support to [Muon](https://github.com/brave/muon)
 Here are some examples:
 - [adding Enpass](https://github.com/brave/muon/commit/dc56987a36a027765221784463e77d8fe3767b90)
 - [adding bitwarden](https://github.com/brave/muon/pull/153/commits/60d0f945a0720d70b29117d22c6e5218fc7313bd)
+
+For information about how to generate the key, [please see this post](https://github.com/brave/muon/pull/153/commits/60d0f945a0720d70b29117d22c6e5218fc7313bd#r107314492) 
 
 ## Add support to [vault-updater](https://github.com/brave/vault-updater)
 - Update `data/stable/extensions/extensionManifest.json`
