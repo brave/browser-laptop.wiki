@@ -1,14 +1,18 @@
 # current status
-## currently supported
+Our status as of the last update of this document
+## fully supported
 - 1Password
 - Dashlane
 - LastPass
 
 ## partially supported
 ### Enpass
+The following issues need to be resolved:
+- [Enabling Enpass causes browser to hang](https://github.com/brave/browser-laptop/issues/6984)
+- [Unhide the toggle of Enpass password manager](https://github.com/brave/browser-laptop/issues/7778)
 
 ### bitwarden
-This is mostly complete; the following issues need to be resolved
+The following issues need to be resolved:
 - [bitwarden: chrome.windows.onFocusChanged not supported](https://github.com/brave/browser-laptop/issues/7830)
 - 
 
