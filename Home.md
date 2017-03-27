@@ -12,6 +12,8 @@
 
 - [Read through our Frequently Asked Questions (FAQs)](https://github.com/brave/browser-laptop/wiki/End-User-FAQ)
 
+- [Password manager support](https://github.com/brave/browser-laptop/wiki/Password-manager-support)
+
 *For other specific issues, see the navigation bar over here* =========>>
 
 ## I'm having a problem loading a website
