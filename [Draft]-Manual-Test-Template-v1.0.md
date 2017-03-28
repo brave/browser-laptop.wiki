@@ -125,7 +125,8 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 
 ## Ledger
 1. [ ] Use VPN to connect to US region, create a wallet with a value other than $5 selected in the monthly budget dropdown. Click on the 'Add Funds' button and verify the transaction fails
-2. [ ] Remove all `ledger-*.json` files from `~/Library/Application\ Support/Brave/`. Go to the Payments tab in about:preferences, enable payments, click on `create wallet`. Check that the `add funds` button appears after a wallet is created.
+2. [ ] Enable payments and verify `ledger-state.json` `ledger-synopsis.json` `ledgder-publishers.json` `ledger-scores.json` files are created in `~/Library/Application\ Support/Brave/`(OS X), `%appdata%/brave`(Windows) `/.config/brave/`(Linux)
+    - [ ] Close browser and delete all `ledger-*.json` files from the brave folder mentioned above. Reopen the browser and go to the Payments tab in about:preferences, enable payments, click on `create wallet`. Check that the `add funds` button appears after a wallet is created.
 3. [ ] Click on `add funds` and verify that adding funds through Coinbase increases the account balance.
 4. [ ] Repeat the step above but add funds by scanning the QR code in a mobile bitcoin app instead of through Coinbase.
 5. [ ] Visit nytimes.com for a few seconds and make sure it shows up in the Payments table.
