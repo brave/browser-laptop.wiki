@@ -123,9 +123,18 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 2. [ ] Turn off flash in about:preferences#plugins, visit http://www.homestarrunner.com and check if the flash placeholder is seen. Right click on the placeholder should show `Enable flash in preferences` message
 3. [ ] Turn on flash in about:preferences#plugins, visit http://www.homestarrunner.com, right click on placeholder should show `Allow once` and `Allow for 1 week` options
 
-## Ledger
+## Ledger 
+
+##### Ledger files can be found in the following location
+#####   - OS X  (`~/Library/Application\ Support/Brave/`)
+#####   - Windows (`%appdata%/brave`)
+#####   - Linux (`/.config/brave/`)
 1. [ ] Use VPN to connect to US region, create a wallet with a value other than $5 selected in the monthly budget dropdown. Click on the 'Add Funds' button and verify the transaction fails
-2. [ ] Enable payments and verify `ledger-state.json` `ledger-synopsis.json` `ledgder-publishers.json` `ledger-scores.json` files are created in `~/Library/Application\ Support/Brave/`(OS X), `%appdata%/brave`(Windows) `/.config/brave/`(Linux)
+2. [ ] Enable payments and verify the following files are created 
+    - `ledger-state.json` 
+    - `ledger-synopsis.json` 
+    - `ledgder-publishers.json` 
+    - `ledger-scores.json` 
     - [ ] Close browser and delete all `ledger-*.json` files from the brave folder mentioned above. Reopen the browser and go to the Payments tab in about:preferences, enable payments, click on `create wallet`. Check that the `add funds` button appears after a wallet is created.
 3. [ ] Click on `add funds` and verify that adding funds through Coinbase increases the account balance.
 4. [ ] Repeat the step above but add funds by scanning the QR code in a mobile bitcoin app instead of through Coinbase.
