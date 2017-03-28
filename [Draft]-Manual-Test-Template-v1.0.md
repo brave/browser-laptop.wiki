@@ -8,7 +8,7 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 2. [ ] Check setup signature 
     - [ ]  OS X: Run `spctl --assess --verbose /Applications/Brave.app/` in terminal and check if it returns `accepted`
     - [ ]  Windows : Right click on the setup file -> Properties -> Digital Signatures tab and double click on the signature.  Make sure it says "The digital signature is OK" in the popup window.
-3. [ ] Verify muon version in about:brave matches with latest commit of muon -> https://github.com/brave/muon/commits/master
+3. [ ] Verify muon version in about:brave matches with latest commit of muon -> https://github.com/brave/muon/commits/master (Check for the latest commit with contains `Bump vX.XX.X`)
 
 # General Regression Test
 
