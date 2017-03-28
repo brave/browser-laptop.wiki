@@ -82,12 +82,12 @@ These notes are for Brave Software employees. Resources like our certificates ar
 - Update the package.json with the new version
 - Update Muon version, if needed
 #### Windows
-- For 64-bit, run `BUILD=Preview7 GITHUB_TOKEN=token-here CHANNEL=dev CERT_PASSWORD='password-here' TARGET_ARCH=x64 ./tools/cibuild.py`
-- For 32-bit, run `BUILD=Preview7 GITHUB_TOKEN=token-here CHANNEL=dev CERT_PASSWORD='password-here' TARGET_ARCH=ia32 ./tools/cibuild.py`
+- For 64-bit, `BUILD=Preview7 GITHUB_TOKEN=token-here CHANNEL=dev CERT_PASSWORD='password-here' TARGET_ARCH=x64 ./tools/cibuild.py`
+- For 32-bit, `BUILD=Preview7 GITHUB_TOKEN=token-here CHANNEL=dev CERT_PASSWORD='password-here' TARGET_ARCH=ia32 ./tools/cibuild.py`
 #### macOS
-- BUILD=Preview7 GITHUB_TOKEN=token-here IDENTIFIER=certificate-identifer-here CHANNEL=dev ./tools/cibuild.py
+- `BUILD=Preview7 GITHUB_TOKEN=token-here IDENTIFIER=certificate-identifer-here CHANNEL=dev ./tools/cibuild.py`
 #### Linux
-- BUILD=Preview7 GITHUB_TOKEN=token-here CHANNEL=dev ./tools/cibuild.py
+- `BUILD=Preview7 GITHUB_TOKEN=token-here CHANNEL=dev ./tools/cibuild.py`
 
 ### 3) Publishing
 - [Visit our releases page](https://github.com/brave/browser-laptop/releases) and verify the binaries build with step 2 are shown
