@@ -63,7 +63,7 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 
 ## Downloads
 
-1. [ ] Test downloading a file works and that all actions on the download item works.
+1. [ ] Test downloading a file works and that all actions(Cancel, Restart, Copy Download Link, Pause, Delete) on the download item works.
 
 ## Fullscreen
 
