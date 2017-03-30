@@ -99,3 +99,28 @@ These notes are for Brave Software employees. Resources like our certificates ar
 - Once all binaries are uploaded, click "Edit" next to the release title
 - If this is a preview release or release candidate (ex: not a customer facing release), **be sure to check the "This is a pre-release" checkbox**
 - Announce the release to folks
+
+## Making a release public
+- During the release process, a checklist will be created. For example, [here is a checklist from 0.14.0](https://github.com/brave/browser-laptop/issues/7993)
+- Symbols will be uploaded (for Muon)
+- Release notes are finalized
+- Uploads are done
+  - We'll want to use the original machines/vms which generated the last releases. They should still be on disk from when you built them before
+  - Clone [Vault Updater](https://github.com/brave/vault-updater) locally and set it up
+    ```
+    git clone git@github.com:brave/vault-updater.git
+    cd vault-updater
+    npm install
+    git checkout -b dev-<version>
+    npm run build
+    ```
+  - Now we can run the uploader script:
+
+  `S3_KEY="YOUR_KEY" S3_SECRET="YOUR_SECRET" node tools/uploader.js --channel=dev --send --source=../browser-laptop --os=osx`
+
+  - `--os=` can be set to:
+    - `osx`
+    - `windows` (both 32 bit and 64 bit)
+    - `winx64` (64 bit only)
+    - `winia32` (32 bit only)
+    - `linux`
