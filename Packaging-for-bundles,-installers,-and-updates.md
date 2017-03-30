@@ -1,5 +1,6 @@
 - [Creating the binaries and installer](https://github.com/brave/browser-laptop/wiki/Packaging-for-bundles,-installers,-and-updates#creating-the-binaries-and-installer)
 - [Creating a release - the official build process](https://github.com/brave/browser-laptop/wiki/Packaging-for-bundles,-installers,-and-updates#creating-a-release---the-official-build-process)
+- [Making a release public](https://github.com/brave/browser-laptop/wiki/Packaging-for-bundles,-installers,-and-updates#making-a-release-public)
 
 ## Creating the binaries and installer
 
