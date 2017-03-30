@@ -1,3 +1,6 @@
+- [Creating the binaries and installer](https://github.com/brave/browser-laptop/wiki/Packaging-for-bundles,-installers,-and-updates#creating-the-binaries-and-installer)
+- [Creating a release - the official build process](https://github.com/brave/browser-laptop/wiki/Packaging-for-bundles,-installers,-and-updates#creating-a-release---the-official-build-process)
+
 ## Creating the binaries and installer
 
 In order do run any build commands, you'll need an environment variable set for `CHANNEL` (set to `'dev'`, `'beta'`, or `'stable'`).
