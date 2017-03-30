@@ -71,6 +71,8 @@ These notes are for Brave Software employees. Resources like our certificates ar
 - Get a copy of the certificate from a Brave team member
 - Create a `CERT` environment variable which has the value set to the location of the file.  ex: `C:\brave.pfx`. It's important that you do NOT store the certificate inside the folder where your `browser-laptop` code is.
 - Python should already be installed; be sure to install the `requests` pip package. You can do this via `pip install requests
+- Be sure to have separate cloned copies of `browser-laptop` (in different directories) for 32 bit and 64 bit Windows (ex: `c:\brave32` and `c:\brave64`)
+- _**NOTE**_: _You can't use the same directory because when the build occurs, it'll wipe out any existing builds that are in the same folder (ex: if you build 32 bit after 64 bit, the 64 bit dist folder will be destroyed).  The build will upload to GitHub fine, but when the release is ready to go public, the assets are missing._
 
 #### macOS
 - Get a copy of the certificate from a Brave team member
