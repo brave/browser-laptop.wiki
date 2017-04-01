@@ -19,7 +19,7 @@ Be super sure that <version> is replaced with the version you wish to use.
 - [ ] `git add -u`
 - [ ] `git commit -m "<version>" -m "Auditors: @aekeus"`
 - [ ] `git push (alternatively: git push --set-upstream origin dev-<version>)`
-- [ ] Ask @bbondy to upload builds
+- [ ] Ask @bbondy or @clifton to upload builds
 - [ ] `git push heroku-staged dev-<version>:master`
 
 ## Fastly
