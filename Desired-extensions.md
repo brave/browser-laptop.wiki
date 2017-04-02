@@ -66,3 +66,4 @@ If you have any objections (security concerns etc), please leave a comment next 
 - WebEx
 - [WhatFont](https://chrome.google.com/webstore/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm?hl=en)
 - Xmarks
+- [ZenMate VPN](https://chrome.google.com/webstore/detail/zenmate-vpn-best-cyber-se/fdcgdnkidjaadafnichfpabhfomcebme)
