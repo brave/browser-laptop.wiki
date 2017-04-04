@@ -2,7 +2,7 @@
 
 Brave should include an extra-hardened mode suitable for use with Tor, providing comparable security, anonymity, and privacy guarantees to Tor Browser. 
 
-# Tor as a system proxy (done)
+# Running Tor as a system proxy (done)
 
 If the user has set Tor as their system proxy, Brave will generally use Tor for network connections. The only known proxy bypass is in the Windows auto-updater (https://github.com/brave/browser-laptop/issues/2103).
 
@@ -22,6 +22,20 @@ The main benefits of per-tab Tor browsing are (1) partial defense from local net
 * No browsing data from TPB tabs should be written to disk.
 * TPB tabs should not inherit state from regular tabs or vice-versa. This includes cookies, localStorage, cache, HSTS, etc.
 * Browsing in regular tabs should not be affected, performance-wise.
+* Plugins, extensions, and Brave Sync will not be runnable.
+
+## Tor installation
+
+We have no plans to bundle Tor for all Brave users; therefore we need to either use an existing Tor installation or download the Tor client on-the-fly when TPB mode is first enabled.
+
+1. Check if Tor is installed already.
+2. If so, start the Tor process with a custom torrc file (so as to not interfere with existing Tor configurations).
+3. Otherwise download a prebuilt Tor client binary and start it as a child process.
+
+## Implementation notes
+
+* Electron/Muon supports SOCKS proxy settings via this API: https://github.com/electron/electron/blob/master/docs/api/session.md#sessetproxyconfig-callback.
+* On Windows and Mac OS, Chromium uses the system TLS stack, which can lead to unexpected leaks: https://bugs.chromium.org/p/chromium/issues/detail?id=80722. On Mac, `SecTrustSetNetworkFetchAllowed` may be useful if it can be enabled on a per-process level, not so much if we have to do it for the entire Brave application.
 
 # Feature parity with Tor Browser
 
