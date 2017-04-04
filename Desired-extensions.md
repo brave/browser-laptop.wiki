@@ -38,7 +38,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - [OneTab](https://www.one-tab.com)
 - Page translate using Google Translate
 - [Papier](https://chrome.google.com/webstore/detail/papier/hhjeaokafplhjoogdemakihhdhffacia?hl=en)
-- Pinboard
+- [Pinboard](https://chrome.google.com/webstore/detail/pinboard-plus/mphdppdgoagghpmmhodmfajjlloijnbd)
 - [Pocket](https://getpocket.com/welcome) - tracked with [issue #516](https://github.com/brave/browser-laptop/issues/516)
 - Pretty JSON view (Validate and view JSON documents)
 - Privacy Badger (by EFF)
