@@ -34,7 +34,7 @@ The two most common functions you'll need to refactor a component to Aphrodite a
 A simple Aphrodite implementation would be similar to the below:
 
 ```jsx
-const {StyleSheet, css} = require('aphrodite')
+const {StyleSheet, css} = require('aphrodite/no-important')
 
 ...
 
@@ -74,7 +74,7 @@ render () {
 This is a good first step to check which styles you will need to refactor. The above example would be converted to Aphrodite in the following way:
 
 ```jsx
-const {StyleSheet, css} = require('aphrodite')
+const {StyleSheet, css} = require('aphrodite/no-important')
 
 ...
 
@@ -95,7 +95,18 @@ const styles = StyleSheet.create({
 })
 ```
 
-While refactoring please bear in mind to avoid using hardcoded values (width, height, size, etc) and consider to import from `globalStyles` as far as possible.
+You can use `css` and `cx` at the same time:
+
+```jsx
+<button className={cx({
+  fa: true,
+  'fa-lock': true,
+  [css(styles.red)]: true
+  ...
+)} />
+```
+
+### Conditional
 
 If your style is conditional and has more than one condition, consider putting them in a constant to make it clearer/more readable:
 
@@ -110,6 +121,10 @@ const navBarBraveLogo = this.navBar && this.braveLogo
 className={css(navBarBraveLogo && styles.braveLogoImage)}
 ```
 
+### globalStyles and commonStyles
+
+While refactoring please bear in mind to avoid using hardcoded values (width, height, size, etc) and consider to import from `globalStyles` as far as possible.
+
 Also, please search `commonStyles` for the styles you are going to specify. If they were already specified, please import them from it like this way:
 
 ```jsx
@@ -117,15 +132,11 @@ Also, please search `commonStyles` for the styles you are going to specify. If t
 const commonStyles = require('./styles/commonStyles')
 
 <button
-  className={
-  css(
+  className={css(
     commonStyles.browserButton
     ...
-    )
-  }
-/>
+  )} />
 ```
-
 
 ## Thinking different with Aphrodite
 
@@ -135,26 +146,7 @@ While refactoring to Aphrodite, there are some things you should consider:
 
 If you have a component with class `.tab`, Aphrodite will change its name to something else that makes sense to Aphrodite itself. It's an important thing to know if you plan to test a new component, you can't rely on class names. In this case, you'll need to create a custom property, like `data-test-id='tab'` to make your assertions.
 
-### 2. No support for pre-generated classes and Aphrodite classes on the same component
-
-If your component has an already made class (such as fontAwesome icons), you can't mix them together, like:
-
-```jsx
-<span className={css(styles.yourRefactoredStyle, 'fa fa-user')} />
-```
-
-That's because Aphrodite concatenates all classes so it can know which class should take precedence since by default it sets as `!important` all classes you generate.
-
-
-**Solution:** Add a new element to host your pre-built class:
-
-```jsx
-<span className={css(styles.yourRefactoredStyle)}>
-  <span className='fa fa-user' />
-</span>
-```
-
-### 3. Pseudo-state
+### 2. Pseudo-state
 
 Aphrodite works ok with pseudo-states like `:hover`, `:active`, `:visited`. Unlike other attributes, pseudo-states are treated as strings (quoted):
 
@@ -168,7 +160,7 @@ component: {
 }
 ```
 
-### 4. No support for descendant selection of pseudo-state
+### 3. No support for descendant selection of pseudo-state
 
 If your element depends on pseudo-states from parent classes, they'll not work. Consider the below example in LESS:
 
