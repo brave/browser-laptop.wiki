@@ -1,14 +1,16 @@
 # Goals
 
-Brave should include an extra-hardened mode suitable for use with Tor, providing comparable security, anonymity, and privacy guarantees to Tor Browser. We may or may not bundle Tor itself. If not, users would be required to set Tor as their system proxy. https://github.com/brave/browser-laptop/issues/1185
+Brave should include an extra-hardened mode suitable for use with Tor, providing comparable security, anonymity, and privacy guarantees to Tor Browser. 
 
-## Blockers
+# Tor as a system proxy (done)
 
-1. Auto-updating on Linux (done)
-2. Use system proxy for Windows auto-updater (https://github.com/brave/browser-laptop/issues/2103)
-3. Renderer sandboxing on Linux (in progress)
+If the user has set Tor as their system proxy, Brave will generally use Tor for network connections. The only known proxy bypass is in the Windows auto-updater (https://github.com/brave/browser-laptop/issues/2103).
 
-## Non-blockers
+# Running Tor in tabs
+
+We are considering adding "Tor private browsing mode" which uses Tor on a per-tab basis. See https://github.com/brave/browser-laptop/issues/1185 for more details.
+
+# Feature parity with Tor Browser
 
 These enhancements are needed to achieve feature parity with TBB.
 
