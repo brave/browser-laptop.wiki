@@ -168,3 +168,4 @@ This problem may occur if you have previously installed Brave 0.11.2. It was fix
 ## How to set up multiple home pages?
 1. Go to Preferences > General
 2. In `My home page is` section enter your home pages, separating them with delimiter `|`. For example: `https://brave.com|https://github.com`
+3. In `My home page is` section entering the delimiter `|` after the home page causes two tabs to open, one with homepage and one with new tab dashboard. For Example: `https://brave.com/|`
