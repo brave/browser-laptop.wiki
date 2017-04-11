@@ -20,6 +20,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - [FrankerFaceZ](https://chrome.google.com/webstore/detail/frankerfacez/fadndhdgpmmaapbmfcknlfgcflmmmieb)
 - [Gmelius](https://gmelius.com/)
 - Grammarly
+- [Hypothesis](https://hypothes.is/) (Tested working)
 - [Jitsi Desktop Sharing](https://github.com/jitsi/jidesha)
 - KeePassX autofill - tracked with [issue #2060](https://github.com/brave/browser-laptop/issues/2060)
 - Lazarus Form Recovery
