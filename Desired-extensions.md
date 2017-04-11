@@ -22,12 +22,16 @@ If you have any objections (security concerns etc), please leave a comment next 
 - Grammarly
 - [Hypothesis](https://hypothes.is/) (Tested working)
 - [Jitsi Desktop Sharing](https://github.com/jitsi/jidesha)
+- Jungle Scout
 - KeePassX autofill - tracked with [issue #2060](https://github.com/brave/browser-laptop/issues/2060)
 - Lazarus Form Recovery
 - [League of Legends Match History Fix](https://chrome.google.com/webstore/detail/league-of-legends-match-h/mdgeabipdapmbcpdldplafegigjhpain?hl=en)
 - ![password manager for paranoid](https://cloud.githubusercontent.com/assets/1212392/23706167/630ec272-040d-11e7-8601-40fdf42748eb.png)[LessPass](https://github.com/lesspass/lesspass/) - Stateless **Open Source** Password Manager ([upvote #7846](brave/browser-laptop#7846)): 
   > uses a site, a login and a master password to generate a unique password. No more need to sync between devices.
 - Magic Actions for YouTube
+- [Ledger Manager](https://chrome.google.com/webstore/detail/ledger-manager/beimhnaefocolcplfimocfiaiefpkgbf/)
+- [Ledger Wallet Bitcoin](https://chrome.google.com/webstore/detail/ledger-wallet-bitcoin/kkdpmhnladdopljabkgpacgpliggeeaf/)
+- [Ledger Wallet Ethereum](https://chrome.google.com/webstore/detail/ledger-wallet-ethereum/hmlhkialjkaldndjnlcdfdphcgeadkkm/)
 - [Markdown Here](http://markdown-here.com/)
 - [Markdown Link Generator](https://chrome.google.com/webstore/detail/markdown-link-generator/nckkdgnncmnkpgjliombbmadaiejdckd) (along with ability to create custom shortcut)
 - MyWoT - (Comment by [@robfla](https://github.com/robfla): This Extension is saving all your visited sites including date and time on foreign servers and selling the data packets to third parties. Your not even anonymous, in many cases the saved data can be attributed to a specific person. Source: German journalists of NDR investigated this a couple of weeks ago. Highly recommend to uninstall, if you are using it with other browser.)
@@ -65,6 +69,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - Vanilla Cookie Manager
 - Video Speed Controls like [Video Speed Controller](https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk)
 - [Vimium](https://vimium.github.io) related to this issue, but maybe extension support > integrated support: [#3220](https://github.com/brave/browser-laptop/issues/3220)
+- [Vysor](https://chrome.google.com/webstore/detail/vysor/gidgenkbbabolejbgbpnhbimgjbffefm?hl=en-US/)
 - WebEx
 - [WhatFont](https://chrome.google.com/webstore/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm?hl=en)
 - Xmarks
