@@ -59,6 +59,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - Signal Private Messenger (Whisper Systems)
 - Silverlight
 - [SpeakIt](https://chrome.google.com/webstore/detail/speakit/pgeolalilifpodheeocdmbhehgnkkbak)
+- [StayFocusd](https://chrome.google.com/webstore/detail/stayfocusd/laankejkbhbdhmipfmgcngdelahlfoji?hl=en)
 - [Stylish](https://userstyles.org/)
 - [The Great Suspender](https://chrome.google.com/webstore/detail/the-great-suspender/klbibkeccnjlkjkiokjodocebajanakg?hl=en)
 - [Tumblr Savior](https://chrome.google.com/webstore/detail/tumblr-savior/oefddkjnflmjbclpnnoegglmmdfkidip?hl=en)
