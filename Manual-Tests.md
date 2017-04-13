@@ -99,12 +99,14 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 1. [ ] Test that entering full screen window works View -> Toggle Full Screen. And exit back (Not Esc).
 2. [ ] Test that entering HTML5 full screen works. And Esc to go back. (youtube.com)
 
-## Tabs and Pinning
+## Tabs, Pinning and Tear off tabs
 
 1. [ ] Test that tabs are pinnable
 2. [ ] Test that tabs are unpinnable
 3. [ ] Test that tabs are draggable to same tabset
 4. [ ] Test that tabs are draggable to alternate tabset
+5. [ ] Test that tabs can be teared off into a new window
+6. [ ] Test that you are able to reattach a tab that is teared off into a new window
 
 ## Zoom
 
