@@ -10,7 +10,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - Avira Browser Safety
 - [Blur](https://abine.com/index.html) - Chrome [extension](https://chrome.google.com/webstore/detail/blur/epanfjkfahimkgomnigadpkobaefekcd)
 - [Checker Plus for Gmail](https://jasonsavard.com/Checker-Plus-for-Gmail)
-- Clicky for Slack(https://chrome.google.com/webstore/detail/clicky-for-slack/bllgmdlgbbmijcoecbnmgeoekhebgmac)
+- [Clicky for Slack](https://chrome.google.com/webstore/detail/clicky-for-slack/bllgmdlgbbmijcoecbnmgeoekhebgmac)
 - [Copy All Urls](https://chrome.google.com/webstore/detail/copy-all-urls/djdmadneanknadilpjiknlnanaolmbfk?hl=en)
 - Discoverly for Gmail
 - Enpass
