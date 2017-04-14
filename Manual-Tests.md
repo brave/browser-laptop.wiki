@@ -118,8 +118,8 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 
 ## Bravery settings
 
-1. [ ] Check that HTTPS Everywhere works by loading http://www.apple.com
-2. [ ] Turning HTTPS Everywhere off and shields off both disable the redirect to https://www.apple.com
+1. [ ] Check that HTTPS Everywhere works by loading http://zyan.scripts.mit.edu/public
+2. [ ] Turning HTTPS Everywhere off and shields off both disable the redirect to http://zyan.scripts.mit.edu/public
 3. [ ] Check that ad replacement works on http://slashdot.org
 4. [ ] Check that toggling to blocking and allow ads works as expected.
 5. [ ] Test that clicking through a cert error in https://badssl.com/ works.
