@@ -3,6 +3,53 @@ We are moving our LESS codebase to a styled-component approach with Aphrodite.
 Styled components allow us to have a more consistent style. This way you can
 inject only the exact styles needed for the render into the DOM.
 
+## Example
+
+Here is an example of a React component styled with Aphrodite.
+
+Aphrodite will automatically create a single `<style>` tag in the document `<head>` to put its generated styles in.
+
+```jsx
+const React = require('react')
+const ImmutableComponent = require('./immutableComponent')
+const {StyleSheet, css} = require('aphrodite')
+
+class Button extends ImmutableComponent {
+  render () {
+    return <span className={css(styles.browserButton)}
+      disabled={this.props.disabled}
+      data-l10n-id={this.props.l10nId}
+      data-button-value={this.props.dataButtonValue}
+      onClick={this.props.onClick} />
+  }
+}
+
+const styles = StyleSheet.create({
+  browserButton: {
+    cursor: 'default',
+    display: 'inline-block',
+    lineHeight: '25px',
+    width: '25px',
+    height: '25px',
+
+    ':hover': {
+      color: 'black'
+    },
+
+    '@media (min-width: 500px)': {
+      width: '100px'
+    }
+  }
+})
+
+module.exports = Button
+```
+
+A few things to note:
+
+1. All multi-word properties become camel cased (lineHeight instead of line-height).
+2. Pseudo selectors and media queries can be given their own class or be nested within a selector.
+
 ## things you should know about Aphrodite
 
 Styles turns to be plain JS objects, so this:
