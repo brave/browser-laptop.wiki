@@ -8,8 +8,8 @@ Because most browser fingerprinting defense requires disabling web features that
 
 ## Fingerprinting methods blocked in Fingerprinting Protection Mode
 
-* [Canvas fingerprinting](https://www.browserleaks.com/canvas)
-* [WebGL fingerprinting](https://amiunique.org/faq)
+* [Canvas fingerprinting](https://www.browserleaks.com/canvas): it should report a fixed value on tests like panopticlick
+* [WebGL fingerprinting](https://amiunique.org/faq): it should report as undefined on tests like panopticlick
 * [AudioContext fingerprinting](https://audiofingerprint.openwpm.com/)
 * [WebRTC IP leakage](https://github.com/brave/browser-laptop/issues/260)
 * [Battery Status fingerprinting](https://github.com/brave/browser-laptop/issues/1885) (disabled in general, not just when FP mode is turned on)
