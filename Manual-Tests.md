@@ -62,11 +62,12 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 
 ## Bookmarks
 
-1. [ ] Test that creating a bookmark on the bookmarks toolbar works
-2. [ ] Test that creating a bookmark folder on the bookmarks toolbar works
-3. [ ] Test that moving a bookmark into a folder by drag and drop on the bookmarks folder works
-4. [ ] Test that clicking a bookmark in the toolbar loads the bookmark.
-5. [ ] Test that clicking a bookmark in a bookmark toolbar folder loads the bookmark.
+1. [ ] Test that creating a bookmark on the bookmarks toolbar with the star button works
+2. [ ] Test that creating a bookmark on the bookmarks toolbar by dragging the un/lock icon works
+3. [ ] Test that creating a bookmark folder on the bookmarks toolbar works
+4. [ ] Test that moving a bookmark into a folder by drag and drop on the bookmarks folder works
+5. [ ] Test that clicking a bookmark in the toolbar loads the bookmark.
+6. [ ] Test that clicking a bookmark in a bookmark toolbar folder loads the bookmark.
 
 ## Context menus
 1. [ ] Make sure context menu items in the URL bar work
