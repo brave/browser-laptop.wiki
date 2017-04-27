@@ -72,6 +72,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - Vanilla Cookie Manager
 - Video Speed Controls like [Video Speed Controller](https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk)
 - [Vimium](https://vimium.github.io) related to this issue, but maybe extension support > integrated support: [#3220](https://github.com/brave/browser-laptop/issues/3220)
+- [Vue Dev Tools](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=en)
 - [Vysor](https://chrome.google.com/webstore/detail/vysor/gidgenkbbabolejbgbpnhbimgjbffefm?hl=en-US/)
 - WebEx
 - [WhatFont](https://chrome.google.com/webstore/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm?hl=en)
