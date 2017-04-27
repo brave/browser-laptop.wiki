@@ -12,11 +12,14 @@ If you have any objections (security concerns etc), please leave a comment next 
 - [Checker Plus for Gmail](https://jasonsavard.com/Checker-Plus-for-Gmail)
 - [Clicky for Slack](https://chrome.google.com/webstore/detail/clicky-for-slack/bllgmdlgbbmijcoecbnmgeoekhebgmac)
 - [Copy All Urls](https://chrome.google.com/webstore/detail/copy-all-urls/djdmadneanknadilpjiknlnanaolmbfk?hl=en)
+- [Diigo](https://chrome.google.com/webstore/detail/diigo-web-collector-captu/pnhplgjpclknigjpccbcnmicgcieojbh?hl=en)
 - Discoverly for Gmail
+- [EditThisCookie](http://www.editthiscookie.com/)
 - Enpass
 - Evernote
 - [FB Purity](http://www.fbpurity.com/)
 - Feedly Notifier
+- [Flipboard](https://chrome.google.com/webstore/detail/%2B-flip-it/fbmppankahdodchhioklnbcmohehhjoa?hl=en)
 - [FrankerFaceZ](https://chrome.google.com/webstore/detail/frankerfacez/fadndhdgpmmaapbmfcknlfgcflmmmieb)
 - [Gmelius](https://gmelius.com/)
 - Grammarly
@@ -45,9 +48,11 @@ If you have any objections (security concerns etc), please leave a comment next 
 - Page translate using Google Translate
 - [Papier](https://chrome.google.com/webstore/detail/papier/hhjeaokafplhjoogdemakihhdhffacia?hl=en)
 - [Pinboard](https://chrome.google.com/webstore/detail/pinboard-plus/mphdppdgoagghpmmhodmfajjlloijnbd)
+- [Pinterest](https://chrome.google.com/webstore/detail/pinterest-save-button/gpdjojdkbbmdfjfahjcgigfpmkopogic?hl=en)
 - [Pocket](https://getpocket.com/welcome) - tracked with [issue #516](https://github.com/brave/browser-laptop/issues/516)
 - Pretty JSON view (Validate and view JSON documents)
 - Privacy Badger (by EFF)
+- [Raindrop.io](https://chrome.google.com/webstore/detail/raindropio-save-button-fo/ldgfbffkinooeloadekpmfoklnobpien?hl=en)
 - [React Developer Tools](https://github.com/facebook/react-devtools) - tracked with [issue #2716](https://github.com/brave/browser-laptop/issues/2716)
 - [Reader View](https://chrome.google.com/webstore/detail/reader-view/iibolhpkjjmoepndefdmdlmbpfhlgjpl?hl=en)
 - [RealDonaldContext](https://chrome.google.com/webstore/detail/realdonaldcontext/ddbkmnomngnlcdglabflidgmhmcafogn?hl=en-US)
@@ -66,6 +71,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - [The Great Suspender](https://chrome.google.com/webstore/detail/the-great-suspender/klbibkeccnjlkjkiokjodocebajanakg?hl=en)
 - [Tumblr Savior](https://chrome.google.com/webstore/detail/tumblr-savior/oefddkjnflmjbclpnnoegglmmdfkidip?hl=en)
 - [Toby](http://www.gettoby.com) - tab manager
+- [Turtl](https://turtlapp.com/) - an open-source alternative to Evernote.
 - Twitter Notifier
 - uBlock Origin (or any other element blocking equivalent)
 - [uMatrix](https://github.com/gorhill/uMatrix) like functionality (allow user to block elements by type as well as domain, and support fine grained rules), tracked by [issue #1691](https://github.com/brave/browser-laptop/issues/1691)
@@ -79,8 +85,3 @@ If you have any objections (security concerns etc), please leave a comment next 
 - [WorkFlowy](https://chrome.google.com/webstore/detail/workflowy/koegeopamaoljbmhnfjbclbocehhgmkm/)
 - Xmarks
 - [ZenMate VPN](https://chrome.google.com/webstore/detail/zenmate-vpn-best-cyber-se/fdcgdnkidjaadafnichfpabhfomcebme)
-- [EditThisCookie](http://www.editthiscookie.com/)
-- [Raindrop.io](https://chrome.google.com/webstore/detail/raindropio-save-button-fo/ldgfbffkinooeloadekpmfoklnobpien?hl=en)
-- [Diigo](https://chrome.google.com/webstore/detail/diigo-web-collector-captu/pnhplgjpclknigjpccbcnmicgcieojbh?hl=en)
-- [Flipboard](https://chrome.google.com/webstore/detail/%2B-flip-it/fbmppankahdodchhioklnbcmohehhjoa?hl=en)
-- [Pinterest](https://chrome.google.com/webstore/detail/pinterest-save-button/gpdjojdkbbmdfjfahjcgigfpmkopogic?hl=en)
