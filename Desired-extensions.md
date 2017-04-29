@@ -68,6 +68,8 @@ If you have any objections (security concerns etc), please leave a comment next 
 - [StayFocusd](https://chrome.google.com/webstore/detail/stayfocusd/laankejkbhbdhmipfmgcngdelahlfoji?hl=en)
 - [Stylish](https://userstyles.org/)
 - [Swagger UI Console](https://chrome.google.com/webstore/detail/swagger-ui-console/ljlmonadebogfjabhkppkoohjkjclfai)
+- [Tab Manager](https://chrome.google.com/webstore/detail/tab-manager/eobcjlgohobbfcgabmijkdgpjkknpbbo)
+- [Tab Snooze](https://chrome.google.com/webstore/detail/tab-snooze/pdiebiamhaleloakpcgmpnenggpjbcbm)
 - [The Great Suspender](https://chrome.google.com/webstore/detail/the-great-suspender/klbibkeccnjlkjkiokjodocebajanakg?hl=en)
 - [Tumblr Savior](https://chrome.google.com/webstore/detail/tumblr-savior/oefddkjnflmjbclpnnoegglmmdfkidip?hl=en)
 - [Toby](http://www.gettoby.com) - tab manager
