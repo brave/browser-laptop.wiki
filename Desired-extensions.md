@@ -27,6 +27,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - [Jitsi Desktop Sharing](https://github.com/jitsi/jidesha)
 - Jungle Scout
 - KeePassX autofill - tracked with [issue #2060](https://github.com/brave/browser-laptop/issues/2060)
+- KeepKey Client & Launcher - (https://chrome.google.com/webstore/detail/keepkey-launcher/hmldnhmidmcofnbojkgfnibmhmjopbpc) & (https://chrome.google.com/webstore/detail/keepkey-client/idgiipeogajjpkgheijapngmlbohdhjg) - Cryptocurrency wallet 
 - Lazarus Form Recovery
 - [League of Legends Match History Fix](https://chrome.google.com/webstore/detail/league-of-legends-match-h/mdgeabipdapmbcpdldplafegigjhpain?hl=en)
 - ![password manager for paranoid](https://cloud.githubusercontent.com/assets/1212392/23706167/630ec272-040d-11e7-8601-40fdf42748eb.png)[LessPass](https://github.com/lesspass/lesspass/) - Stateless **Open Source** Password Manager ([upvote #7846](brave/browser-laptop#7846)): 
@@ -74,6 +75,7 @@ so you can focus on what's important now"
 - [The Great Suspender](https://chrome.google.com/webstore/detail/the-great-suspender/klbibkeccnjlkjkiokjodocebajanakg?hl=en)
 - [Tumblr Savior](https://chrome.google.com/webstore/detail/tumblr-savior/oefddkjnflmjbclpnnoegglmmdfkidip?hl=en)
 - [Toby](http://www.gettoby.com) - tab manager
+- [Trezor Chrome Extension](https://chrome.google.com/webstore/detail/trezor-chrome-extension/jcjjhjgimijdkoamemaghajlhegmoclj) - Cryptocurrency Wallet(Bitcoin, Litecoin, Ethereum & Dash)
 - [Turtl](https://turtlapp.com/) - an open-source alternative to Evernote.
 - Twitter Notifier
 - uBlock Origin (or any other element blocking equivalent)
