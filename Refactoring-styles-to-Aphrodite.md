@@ -227,6 +227,10 @@ If your element depends on pseudo-states from parent classes, they'll not work. 
 
 A way to solve that problem is to manually set a state for the hover state using `onMouseEnter` and `onMouseLeave` events, which will take a considerable extra step but will ensure that even the hover state can be tested, which is a good thing that Aphrodite API forces that pattern.
 
+## Side notes you must be aware
+
+Our most used component, `<Button />`, is not deprecated in favor of `<BrowserButton />` component. If you get catch in a situation that this component is visible (and it's likely is), please remove legacy button and include it.
+
 ## How can I decide if style should be attached to component / separate file
 
 If the component is small enough (example: publisherToggle button), you're encouraged to display component style on the same file as the component itself. If a given component has too many styles (such as tab) and isn't too dynamic (need properties generated at component level), it's ok to have its own file separated.
