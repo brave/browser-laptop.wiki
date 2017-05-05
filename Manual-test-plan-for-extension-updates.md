@@ -30,8 +30,8 @@ The tests should run for macOS, Windows ia32, and a Linux distro for each releas
 ## PDF Viewer
 1. [ ] Enable PDF Viewer.
 2. [ ] Check version number.
-3. [ ] Attempt to log into a site using the context menu.
-4. [ ] Attempt to add a new password for a site.
+3. [ ] Attempt to view a pdf.
+4. [ ] Attempt to print a pdf.
 
 ## Save to Pocket
 1. [ ] Enable Pocket.
