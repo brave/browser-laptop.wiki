@@ -22,9 +22,8 @@ Once the install is complete, you'll want to open a new command window to run th
 * `npm config set msvs_version 2015 --global`
 
 ## Visual Studio 2015 with update 2 or newer
-[Download link](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
 
-_**NOTE**: If you download from the link above, you'll be OK. If you're installing from an ISO or physical media, make sure you download/install any updates (ex: update 3). [Electron has an issue compiling pre-update 2](https://groups.google.com/a/isocpp.org/forum/#!topic/std-discussion/9xHS_nx-3ig)._
+You can find VS 2015 available in MSDN and possibly elsewhere.
 
 When the installer comes up, here are the items you need installed:
 * **everything** under `Programming Languages > Visual C++`
