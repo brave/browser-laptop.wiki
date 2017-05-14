@@ -20,6 +20,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - [FB Purity](http://www.fbpurity.com/)
 - Feedly Notifier
 - [Flipboard](https://chrome.google.com/webstore/detail/%2B-flip-it/fbmppankahdodchhioklnbcmohehhjoa?hl=en)
+- [Floccus](https://github.com/marcelklehr/floccus)
 - [FrankerFaceZ](https://chrome.google.com/webstore/detail/frankerfacez/fadndhdgpmmaapbmfcknlfgcflmmmieb)
 - [Gmelius](https://gmelius.com/)
 - Grammarly
