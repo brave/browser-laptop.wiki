@@ -218,7 +218,7 @@ Location: `app/renderer/components/checkDefaultBrowserDialog.js`
 * &#10005; Aphrodite
 
 ## DownloadItem
-Location: `app/renderer/components/downloadItem.js`
+Location: `app/renderer/components/download/downloadItem.js`
 * &#10003; App folder
 * &#10003; Split
 * &#10005; Redux
@@ -227,7 +227,7 @@ Location: `app/renderer/components/downloadItem.js`
 * &#10005; Aphrodite
 
 ## DownloadsBar
-Location: `app/renderer/components/downloadsBar.js`
+Location: `app/renderer/components/download/downloadsBar.js`
 * &#10003; App folder
 * &#10003; Split
 * &#10005; Redux
@@ -254,7 +254,7 @@ Location: `app/renderer/components/loginRequired.js`
 * &#10005; Aphrodite
 
 ## PublisherToggle
-Location: `app/renderer/components/publisherToggle.js`
+Location: `app/renderer/components/navigation/publisherToggle.js`
 * &#10003; App folder
 * &#10003; Split
 * &#10005; Redux
@@ -469,7 +469,7 @@ Location: `app/renderer/components/tabs/content/tabTitle.js`
 * &#10005; Aphrodite
 
 ## ClipboardButton
-Location: `app/renderer/components/tabs/content/clipboardButton.js`
+Location: `app/renderer/components/common/clipboardButton.js`
 * &#10003; App folder
 * &#10005; Aphrodite
 
@@ -519,6 +519,6 @@ Location: `app/renderer/components/widevineInfo.js`
 * &#10005; Aphrodite
 
 ## WindowCaptionButtons
-Location: `app/renderer/components/windowCaptionButtons.js`
+Location: `app/renderer/components/navigation/windowCaptionButtons.js`
 * &#10003; App folder
 * &#10005; Aphrodite
