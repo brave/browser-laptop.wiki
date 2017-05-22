@@ -272,8 +272,8 @@ Location: `app/renderer/components/releaseNotes.js`
 * &#10003; Aphrodite
 
 ### BraveryPanel
-Location: `js/components/braveryPanel.js`
-* &#10005; App folder
+Location: `app/renderer/components/main/braveryPanel.js`
+* &#10003; App folder
 * &#10003; Split
 * &#10005; Redux
 * &#10005; Primitives
@@ -281,8 +281,8 @@ Location: `js/components/braveryPanel.js`
 * &#10005; Aphrodite
 
 ### ContextMenuItem
-Location: `js/components/contextMenu.js`
-* &#10005; App folder
+Location: `app/renderer/components/common/contextMenu.js`
+* &#10003; App folder
 * &#10005; Split
 * &#10005; Redux
 * &#10005; Primitives
@@ -290,8 +290,8 @@ Location: `js/components/contextMenu.js`
 * &#10005; Aphrodite
 
 ### ContextMenuSingle
-Location: `js/components/contextMenu.js`
-* &#10005; App folder
+Location: `app/renderer/components/common/contextMenu.js`
+* &#10003; App folder
 * &#10005; Split
 * &#10005; Redux
 * &#10005; Primitives
@@ -299,8 +299,8 @@ Location: `js/components/contextMenu.js`
 * &#10005; Aphrodite
 
 ### ContextMenu
-Location: `js/components/contextMenu.js`
-* &#10005; App folder
+Location: `app/renderer/components/common/contextMenu.js`
+* &#10003; App folder
 * &#10005; Split
 * &#10005; Redux
 * &#10005; Primitives
@@ -308,8 +308,8 @@ Location: `js/components/contextMenu.js`
 * &#10005; Aphrodite
 
 ### FindBar
-Location: `js/components/findbar.js`
-* &#10005; App folder
+Location: `app/renderer/components/main/findbar.js`
+* &#10003; App folder
 * &#10003; Split
 * &#10005; Redux
 * &#10005; Primitives
@@ -317,8 +317,8 @@ Location: `js/components/findbar.js`
 * &#10005; Aphrodite
 
 ### Frame
-Location: `js/components/frame.js`
-* &#10005; App folder
+Location: `app/renderer/components/frame/frame.js`
+* &#10003; App folder
 * &#10003; Split
 * &#10003; Redux
 * &#10005; Primitives
@@ -326,8 +326,8 @@ Location: `js/components/frame.js`
 * &#10005; Aphrodite
 
 ### Main
-Location: `js/components/main.js`
-* &#10005; App folder
+Location: `app/renderer/components/main/main.js`
+* &#10003; App folder
 * &#10003; Split
 * &#10005; Redux
 * &#10005; Primitives
@@ -335,8 +335,8 @@ Location: `js/components/main.js`
 * &#10005; Aphrodite
 
 ### NoScriptCheckbox
-Location: `js/components/noScriptInfo.js`
-* &#10005; App folder
+Location: `app/renderer/components/main/noScriptInfo.js`
+* &#10003; App folder
 * &#10005; Split
 * &#10005; Redux
 * &#10005; Primitives
@@ -344,8 +344,8 @@ Location: `js/components/noScriptInfo.js`
 * &#10005; Aphrodite
 
 ### NoScriptInfo
-Location: `js/components/noScriptInfo.js`
-* &#10005; App folder
+Location: `app/renderer/components/main/noScriptInfo.js`
+* &#10003; App folder
 * &#10005; Split
 * &#10005; Redux
 * &#10005; Primitives
@@ -353,8 +353,8 @@ Location: `js/components/noScriptInfo.js`
 * &#10005; Aphrodite
 
 ### NotificationItem
-Location: `js/components/notificationBar.js`
-* &#10005; App folder
+Location: `app/renderer/components/main/notificationBar.js`
+* &#10003; App folder
 * &#10005; Split
 * &#10005; Redux
 * &#10005; Primitives
@@ -362,8 +362,8 @@ Location: `js/components/notificationBar.js`
 * &#10005; Aphrodite
 
 ### NotificationBar
-Location: `js/components/notificationBar.js`
-* &#10005; App folder
+Location: `app/renderer/components/main/notificationBar.js`
+* &#10003; App folder
 * &#10005; Split
 * &#10005; Redux
 * &#10005; Primitives
@@ -371,8 +371,8 @@ Location: `js/components/notificationBar.js`
 * &#10005; Aphrodite
 
 ### NotificationBarCaret
-Location: `js/components/notificationBar.js`
-* &#10005; App folder
+Location: `app/renderer/components/main/notificationBar.js`
+* &#10003; App folder
 * &#10005; Split
 * &#10005; Redux
 * &#10005; Primitives
@@ -380,8 +380,8 @@ Location: `js/components/notificationBar.js`
 * &#10005; Aphrodite
 
 ### SiteInfo
-Location: `js/components/siteInfo.js`
-* &#10005; App folder
+Location: `app/renderer/components/main/siteInfo.js`
+* &#10003; App folder
 * &#10003; Split
 * &#10005; Redux
 * &#10005; Primitives
@@ -389,8 +389,80 @@ Location: `js/components/siteInfo.js`
 * &#10005; Aphrodite
 
 ### UpdateBar
-Location: `js/components/updateBar.js`
-* &#10005; App folder
+Location: `app/renderer/components/main/updateBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### UpdateHello
+Location: `app/renderer/components/main/updateBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### UpdateHide
+Location: `app/renderer/components/main/updateBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### UpdateLog
+Location: `app/renderer/components/main/updateBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### UpdateAvailable
+Location: `app/renderer/components/main/updateBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### UpdateChecking
+Location: `app/renderer/components/main/updateBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### UpdateDownloading
+Location: `app/renderer/components/main/updateBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### UpdateError
+Location: `app/renderer/components/main/updateBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### UpdateNotAvailable
+Location: `app/renderer/components/main/updateBar.js`
+* &#10003; App folder
 * &#10005; Split
 * &#10005; Redux
 * &#10005; Primitives
@@ -398,9 +470,9 @@ Location: `js/components/updateBar.js`
 * &#10005; Aphrodite
 
 ### Window
-Location: `js/components/window.js`
-* &#10005; App folder
-* &#10005; Split
+Location: `app/renderer/components/window.js`
+* &#10003; App folder
+* &#10003; Split
 * &#10005; Redux
 * &#10005; Primitives
 * &#10005; Actions
@@ -659,41 +731,41 @@ Location: `app/renderer/components/navigation/windowCaptionButtons.js`
 * &#10005; Aphrodite
 
 ### Button
-Location: `js/components/button.js`
-* &#10005; App folder
+Location: `japp/renderer/components/common/button.js`
+* &#10003; App folder
 * &#10005; Aphrodite
 
 ### Dialog
-Location: `js/components/dialog.js`
-* &#10005; App folder
+Location: `japp/renderer/components/common/dialog.js`
+* &#10003; App folder
 * &#10005; Aphrodite
 
 ### DialogButton
-Location: `js/components/dialogButton.js`
-* &#10005; App folder
+Location: `japp/renderer/components/common/dialogButton.js`
+* &#10003; App folder
 * &#10005; Aphrodite
 
 ### LongPressButton
-Location: `js/components/longPressButton.js`
-* &#10005; App folder
+Location: `japp/renderer/components/common/longPressButton.js`
+* &#10003; App folder
 * &#10005; Aphrodite
 
 ### ModalOverlay
-Location: `js/components/modalOverlay.js`
-* &#10005; App folder
+Location: `japp/renderer/components/common/modalOverlay.js`
+* &#10003; App folder
 * &#10005; Aphrodite
 
 ### PopupWindow
-Location: `js/components/popupWindow.js`
-* &#10005; App folder
+Location: `app/renderer/components/main/popupWindow.js`
+* &#10003; App folder
 * &#10003; Aphrodite
 
 ### SortableTable
-Location: `js/components/sortableTable.js`
-* &#10005; App folder
+Location: `app/renderer/components/common/sortableTable.js`
+* &#10003; App folder
 * &#10003; Aphrodite
 
 ### SwitchControl
-Location: `js/components/switchControl.js`
-* &#10005; App folder
+Location: `app/renderer/components/common/switchControl.js`
+* &#10003; App folder
 * &#10003; Aphrodite
