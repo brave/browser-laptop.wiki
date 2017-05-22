@@ -95,7 +95,7 @@ Location: `app/renderer/components/navigation/navigationBar.js`
 Location: `app/renderer/components/navigation/navigator.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10003; Redux 8658
+* &#10003; Redux [#8658](https://github.com/brave/browser-laptop/pull/8658)
 * &#10003; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
