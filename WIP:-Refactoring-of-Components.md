@@ -19,20 +19,11 @@ Location: `app/renderer/components/autofill/autofillCreditCardPanel.js`
 * &#10005; Actions
 * &#10005; Aphrodite
 
-### AddEditBookmark
-Location: `app/renderer/components/autofill/addEditBookmark.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux (#8928)
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
 ### AddEditBookmarkHanger
 Location: `app/renderer/components/autofill/addEditBookmarkHanger.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* &#10003; Redux [#8928](https://github.com/brave/browser-laptop/pull/8928)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -59,7 +50,7 @@ Location: `app/renderer/components/bookmarks/bookmarkToolbarButton.js`
 Location: `app/renderer/components/common/messageBox.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* &#10003; Redux [#8225](https://github.com/brave/browser-laptop/pull/8225)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -68,7 +59,7 @@ Location: `app/renderer/components/common/messageBox.js`
 Location: `app/renderer/components/navigation/browserAction.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10003; Redux
+* &#10003; Redux [#8658](https://github.com/brave/browser-laptop/pull/8658)
 * &#10003; Primitives
 * &#10003; Actions
 * &#10003; Aphrodite
@@ -77,7 +68,7 @@ Location: `app/renderer/components/navigation/browserAction.js`
 Location: `app/renderer/components/navigation/menuBar.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10003; Redux
+* &#10003; Redux [#8656](https://github.com/brave/browser-laptop/pull/8656)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -86,7 +77,7 @@ Location: `app/renderer/components/navigation/menuBar.js`
 Location: `app/renderer/components/navigation/menuBarItem.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10003; Redux
+* &#10003; Redux [#8656](https://github.com/brave/browser-laptop/pull/8656)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -95,7 +86,7 @@ Location: `app/renderer/components/navigation/menuBarItem.js`
 Location: `app/renderer/components/navigation/navigationBar.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10003; Redux
+* &#10003; Redux [#8266](https://github.com/brave/browser-laptop/pull/8266)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -104,7 +95,7 @@ Location: `app/renderer/components/navigation/navigationBar.js`
 Location: `app/renderer/components/navigation/navigator.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10003; Redux
+* &#10003; Redux 8658
 * &#10003; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -113,7 +104,7 @@ Location: `app/renderer/components/navigation/navigator.js`
 Location: `app/renderer/components/navigation/urlBar.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10003; Redux
+* &#10003; Redux [#8266](https://github.com/brave/browser-laptop/pull/8266)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -320,7 +311,7 @@ Location: `app/renderer/components/main/findbar.js`
 Location: `app/renderer/components/frame/frame.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10003; Redux
+* &#10003; Redux [#8225](https://github.com/brave/browser-laptop/pull/8225)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
