@@ -24,6 +24,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - [FrankerFaceZ](https://chrome.google.com/webstore/detail/frankerfacez/fadndhdgpmmaapbmfcknlfgcflmmmieb)
 - [Gmelius](https://gmelius.com/)
 - Grammarly
+- [Hover Zoom](https://chrome.google.com/webstore/detail/hover-zoom/nonjdcjchghhkdoolnlbekcfllmednbl?hl=en)
 - [Hypothesis](https://hypothes.is/) (Tested working)
 - [Jitsi Desktop Sharing](https://github.com/jitsi/jidesha)
 - Jungle Scout
