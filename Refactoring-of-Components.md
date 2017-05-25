@@ -1,4 +1,4 @@
-# Redux components
+# Container components
 
 ### AddEditBookmarkHanger
 Location: `app/renderer/components/autofill/addEditBookmarkHanger.js`
@@ -514,7 +514,7 @@ Location: `app/renderer/components/window.js`
 * &#10005; Actions
 * &#10005; Aphrodite
 
-# Styling and helper components
+# Presentational components
 
 ### AboutPageSectionSubTitle
 Location: `app/renderer/components/common/sectionTitle.js`
