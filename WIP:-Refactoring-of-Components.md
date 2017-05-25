@@ -140,7 +140,7 @@ Location: `app/renderer/components/navigation/urlBarSuggestionItem.js`
 Location: `app/renderer/components/tabs/pinnedTabs.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -149,7 +149,7 @@ Location: `app/renderer/components/tabs/pinnedTabs.js`
 Location: `app/renderer/components/tabs/tab.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -176,7 +176,7 @@ Location: `app/renderer/components/tabs/tabPages.js`
 Location: `app/renderer/components/tabs/tabs.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -185,7 +185,7 @@ Location: `app/renderer/components/tabs/tabs.js`
 Location: `app/renderer/components/tabs/tabsToolbar.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -469,29 +469,94 @@ Location: `app/renderer/components/window.js`
 * &#10005; Actions
 * &#10005; Aphrodite
 
+
+### AudioTabIcon
+Location: `app/renderer/components/tabs/content/audioTabIcon.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### CloseTabIcon
+Location: `app/renderer/components/tabs/content/closeTabIcon.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### FavIcon
+Location: `app/renderer/components/tabs/content/favIcon.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### NewSessionIcon
+Location: `app/renderer/components/tabs/content/newSessionIcon.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### PrivateIcon
+Location: `app/renderer/components/tabs/content/privateIcon.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### TabTitle
+Location: `app/renderer/components/tabs/content/tabTitle.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
 # Styling and helper components
+
+### AboutPageSectionSubTitle
+Location: `app/renderer/components/common/sectionTitle.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### AboutPageSectionTitle
+Location: `app/renderer/components/common/sectionTitle.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### BrowserActionBadge
+Location: `app/renderer/components/navigation/browserActionBadge.js`
+* &#10003; App folder
+* &#10005; Aphrodite
 
 ### BrowserButton
 Location: `app/renderer/components/common/browserButton.js`
 * &#10003; App folder
 * &#10005; Aphrodite
 
+### Button
+Location: `japp/renderer/components/common/button.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### ClipboardButton
+Location: `app/renderer/components/common/clipboardButton.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
 ### CommonForm
-Location: `app/renderer/components/common/commonForm.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### CommonFormSmall
-Location: `app/renderer/components/common/commonForm.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### CommonFormMedium
-Location: `app/renderer/components/common/commonForm.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### CommonFormLarge
 Location: `app/renderer/components/common/commonForm.js`
 * &#10003; App folder
 * &#10005; Aphrodite
@@ -501,32 +566,7 @@ Location: `app/renderer/components/common/commonForm.js`
 * &#10003; App folder
 * &#10005; Aphrodite
 
-### CommonFormDropdown
-Location: `app/renderer/components/common/commonForm.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### CommonFormTextbox
-Location: `app/renderer/components/common/commonForm.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### CommonFormClickable
-Location: `app/renderer/components/common/commonForm.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### CommonFormSection
-Location: `app/renderer/components/common/commonForm.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### CommonFormTitle
-Location: `app/renderer/components/common/commonForm.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### CommonFormSubSection
+### CommonFormBottomWrapper
 Location: `app/renderer/components/common/commonForm.js`
 * &#10003; App folder
 * &#10005; Aphrodite
@@ -536,8 +576,73 @@ Location: `app/renderer/components/common/commonForm.js`
 * &#10003; App folder
 * &#10005; Aphrodite
 
-### CommonFormBottomWrapper
+### CommonFormDropdown
 Location: `app/renderer/components/common/commonForm.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### CommonFormClickable
+Location: `app/renderer/components/common/commonForm.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### CommonFormLarge
+Location: `app/renderer/components/common/commonForm.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### CommonFormMedium
+Location: `app/renderer/components/common/commonForm.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### CommonFormSection
+Location: `app/renderer/components/common/commonForm.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### CommonFormSmall
+Location: `app/renderer/components/common/commonForm.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### CommonFormSubSection
+Location: `app/renderer/components/common/commonForm.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### CommonFormTextbox
+Location: `app/renderer/components/common/commonForm.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### CommonFormTitle
+Location: `app/renderer/components/common/commonForm.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### DefaultSectionTitle
+Location: `app/renderer/components/common/sectionTitle.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### DefaultTextArea
+Location: `app/renderer/components/common/textbox.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### Dialog
+Location: `japp/renderer/components/common/dialog.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### DialogButton
+Location: `japp/renderer/components/common/dialogButton.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### DownloadList
+Location: `app/renderer/components/common/list.js`
 * &#10003; App folder
 * &#10005; Aphrodite
 
@@ -551,123 +656,8 @@ Location: `app/renderer/components/common/dropdown.js`
 * &#10003; App folder
 * &#10005; Aphrodite
 
-### SettingDropdown
-Location: `app/renderer/components/common/dropdown.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### List
-Location: `app/renderer/components/common/list.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### DownloadList
-Location: `app/renderer/components/common/list.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### SectionTitleWrapper
-Location: `app/renderer/components/common/sectionTitle.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### SectionTitleLabelWrapper
-Location: `app/renderer/components/common/sectionTitle.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### DefaultSectionTitle
-Location: `app/renderer/components/common/sectionTitle.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### AboutPageSectionTitle
-Location: `app/renderer/components/common/sectionTitle.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### AboutPageSectionSubTitle
-Location: `app/renderer/components/common/sectionTitle.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### SectionLabelTitle
-Location: `app/renderer/components/common/sectionTitle.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### Textbox
-Location: `app/renderer/components/common/textbox.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
 ### FormTextbox
 Location: `app/renderer/components/common/textbox.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### SettingTextbox
-Location: `app/renderer/components/common/textbox.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### RecoveryKeyTextbox
-Location: `app/renderer/components/common/textbox.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### TextArea
-Location: `app/renderer/components/common/textbox.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### DefaultTextArea
-Location: `app/renderer/components/common/textbox.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### BrowserActionBadge
-Location: `app/renderer/components/navigation/browserActionBadge.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### AudioTabIcon
-Location: `app/renderer/components/tabs/content/audioTabIcon.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### CloseTabIcon
-Location: `app/renderer/components/tabs/content/closeTabIcon.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### FavIcon
-Location: `app/renderer/components/tabs/content/favIcon.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### NewSessionIcon
-Location: `app/renderer/components/tabs/content/newSessionIcon.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### PrivateIcon
-Location: `app/renderer/components/tabs/content/privateIcon.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### TabIcon
-Location: `app/renderer/components/tabs/content/tabIcon.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### TabTitle
-Location: `app/renderer/components/tabs/content/tabTitle.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### ClipboardButton
-Location: `app/renderer/components/common/clipboardButton.js`
 * &#10003; App folder
 * &#10005; Aphrodite
 
@@ -681,58 +671,8 @@ Location: `app/renderer/components/helpfulText.js`
 * &#10003; App folder
 * &#10005; Aphrodite
 
-### SettingsList
-Location: `app/renderer/components/settings.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### SettingItem
-Location: `app/renderer/components/settings.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### SettingCheckbox
-Location: `app/renderer/components/settings.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### settingCheckboxStyles
-Location: `app/renderer/components/settings.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### SiteSettingCheckbox
-Location: `app/renderer/components/settings.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### SettingItemIcon
-Location: `app/renderer/components/settings.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### WidevineInfo
-Location: `app/renderer/components/widevineInfo.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### WindowCaptionButtons
-Location: `app/renderer/components/navigation/windowCaptionButtons.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### Button
-Location: `japp/renderer/components/common/button.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### Dialog
-Location: `japp/renderer/components/common/dialog.js`
-* &#10003; App folder
-* &#10005; Aphrodite
-
-### DialogButton
-Location: `japp/renderer/components/common/dialogButton.js`
+### List
+Location: `app/renderer/components/common/list.js`
 * &#10003; App folder
 * &#10005; Aphrodite
 
@@ -751,6 +691,61 @@ Location: `app/renderer/components/main/popupWindow.js`
 * &#10003; App folder
 * &#10003; Aphrodite
 
+### RecoveryKeyTextbox
+Location: `app/renderer/components/common/textbox.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### SectionLabelTitle
+Location: `app/renderer/components/common/sectionTitle.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### SectionTitleLabelWrapper
+Location: `app/renderer/components/common/sectionTitle.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### SectionTitleWrapper
+Location: `app/renderer/components/common/sectionTitle.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### SettingCheckbox
+Location: `app/renderer/components/settings.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### SettingDropdown
+Location: `app/renderer/components/common/dropdown.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### SettingItem
+Location: `app/renderer/components/settings.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### SettingItemIcon
+Location: `app/renderer/components/settings.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### SettingTextbox
+Location: `app/renderer/components/common/textbox.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### SettingsList
+Location: `app/renderer/components/settings.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### SiteSettingCheckbox
+Location: `app/renderer/components/settings.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
 ### SortableTable
 Location: `app/renderer/components/common/sortableTable.js`
 * &#10003; App folder
@@ -760,3 +755,28 @@ Location: `app/renderer/components/common/sortableTable.js`
 Location: `app/renderer/components/common/switchControl.js`
 * &#10003; App folder
 * &#10003; Aphrodite
+
+### TabIcon
+Location: `app/renderer/components/tabs/content/tabIcon.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### TextArea
+Location: `app/renderer/components/common/textbox.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### Textbox
+Location: `app/renderer/components/common/textbox.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### WidevineInfo
+Location: `app/renderer/components/widevineInfo.js`
+* &#10003; App folder
+* &#10005; Aphrodite
+
+### WindowCaptionButtons
+Location: `app/renderer/components/navigation/windowCaptionButtons.js`
+* &#10003; App folder
+* &#10005; Aphrodite
