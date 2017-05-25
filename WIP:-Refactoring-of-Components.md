@@ -113,7 +113,7 @@ Location: `app/renderer/components/navigation/urlBar.js`
 Location: `app/renderer/components/navigation/urlBarIcon.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* &#10005; Redux #9051
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -122,7 +122,7 @@ Location: `app/renderer/components/navigation/urlBarIcon.js`
 Location: `app/renderer/components/navigation/urlBarSuggestionItem.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* -- Redux
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
