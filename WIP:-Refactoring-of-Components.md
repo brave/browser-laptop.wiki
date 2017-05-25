@@ -1,5 +1,23 @@
 # Redux components
 
+### AddEditBookmarkHanger
+Location: `app/renderer/components/autofill/addEditBookmarkHanger.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10003; Redux [#8928](https://github.com/brave/browser-laptop/pull/8928)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### AudioTabIcon
+Location: `app/renderer/components/tabs/content/audioTabIcon.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
 ### AutofillAddressPanel
 Location: `app/renderer/components/autofill/autofillAddressPanel.js`
 * &#10003; App folder
@@ -15,15 +33,6 @@ Location: `app/renderer/components/autofill/autofillCreditCardPanel.js`
 * &#10003; App folder
 * &#10003; Split
 * &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### AddEditBookmarkHanger
-Location: `app/renderer/components/autofill/addEditBookmarkHanger.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10003; Redux [#8928](https://github.com/brave/browser-laptop/pull/8928)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -46,11 +55,11 @@ Location: `app/renderer/components/bookmarks/bookmarkToolbarButton.js`
 * &#10005; Actions
 * &#10005; Aphrodite
 
-### MessageBox
-Location: `app/renderer/components/common/messageBox.js`
+### BraveryPanel
+Location: `app/renderer/components/main/braveryPanel.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10003; Redux [#8225](https://github.com/brave/browser-laptop/pull/8225)
+* &#10005; Redux
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -63,6 +72,123 @@ Location: `app/renderer/components/navigation/browserAction.js`
 * &#10003; Primitives
 * &#10003; Actions
 * &#10003; Aphrodite
+
+### CheckDefaultBrowserDialog
+Location: `app/renderer/components/checkDefaultBrowserDialog.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### CloseTabIcon
+Location: `app/renderer/components/tabs/content/closeTabIcon.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### ContextMenu
+Location: `app/renderer/components/common/contextMenu.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### ContextMenuItem
+Location: `app/renderer/components/common/contextMenu.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### ContextMenuSingle
+Location: `app/renderer/components/common/contextMenu.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### DownloadItem
+Location: `app/renderer/components/download/downloadItem.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### DownloadsBar
+Location: `app/renderer/components/download/downloadsBar.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### FavIcon
+Location: `app/renderer/components/tabs/content/favIcon.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### FindBar
+Location: `app/renderer/components/main/findbar.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### Frame
+Location: `app/renderer/components/frame/frame.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10003; Redux [#8225](https://github.com/brave/browser-laptop/pull/8225)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### ImportBrowserDataPanel
+Location: `app/renderer/components/importBrowserDataPanel.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### LoginRequired
+Location: `app/renderer/components/loginRequired.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### Main
+Location: `app/renderer/components/main/main.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
 
 ### MenuBar
 Location: `app/renderer/components/navigation/menuBar.js`
@@ -82,6 +208,15 @@ Location: `app/renderer/components/navigation/menuBarItem.js`
 * &#10005; Actions
 * &#10005; Aphrodite
 
+### MessageBox
+Location: `app/renderer/components/common/messageBox.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10003; Redux [#8225](https://github.com/brave/browser-laptop/pull/8225)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
 ### NavigationBar
 Location: `app/renderer/components/navigation/navigationBar.js`
 * &#10003; App folder
@@ -97,6 +232,240 @@ Location: `app/renderer/components/navigation/navigator.js`
 * &#10003; Split
 * &#10003; Redux [#8658](https://github.com/brave/browser-laptop/pull/8658)
 * &#10003; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### NewSessionIcon
+Location: `app/renderer/components/tabs/content/newSessionIcon.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### NoScriptCheckbox
+Location: `app/renderer/components/main/noScriptInfo.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### NoScriptInfo
+Location: `app/renderer/components/main/noScriptInfo.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### NotificationBar
+Location: `app/renderer/components/main/notificationBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### NotificationBarCaret
+Location: `app/renderer/components/main/notificationBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### NotificationItem
+Location: `app/renderer/components/main/notificationBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### PinnedTabs
+Location: `app/renderer/components/tabs/pinnedTabs.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### PrivateIcon
+Location: `app/renderer/components/tabs/content/privateIcon.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### PublisherToggle
+Location: `app/renderer/components/navigation/publisherToggle.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10003; Aphrodite
+
+### ReleaseNotes
+Location: `app/renderer/components/releaseNotes.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10003; Aphrodite
+
+### SiteInfo
+Location: `app/renderer/components/main/siteInfo.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### Tab
+Location: `app/renderer/components/tabs/tab.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### TabPage
+Location: `app/renderer/components/tabs/tabPage.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### TabPages
+Location: `app/renderer/components/tabs/tabPages.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### TabTitle
+Location: `app/renderer/components/tabs/content/tabTitle.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### Tabs
+Location: `app/renderer/components/tabs/tabs.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### TabsToolbar
+Location: `app/renderer/components/tabs/tabsToolbar.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### UpdateAvailable
+Location: `app/renderer/components/main/updateBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### UpdateBar
+Location: `app/renderer/components/main/updateBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### UpdateChecking
+Location: `app/renderer/components/main/updateBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### UpdateDownloading
+Location: `app/renderer/components/main/updateBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### UpdateError
+Location: `app/renderer/components/main/updateBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### UpdateHello
+Location: `app/renderer/components/main/updateBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### UpdateHide
+Location: `app/renderer/components/main/updateBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### UpdateNotAvailable
+Location: `app/renderer/components/main/updateBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### UpdateLog
+Location: `app/renderer/components/main/updateBar.js`
+* &#10003; App folder
+* &#10005; Split
+* &#10005; Redux
+* &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
 
@@ -136,390 +505,11 @@ Location: `app/renderer/components/navigation/urlBarSuggestionItem.js`
 * &#10005; Actions
 * &#10005; Aphrodite
 
-### PinnedTabs
-Location: `app/renderer/components/tabs/pinnedTabs.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### Tab
-Location: `app/renderer/components/tabs/tab.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### TabPage
-Location: `app/renderer/components/tabs/tabPage.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### TabPages
-Location: `app/renderer/components/tabs/tabPages.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### Tabs
-Location: `app/renderer/components/tabs/tabs.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### TabsToolbar
-Location: `app/renderer/components/tabs/tabsToolbar.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### CheckDefaultBrowserDialog
-Location: `app/renderer/components/checkDefaultBrowserDialog.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### CheckDefaultBrowserDialog
-Location: `app/renderer/components/checkDefaultBrowserDialog.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### DownloadItem
-Location: `app/renderer/components/download/downloadItem.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### DownloadsBar
-Location: `app/renderer/components/download/downloadsBar.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### ImportBrowserDataPanel
-Location: `app/renderer/components/importBrowserDataPanel.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### LoginRequired
-Location: `app/renderer/components/loginRequired.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### PublisherToggle
-Location: `app/renderer/components/navigation/publisherToggle.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10003; Aphrodite
-
-### ReleaseNotes
-Location: `app/renderer/components/releaseNotes.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10003; Aphrodite
-
-### BraveryPanel
-Location: `app/renderer/components/main/braveryPanel.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### ContextMenuItem
-Location: `app/renderer/components/common/contextMenu.js`
-* &#10003; App folder
-* &#10005; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### ContextMenuSingle
-Location: `app/renderer/components/common/contextMenu.js`
-* &#10003; App folder
-* &#10005; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### ContextMenu
-Location: `app/renderer/components/common/contextMenu.js`
-* &#10003; App folder
-* &#10005; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### FindBar
-Location: `app/renderer/components/main/findbar.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### Frame
-Location: `app/renderer/components/frame/frame.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10003; Redux [#8225](https://github.com/brave/browser-laptop/pull/8225)
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### Main
-Location: `app/renderer/components/main/main.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### NoScriptCheckbox
-Location: `app/renderer/components/main/noScriptInfo.js`
-* &#10003; App folder
-* &#10005; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### NoScriptInfo
-Location: `app/renderer/components/main/noScriptInfo.js`
-* &#10003; App folder
-* &#10005; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### NotificationItem
-Location: `app/renderer/components/main/notificationBar.js`
-* &#10003; App folder
-* &#10005; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### NotificationBar
-Location: `app/renderer/components/main/notificationBar.js`
-* &#10003; App folder
-* &#10005; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### NotificationBarCaret
-Location: `app/renderer/components/main/notificationBar.js`
-* &#10003; App folder
-* &#10005; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### SiteInfo
-Location: `app/renderer/components/main/siteInfo.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### UpdateBar
-Location: `app/renderer/components/main/updateBar.js`
-* &#10003; App folder
-* &#10005; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### UpdateHello
-Location: `app/renderer/components/main/updateBar.js`
-* &#10003; App folder
-* &#10005; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### UpdateHide
-Location: `app/renderer/components/main/updateBar.js`
-* &#10003; App folder
-* &#10005; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### UpdateLog
-Location: `app/renderer/components/main/updateBar.js`
-* &#10003; App folder
-* &#10005; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### UpdateAvailable
-Location: `app/renderer/components/main/updateBar.js`
-* &#10003; App folder
-* &#10005; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### UpdateChecking
-Location: `app/renderer/components/main/updateBar.js`
-* &#10003; App folder
-* &#10005; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### UpdateDownloading
-Location: `app/renderer/components/main/updateBar.js`
-* &#10003; App folder
-* &#10005; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### UpdateError
-Location: `app/renderer/components/main/updateBar.js`
-* &#10003; App folder
-* &#10005; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### UpdateNotAvailable
-Location: `app/renderer/components/main/updateBar.js`
-* &#10003; App folder
-* &#10005; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
 ### Window
 Location: `app/renderer/components/window.js`
 * &#10003; App folder
 * &#10003; Split
 * &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-
-### AudioTabIcon
-Location: `app/renderer/components/tabs/content/audioTabIcon.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### CloseTabIcon
-Location: `app/renderer/components/tabs/content/closeTabIcon.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### FavIcon
-Location: `app/renderer/components/tabs/content/favIcon.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### NewSessionIcon
-Location: `app/renderer/components/tabs/content/newSessionIcon.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### PrivateIcon
-Location: `app/renderer/components/tabs/content/privateIcon.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### TabTitle
-Location: `app/renderer/components/tabs/content/tabTitle.js`
-* &#10003; App folder
-* &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
