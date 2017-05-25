@@ -32,7 +32,7 @@ Location: `app/renderer/components/autofill/addEditBookmarkHanger.js`
 Location: `app/renderer/components/bookmarks/bookmarksToolbar.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* &#10005; Redux [#9030](https://github.com/brave/browser-laptop/pull/9030)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -41,7 +41,7 @@ Location: `app/renderer/components/bookmarks/bookmarksToolbar.js`
 Location: `app/renderer/components/bookmarks/bookmarkToolbarButton.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* &#10005; Redux [#9030](https://github.com/brave/browser-laptop/pull/9030)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
