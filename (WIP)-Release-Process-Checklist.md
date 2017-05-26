@@ -14,8 +14,9 @@ Be super sure that <version> is replaced with the version you wish to use.
 ### Every time thereafter
 1. [ ] `cd vault-updater`
 - [ ] `git checkout -b dev-<version>`
-- [ ] `npm run build`
-- [ ] `node tools/update.js --version=<version> --notes="<message approved by @aekeus>`. More details: `<link to release notes>`" `--channel=dev --overwrite`
+- [ ] `cd ../remote-tools`
+- [ ] `node bin/updateBrowser.js --version=<version> --notes="<message approved by @aekeus>. More details: <link to release notes>" --channel=dev --overwrite --release --location=../vault-updater/data`
+- [ ] `cd ../vault-updater`
 - [ ] `git add -u`
 - [ ] `git commit -m "<version>" -m "Auditors: @aekeus"`
 - [ ] `git push (alternatively: git push --set-upstream origin dev-<version>)`
