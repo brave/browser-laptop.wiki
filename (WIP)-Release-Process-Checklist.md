@@ -58,3 +58,6 @@ Be super sure that <version> is replaced with the version you wish to use.
 
 ## Update Release channel wiki
 1. [ ] Update entries here as needed: https://github.com/brave/browser-laptop/wiki/Release-channels
+
+## Branch Maintenance
+1. [ ] Create branch if needed
