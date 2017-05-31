@@ -57,8 +57,6 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 8. [ ] Test that about:styles loads
 9. [ ] Test that about:preferences changing a preference takes effect right away
 10. [ ] Test that about:preferences language change takes effect on re-start
-11. [ ] Test that dotdash.com without the http protocol is loaded from URL bar
-
 
 ## Bookmarks
 
