@@ -13,6 +13,6 @@
 # Pull request tag meanings
 
 * `PR/work-in-progress`: A PR is incomplete due to bugs or missing features.
-* `PR/needs-rebase`: A PR is complete but needs a rebase before it can be merged cleanly.
+* `PR/needs-rebase`: A PR needs a rebase before it can be merged cleanly.
 * `PR/blocked`: A PR is incomplete and blocked until some other PR/issue is resolved.
 * `PR/QA-needed`: A PR requires special attention from QA and is ready for QA to look at. This tag prevents the need to tag QA as reviewers.
