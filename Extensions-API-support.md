@@ -1,6 +1,6 @@
-#Extensions
+# Extensions
 
-##Supported APIs
+## Supported APIs
 
 - [chrome.runtime](https://developer.chrome.com/extensions/runtime)
 - [chrome.extension (partial support)](https://developer.chrome.com/extensions/extension)
