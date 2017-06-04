@@ -12,6 +12,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - [Checker Plus for Gmail](https://jasonsavard.com/Checker-Plus-for-Gmail)
 - [Clicky for Slack](https://chrome.google.com/webstore/detail/clicky-for-slack/bllgmdlgbbmijcoecbnmgeoekhebgmac)
 - [Copy All Urls](https://chrome.google.com/webstore/detail/copy-all-urls/djdmadneanknadilpjiknlnanaolmbfk?hl=en)
+- [Dark Reader](https://github.com/alexanderby/darkreader)
 - [Diigo](https://chrome.google.com/webstore/detail/diigo-web-collector-captu/pnhplgjpclknigjpccbcnmicgcieojbh?hl=en)
 - Discoverly for Gmail
 - [EditThisCookie](http://www.editthiscookie.com/)
