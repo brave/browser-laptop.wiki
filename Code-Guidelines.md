@@ -1,6 +1,6 @@
 # Refactoring
 
-- <a name="refatoring"></a>If you are moving/renaming files or methods as part of refactoring it should be done in a separate standalone PR before making other changes. This simplifies the changeset for reviewers and creates a relatively safe commit that can be pulled into other active branches.
+- <a name="refactoring"></a>If you are moving/renaming files or methods as part of refactoring it should be done in a separate standalone PR before making other changes. This simplifies the changeset for reviewers and creates a relatively safe commit that can be pulled into other active branches.
 
 # Tests
 
