@@ -122,7 +122,7 @@ Location: `app/renderer/components/common/contextMenu.js`
 Location: `app/renderer/components/download/downloadItem.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux [#9271](https://github.com/brave/browser-laptop/pull/9271)
+* &#10003; Redux [#9271](https://github.com/brave/browser-laptop/pull/9271)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -131,7 +131,7 @@ Location: `app/renderer/components/download/downloadItem.js`
 Location: `app/renderer/components/download/downloadsBar.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux [#9271](https://github.com/brave/browser-laptop/pull/9271)
+* &#10003; Redux [#9271](https://github.com/brave/browser-laptop/pull/9271)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
