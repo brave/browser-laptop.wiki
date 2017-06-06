@@ -13,7 +13,7 @@ Location: `app/renderer/components/autofill/addEditBookmarkHanger.js`
 Location: `app/renderer/components/tabs/content/audioTabIcon.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10003; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -86,7 +86,7 @@ Location: `app/renderer/components/checkDefaultBrowserDialog.js`
 Location: `app/renderer/components/tabs/content/closeTabIcon.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10003; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -140,7 +140,7 @@ Location: `app/renderer/components/download/downloadsBar.js`
 Location: `app/renderer/components/tabs/content/favIcon.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10003; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -239,7 +239,7 @@ Location: `app/renderer/components/navigation/navigator.js`
 Location: `app/renderer/components/tabs/content/newSessionIcon.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10003; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -293,7 +293,7 @@ Location: `app/renderer/components/main/notificationBar.js`
 Location: `app/renderer/components/tabs/pinnedTabs.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10003; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -302,7 +302,7 @@ Location: `app/renderer/components/tabs/pinnedTabs.js`
 Location: `app/renderer/components/tabs/content/privateIcon.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10003; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -338,7 +338,7 @@ Location: `app/renderer/components/main/siteInfo.js`
 Location: `app/renderer/components/tabs/tab.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10003; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -365,7 +365,7 @@ Location: `app/renderer/components/tabs/tabPages.js`
 Location: `app/renderer/components/tabs/content/tabTitle.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10003; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -374,7 +374,7 @@ Location: `app/renderer/components/tabs/content/tabTitle.js`
 Location: `app/renderer/components/tabs/tabs.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10003; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -383,7 +383,7 @@ Location: `app/renderer/components/tabs/tabs.js`
 Location: `app/renderer/components/tabs/tabsToolbar.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
+* &#10003; Redux [#8396](https://github.com/brave/browser-laptop/pull/8396)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
