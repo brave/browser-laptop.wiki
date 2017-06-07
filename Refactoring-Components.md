@@ -500,7 +500,7 @@ Location: `app/renderer/components/navigation/urlBarSuggestionItem.js`
 Location: `app/renderer/components/navigation/urlBarSuggestionItem.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux [#9051](https://github.com/brave/browser-laptop/pull/9051)
+* &#10003; Redux [#9051](https://github.com/brave/browser-laptop/pull/9051)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
