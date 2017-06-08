@@ -115,18 +115,6 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 4. [ ] Test zoom saved when you navigate within a single origin site.
 5. [ ] Test that navigating to a different origin resets the zoom
 
-## Torrents
-
-1. [ ] Verify you are able to start a torrent download from https://webtorrent.io/free-torrents
-2. [ ] Verify Stop Download stops the torrent download and navigates back to Torrent viewer page
-3. [ ] Verify you are able to start a download from where you left off (Stop Download and then start Download again)
-4. [ ] Verify clicking on a torrent file from https://webtorrent.io/free-torrents loads the torrent viewer page and you are able to start download
-5. [ ] Start a torrent download via magnet link/torrent file, Close the tab and open the link in a new tab and verify the download starts from where the tab was closed
-6. [ ] Verify `Copy Magnet Link` copies the correct magnet link and you are able to start the download in a new tab
-7. [ ] Open a magnet link and start download, Clicking on the file should open the file in the torrent viewer window
-8. [ ] Verify clicking on the `Save Button` opens the `Save File As` window and the correct file name is shown
-
-
 ## Bravery settings
 
 1. [ ] Check that HTTPS Everywhere works by loading http://zyan.scripts.mit.edu/public
