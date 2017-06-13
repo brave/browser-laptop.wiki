@@ -106,6 +106,8 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 4. [ ] Test that tabs are draggable to alternate tabset
 5. [ ] Test that tabs can be teared off into a new window
 6. [ ] Test that you are able to reattach a tab that is teared off into a new window
+7. [ ] Test that tab pages can be closed
+8. [ ] Test that tab pages can be muted
 
 ## Zoom
 
