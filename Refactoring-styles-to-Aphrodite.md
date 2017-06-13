@@ -3,6 +3,8 @@ We are moving our LESS codebase to a styled-component approach with Aphrodite.
 Styled components allow us to have a more consistent style. This way you can
 inject only the exact styles needed for the render into the DOM.
 
+**Please have a look at [our style guidelines](https://github.com/brave/browser-laptop/blob/master/docs/style.md) for more general information about styling with Aphrodite.**
+
 ## Example
 
 Here is an example of a React component styled with Aphrodite.
