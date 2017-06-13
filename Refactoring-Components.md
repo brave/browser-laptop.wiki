@@ -298,6 +298,15 @@ Location: `app/renderer/components/tabs/pinnedTabs.js`
 * &#10005; Actions
 * &#10005; Aphrodite
 
+### PopupWindow
+Location: `app/renderer/components/main/popupWindow.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10003; Redux [#9417](https://github.com/brave/browser-laptop/pull/9417)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
 ### PrivateIcon
 Location: `app/renderer/components/tabs/content/privateIcon.js`
 * &#10003; App folder
@@ -675,11 +684,6 @@ Location: `japp/renderer/components/common/longPressButton.js`
 Location: `japp/renderer/components/common/modalOverlay.js`
 * &#10003; App folder
 * &#10005; Aphrodite
-
-### PopupWindow
-Location: `app/renderer/components/main/popupWindow.js`
-* &#10003; App folder
-* &#10003; Aphrodite
 
 ### RecoveryKeyTextbox
 Location: `app/renderer/components/common/textbox.js`
