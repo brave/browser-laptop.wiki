@@ -41,7 +41,7 @@ Location: `app/renderer/components/autofill/autofillCreditCardPanel.js`
 Location: `app/renderer/components/bookmarks/bookmarksToolbar.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux [#9030](https://github.com/brave/browser-laptop/pull/9030)
+* &#10003; Redux [#9030](https://github.com/brave/browser-laptop/pull/9030)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -50,7 +50,7 @@ Location: `app/renderer/components/bookmarks/bookmarksToolbar.js`
 Location: `app/renderer/components/bookmarks/bookmarkToolbarButton.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux [#9030](https://github.com/brave/browser-laptop/pull/9030)
+* &#10003; Redux [#9030](https://github.com/brave/browser-laptop/pull/9030)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -59,7 +59,7 @@ Location: `app/renderer/components/bookmarks/bookmarkToolbarButton.js`
 Location: `app/renderer/components/main/braveryPanel.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* &#10003; Redux [#9455](https://github.com/brave/browser-laptop/pull/9455)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
