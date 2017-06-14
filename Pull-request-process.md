@@ -21,7 +21,7 @@
 
 The release team will scan `Approved` pull requests and land them on the branches they need to be, they will follow this process:
 
-1. If there is no milestone on the PR and the associated issue, assign the milestone that corresponds to master. You can figure out which milestone that is on the [release channels page](https://github.com/brave/browser-laptop/wiki/Release-channels).  Also make sure the issue has the same milestone.
+1. If there is no milestone on the PR and the associated issue, assign the milestone that corresponds to master. You can figure out which milestone that is on the [release channels page](https://github.com/brave/browser-laptop/wiki/Release-channels).  Also make sure the issue has the same milestone.  All milestones for version releases are considered frozen except for the one that corresponds to the master branch.
 2. Merge the pull request to master.
 3. `git cherry-pick <sha> -m 1` for the merge to each branch above `master` until you reach the one that is currently tagged in the pull request.   
 
