@@ -149,7 +149,7 @@ Location: `app/renderer/components/tabs/content/favIcon.js`
 Location: `app/renderer/components/main/findbar.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* &#10003; Redux [#9426](https://github.com/brave/browser-laptop/pull/9426)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
