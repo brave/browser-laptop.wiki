@@ -7,3 +7,7 @@
 
 
 Next release: [0.17.x feature release](https://github.com/brave/browser-laptop/milestone/67)
+
+## Related resources
+
+* [The process of landing pull requests](https://github.com/brave/browser-laptop/wiki/Pull-request-process#landing-pull-requests)
