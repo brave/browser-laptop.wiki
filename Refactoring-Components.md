@@ -22,7 +22,7 @@ Location: `app/renderer/components/tabs/content/audioTabIcon.js`
 Location: `app/renderer/components/autofill/autofillAddressPanel.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* &#10003; Redux [#9490](https://github.com/brave/browser-laptop/pull/9490)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
