@@ -1,6 +1,6 @@
 # UI
 
-- <a name="ui-perf><a>Avoid calling anything that triggers a forced reflow. If you can't avoid it, try to call as infrequently as possible https://gist.github.com/paulirish/5d52fb081b3570c81e3a
+- <a name="ui-perf"><a>Avoid calling anything that triggers a forced reflow. If you can't avoid it, try to call as infrequently as possible https://gist.github.com/paulirish/5d52fb081b3570c81e3a
 
 # Refactoring
 
