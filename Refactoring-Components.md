@@ -82,6 +82,15 @@ Location: `app/renderer/components/checkDefaultBrowserDialog.js`
 * &#10005; Actions
 * &#10005; Aphrodite
 
+### ClearBrowsingDataPanel
+Location: `app/renderer/components/main/clearBrowsingDataPanel.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10003; Redux [#9457](https://github.com/brave/browser-laptop/pull/9457)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
 ### CloseTabIcon
 Location: `app/renderer/components/tabs/content/closeTabIcon.js`
 * &#10003; App folder
@@ -167,7 +176,7 @@ Location: `app/renderer/components/frame/frame.js`
 Location: `app/renderer/components/importBrowserDataPanel.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* &#10003; Redux [#8225](https://github.com/brave/browser-laptop/pull/9485)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -510,6 +519,15 @@ Location: `app/renderer/components/navigation/urlBarSuggestionItem.js`
 * &#10003; App folder
 * &#10003; Split
 * &#10003; Redux [#9051](https://github.com/brave/browser-laptop/pull/9051)
+* &#10005; Primitives
+* &#10005; Actions
+* &#10005; Aphrodite
+
+### WidevinePanel
+Location: `app/renderer/components/main/widevinePanel.js`
+* &#10003; App folder
+* &#10003; Split
+* &#10003; Redux [#9488](https://github.com/brave/browser-laptop/pull/9488)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
