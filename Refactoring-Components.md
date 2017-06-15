@@ -185,7 +185,7 @@ Location: `app/renderer/components/importBrowserDataPanel.js`
 Location: `app/renderer/components/loginRequired.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* -- Redux
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
