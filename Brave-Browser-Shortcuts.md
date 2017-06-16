@@ -51,6 +51,7 @@ Select All|Ctrl + A
 Find on Page|Ctrl + F
 Add or Edit a Bookmark|Ctrl + D
 Open Brave Settings|Ctrl + ,
+Open Preferences|Ctrl + <
 Actual Size|Ctrl + 0
 Zoom In|Ctrl + =
 Zoom Out|Ctrl + -
