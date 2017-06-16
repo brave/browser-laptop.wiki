@@ -1,6 +1,6 @@
 |Action Description|Keyboard Shortcut|
 | :--- | --- |
-Create a New Tab|Ctrl + T
+Create a New Tab|<kbd>Ctrl</kbd> + <kbd>T</kbd>
 Create a New Private Tab|Ctrl + Shift + P
 Create a New Session Tab|Ctrl + Shift + S
 Create New Window|Ctrl + N
