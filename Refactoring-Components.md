@@ -290,9 +290,9 @@ Location: `app/renderer/components/main/notificationBar.js`
 * &#10005; Aphrodite
 
 ### NotificationItem
-Location: `app/renderer/components/main/notificationBar.js`
+Location: `app/renderer/components/main/notificationItem.js`
 * &#10003; App folder
-* &#10005; Split
+* &#10003; Split
 * &#10005; Redux
 * &#10005; Primitives
 * &#10005; Actions
