@@ -32,7 +32,7 @@ Location: `app/renderer/components/autofill/autofillAddressPanel.js`
 Location: `app/renderer/components/autofill/autofillCreditCardPanel.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* &#10003; Redux [#9566](https://github.com/brave/browser-laptop/pull/9566)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -77,7 +77,7 @@ Location: `app/renderer/components/navigation/browserAction.js`
 Location: `app/renderer/components/checkDefaultBrowserDialog.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* &#10003; Redux [#9497](https://github.com/brave/browser-laptop/pull/9497)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -104,7 +104,7 @@ Location: `app/renderer/components/tabs/content/closeTabIcon.js`
 Location: `app/renderer/components/common/contextMenu.js`
 * &#10003; App folder
 * &#10005; Split
-* &#10005; Redux
+* &#10003; Redux [#9526](https://github.com/brave/browser-laptop/pull/9526)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -113,7 +113,7 @@ Location: `app/renderer/components/common/contextMenu.js`
 Location: `app/renderer/components/common/contextMenu.js`
 * &#10003; App folder
 * &#10005; Split
-* &#10005; Redux
+* -- Redux
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -121,7 +121,7 @@ Location: `app/renderer/components/common/contextMenu.js`
 ### ContextMenuSingle
 Location: `app/renderer/components/common/contextMenu.js`
 * &#10003; App folder
-* &#10005; Split
+* -- Split
 * &#10005; Redux
 * &#10005; Primitives
 * &#10005; Actions
@@ -257,7 +257,7 @@ Location: `app/renderer/components/tabs/content/newSessionIcon.js`
 Location: `app/renderer/components/main/noScriptInfo.js`
 * &#10003; App folder
 * &#10005; Split
-* &#10005; Redux
+* -- Redux
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -266,7 +266,7 @@ Location: `app/renderer/components/main/noScriptInfo.js`
 Location: `app/renderer/components/main/noScriptInfo.js`
 * &#10003; App folder
 * &#10005; Split
-* &#10005; Redux
+* &#10003; Redux [#9494](https://github.com/brave/browser-laptop/pull/9494)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -275,16 +275,7 @@ Location: `app/renderer/components/main/noScriptInfo.js`
 Location: `app/renderer/components/main/notificationBar.js`
 * &#10003; App folder
 * &#10005; Split
-* &#10005; Redux
-* &#10005; Primitives
-* &#10005; Actions
-* &#10005; Aphrodite
-
-### NotificationBarCaret
-Location: `app/renderer/components/main/notificationBar.js`
-* &#10003; App folder
-* &#10005; Split
-* &#10005; Redux
+* &#10003; Redux [#9518](https://github.com/brave/browser-laptop/pull/9518)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -293,7 +284,7 @@ Location: `app/renderer/components/main/notificationBar.js`
 Location: `app/renderer/components/main/notificationItem.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* &#10003; Redux [#9518](https://github.com/brave/browser-laptop/pull/9518)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -338,7 +329,7 @@ Location: `app/renderer/components/navigation/publisherToggle.js`
 Location: `app/renderer/components/releaseNotes.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* &#10003; Redux [#9496](https://github.com/brave/browser-laptop/pull/9496)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10003; Aphrodite
@@ -410,7 +401,7 @@ Location: `app/renderer/components/tabs/tabsToolbar.js`
 Location: `app/renderer/components/main/updateBar.js`
 * &#10003; App folder
 * &#10005; Split
-* &#10005; Redux
+* -- Redux
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -419,7 +410,7 @@ Location: `app/renderer/components/main/updateBar.js`
 Location: `app/renderer/components/main/updateBar.js`
 * &#10003; App folder
 * &#10005; Split
-* &#10005; Redux
+* &#10003; Redux [#9516](https://github.com/brave/browser-laptop/pull/9516)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -428,7 +419,7 @@ Location: `app/renderer/components/main/updateBar.js`
 Location: `app/renderer/components/main/updateBar.js`
 * &#10003; App folder
 * &#10005; Split
-* &#10005; Redux
+* -- Redux
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -437,7 +428,7 @@ Location: `app/renderer/components/main/updateBar.js`
 Location: `app/renderer/components/main/updateBar.js`
 * &#10003; App folder
 * &#10005; Split
-* &#10005; Redux
+* -- Redux
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -446,7 +437,7 @@ Location: `app/renderer/components/main/updateBar.js`
 Location: `app/renderer/components/main/updateBar.js`
 * &#10003; App folder
 * &#10005; Split
-* &#10005; Redux
+* -- Redux
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -455,7 +446,7 @@ Location: `app/renderer/components/main/updateBar.js`
 Location: `app/renderer/components/main/updateBar.js`
 * &#10003; App folder
 * &#10005; Split
-* &#10005; Redux
+* -- Redux
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -464,7 +455,7 @@ Location: `app/renderer/components/main/updateBar.js`
 Location: `app/renderer/components/main/updateBar.js`
 * &#10003; App folder
 * &#10005; Split
-* &#10005; Redux
+* -- Redux
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -473,7 +464,7 @@ Location: `app/renderer/components/main/updateBar.js`
 Location: `app/renderer/components/main/updateBar.js`
 * &#10003; App folder
 * &#10005; Split
-* &#10005; Redux
+* -- Redux
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -482,7 +473,7 @@ Location: `app/renderer/components/main/updateBar.js`
 Location: `app/renderer/components/main/updateBar.js`
 * &#10003; App folder
 * &#10005; Split
-* &#10005; Redux
+* -- Redux
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -702,6 +693,11 @@ Location: `japp/renderer/components/common/longPressButton.js`
 Location: `japp/renderer/components/common/modalOverlay.js`
 * &#10003; App folder
 * &#10005; Aphrodite
+
+### NotificationBarCaret
+Location: `app/renderer/components/main/notificationBar.js`
+* &#10003; App folder
+* &#10003; Aphrodite
 
 ### RecoveryKeyTextbox
 Location: `app/renderer/components/common/textbox.js`
