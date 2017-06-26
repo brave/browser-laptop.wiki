@@ -9,18 +9,22 @@ If you have any objections (security concerns etc), please leave a comment next 
 - AddToAny
 - Avira Browser Safety
 - [Blur](https://abine.com/index.html) - Chrome [extension](https://chrome.google.com/webstore/detail/blur/epanfjkfahimkgomnigadpkobaefekcd)
+https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceiclmjaofdannmjdeaoi
+- [Bulk Media Downloader](https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceiclmjaofdannmjdeaoi)
 - [Checker Plus for Gmail](https://jasonsavard.com/Checker-Plus-for-Gmail)
 - [Clicky for Slack](https://chrome.google.com/webstore/detail/clicky-for-slack/bllgmdlgbbmijcoecbnmgeoekhebgmac)
 - [Copy All Urls](https://chrome.google.com/webstore/detail/copy-all-urls/djdmadneanknadilpjiknlnanaolmbfk?hl=en)
 - [Dark Reader](https://github.com/alexanderby/darkreader)
 - [Diigo](https://chrome.google.com/webstore/detail/diigo-web-collector-captu/pnhplgjpclknigjpccbcnmicgcieojbh?hl=en)
 - Discoverly for Gmail
+- [DownThemAll!](https://addons.mozilla.org/pl/firefox/addon/downthemall/)
 - [EditThisCookie](http://www.editthiscookie.com/)
 - Enpass
 - Evernote
 - [FB Purity](http://www.fbpurity.com/)
 - Feedly Notifier
 - [Flipboard](https://chrome.google.com/webstore/detail/%2B-flip-it/fbmppankahdodchhioklnbcmohehhjoa?hl=en)
+- [Flashgot](https://addons.mozilla.org/pl/firefox/addon/flashgot/) - allows to download files via chosen external download managers
 - [Floccus](https://github.com/marcelklehr/floccus)
 - [FrankerFaceZ](https://chrome.google.com/webstore/detail/frankerfacez/fadndhdgpmmaapbmfcknlfgcflmmmieb)
 - [Gmelius](https://gmelius.com/)
@@ -81,13 +85,17 @@ so you can focus on what's important now"
 - [Tumblr Savior](https://chrome.google.com/webstore/detail/tumblr-savior/oefddkjnflmjbclpnnoegglmmdfkidip?hl=en)
 - [Toby](http://www.gettoby.com) - tab manager
 - [Trezor Chrome Extension](https://chrome.google.com/webstore/detail/trezor-chrome-extension/jcjjhjgimijdkoamemaghajlhegmoclj) - Cryptocurrency Wallet(Bitcoin, Litecoin, Ethereum & Dash)
+- [Turbo Download Manager](https://chrome.google.com/webstore/detail/turbo-download-manager/kemfccojgjoilhfmcblgimbggikekjip)
+- [Turbo Download Manager Helper](https://chrome.google.com/webstore/detail/turbo-download-manager-he/gnaepfhefefonbijmhcmnfjnchlcbnfc)
 - [Turtl](https://turtlapp.com/) - an open-source alternative to Evernote.
 - Twitter Notifier
 - uBlock Origin (or any other element blocking equivalent)
+- [uBlock Protector Extension](https://chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb)
 - [uMatrix](https://github.com/gorhill/uMatrix) like functionality (allow user to block elements by type as well as domain, and support fine grained rules), tracked by [issue #1691](https://github.com/brave/browser-laptop/issues/1691)
 - Vanilla Cookie Manager
 - Video Speed Controls like [Video Speed Controller](https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk)
 - [Vimium](https://vimium.github.io) related to this issue, but maybe extension support > integrated support: [#3220](https://github.com/brave/browser-laptop/issues/3220)
+- [Violentmonkey](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag)  - an opensource alternative to Tampermonkey, supports both types of userscripts - GreasyMonkey and Tampermonkey userscripts
 - [Vue Dev Tools](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=en)
 - [Vysor](https://chrome.google.com/webstore/detail/vysor/gidgenkbbabolejbgbpnhbimgjbffefm?hl=en-US/)
 - WebEx
