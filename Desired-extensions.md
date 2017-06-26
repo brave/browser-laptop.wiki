@@ -17,14 +17,14 @@ https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceicl
 - [Dark Reader](https://github.com/alexanderby/darkreader)
 - [Diigo](https://chrome.google.com/webstore/detail/diigo-web-collector-captu/pnhplgjpclknigjpccbcnmicgcieojbh?hl=en)
 - Discoverly for Gmail
-- [DownThemAll!](https://addons.mozilla.org/pl/firefox/addon/downthemall/)
+- [DownThemAll!](https://addons.mozilla.org/en-US/firefox/addon/downthemall/)
 - [EditThisCookie](http://www.editthiscookie.com/)
 - Enpass
 - Evernote
 - [FB Purity](http://www.fbpurity.com/)
 - Feedly Notifier
 - [Flipboard](https://chrome.google.com/webstore/detail/%2B-flip-it/fbmppankahdodchhioklnbcmohehhjoa?hl=en)
-- [Flashgot](https://addons.mozilla.org/pl/firefox/addon/flashgot/) - allows to download files via chosen external download managers
+- [Flashgot](https://addons.mozilla.org/en-US/firefox/addon/flashgot/) - allows to download files via chosen external download managers
 - [Floccus](https://github.com/marcelklehr/floccus)
 - [FrankerFaceZ](https://chrome.google.com/webstore/detail/frankerfacez/fadndhdgpmmaapbmfcknlfgcflmmmieb)
 - [Gmelius](https://gmelius.com/)
