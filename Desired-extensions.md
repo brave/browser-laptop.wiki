@@ -89,7 +89,7 @@ so you can focus on what's important now"
 - [Turbo Download Manager Helper](https://chrome.google.com/webstore/detail/turbo-download-manager-he/gnaepfhefefonbijmhcmnfjnchlcbnfc)
 - [Turtl](https://turtlapp.com/) - an open-source alternative to Evernote.
 - Twitter Notifier
-- uBlock Origin (or any other element blocking equivalent)
+- [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm) (or any other element blocking equivalent)
 - [uBlock Protector Extension](https://chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb)
 - [uMatrix](https://github.com/gorhill/uMatrix) like functionality (allow user to block elements by type as well as domain, and support fine grained rules), tracked by [issue #1691](https://github.com/brave/browser-laptop/issues/1691)
 - Vanilla Cookie Manager
