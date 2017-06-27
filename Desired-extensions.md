@@ -31,6 +31,7 @@ https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceicl
 - Grammarly
 - [Hover Zoom](https://chrome.google.com/webstore/detail/hover-zoom/nonjdcjchghhkdoolnlbekcfllmednbl?hl=en)
 - [Hypothesis](https://hypothes.is/) (Tested working)
+- [Jetbrains IDE Support](https://chrome.google.com/webstore/detail/jetbrains-ide-support/hmhgeddbohgjknpmjagkdomcpobmllji)
 - [Jitsi Desktop Sharing](https://github.com/jitsi/jidesha)
 - Jungle Scout
 - KeePassX autofill - tracked with [issue #2060](https://github.com/brave/browser-laptop/issues/2060)
