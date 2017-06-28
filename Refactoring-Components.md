@@ -122,7 +122,7 @@ Location: `app/renderer/components/common/contextMenu.js`
 Location: `app/renderer/components/common/contextMenu.js`
 * &#10003; App folder
 * -- Split
-* &#10005; Redux
+* -- Redux
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
