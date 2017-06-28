@@ -168,7 +168,7 @@ Location: `app/renderer/components/frame/frame.js`
 * &#10003; App folder
 * &#10003; Split
 * &#10003; Redux [#8225](https://github.com/brave/browser-laptop/pull/8225)
-* &#10005; Primitives
+* &#10003; Primitives [#9762](https://github.com/brave/browser-laptop/pull/9762)
 * &#10005; Actions
 * &#10005; Aphrodite
 
