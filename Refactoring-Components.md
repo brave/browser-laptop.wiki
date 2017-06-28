@@ -194,7 +194,7 @@ Location: `app/renderer/components/loginRequired.js`
 Location: `app/renderer/components/main/main.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* &#10003; Redux [#9678](https://github.com/brave/browser-laptop/pull/9678)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
@@ -527,7 +527,7 @@ Location: `app/renderer/components/main/widevinePanel.js`
 Location: `app/renderer/components/window.js`
 * &#10003; App folder
 * &#10003; Split
-* &#10005; Redux
+* &#10003; Redux [#9658](https://github.com/brave/browser-laptop/pull/9658)
 * &#10005; Primitives
 * &#10005; Actions
 * &#10005; Aphrodite
