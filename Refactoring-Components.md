@@ -483,7 +483,7 @@ Location: `app/renderer/components/navigation/urlBar.js`
 * &#10003; App folder
 * &#10003; Split
 * &#10003; Redux [#8266](https://github.com/brave/browser-laptop/pull/8266)
-* &#10005; Primitives
+* &#10003; Primitives [#9757](https://github.com/brave/browser-laptop/pull/9757)
 * &#10005; Actions
 * &#10005; Aphrodite
 
