@@ -2,11 +2,11 @@
 
 |          | Release |  Beta  | Developer | Nightly|
 | ---------| ------- | ------ | --------- | ------ |
-| **Milestone** | [0.16.x](https://github.com/brave/browser-laptop/milestone/69) | [0.17.x](https://github.com/brave/browser-laptop/milestone/67) |  [0.18.x](https://github.com/brave/browser-laptop/milestone/70)   |  [0.19.x](https://github.com/brave/browser-laptop/milestone/72)
- | **Branch** | 0.16.x | 0.17.x | 0.18.x | master |
+| **Milestone** | 0.17.13 | [0.18.x](https://github.com/brave/browser-laptop/milestone/70) |  [0.19.x](https://github.com/brave/browser-laptop/milestone/72)   |  [0.20.x](https://github.com/brave/browser-laptop/milestone/76)
+ | **Branch** | 0.17.x | 0.18.x | 0.19.x | master |
 
 
-Next release: [0.17.x feature release](https://github.com/brave/browser-laptop/milestone/67)
+Next release: [0.18.x feature release](https://github.com/brave/browser-laptop/milestone/70)
 
 ## Related resources
 
