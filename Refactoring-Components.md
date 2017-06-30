@@ -357,7 +357,7 @@ Location: `app/renderer/components/tabs/tabPage.js`
 * &#10003; App folder
 * &#10003; Split
 * &#10003; Redux [#9414](https://github.com/brave/browser-laptop/pull/9414)
-* &#10005; Primitives
+* &#10003; Primitives [#9794](https://github.com/brave/browser-laptop/pull/9794)
 * &#10005; Actions
 * &#10005; Aphrodite
 
