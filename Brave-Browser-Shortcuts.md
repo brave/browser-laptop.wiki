@@ -70,3 +70,4 @@ Switch to Next Tab|<kbd>Ctrl</kbd> + <kbd>Tab</kbd>
 Select Previous Tab|<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd>
 Open Bookmarks Manager|<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>O</kbd>
 Open Downloads Manager|<kbd>Ctrl</kbd> + <kbd>J</kbd>
+Open History|<kbd>Ctrl</kbd> + <kbd>Y</kbd>
