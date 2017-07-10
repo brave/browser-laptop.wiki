@@ -6,7 +6,7 @@
  | **Branch** | 0.17.x | 0.18.x | 0.19.x | master |
 
 
-Next release: [0.18.x feature release](https://github.com/brave/browser-laptop/milestone/70)
+Next release: [0.17.5 feature release](https://github.com/brave/browser-laptop/milestone/77)
 
 ## Related resources
 
