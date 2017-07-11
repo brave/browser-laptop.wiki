@@ -5,7 +5,7 @@ Location: `app/renderer/components/autofill/addEditBookmarkHanger.js`
 * &#10003; App folder
 * &#10003; Split
 * &#10003; Redux [#8928](https://github.com/brave/browser-laptop/pull/8928)
-* &#10005; Primitives
+* &#10003; Primitives [#9710](https://github.com/brave/browser-laptop/pull/9710)
 * &#10005; Actions
 * &#10005; Aphrodite
 
