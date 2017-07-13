@@ -8,6 +8,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 
 - AddToAny
 - Avira Browser Safety
+- [BetterTTV](https://chrome.google.com/webstore/detail/betterttv/ajopnjidmegmdimjlfnijceegpefgped)
 - [Blur](https://abine.com/index.html) - Chrome [extension](https://chrome.google.com/webstore/detail/blur/epanfjkfahimkgomnigadpkobaefekcd)
 https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceiclmjaofdannmjdeaoi
 - [Bulk Media Downloader](https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceiclmjaofdannmjdeaoi)
