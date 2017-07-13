@@ -6,7 +6,7 @@
  | **Branch** | 0.17.x | 0.18.x | 0.19.x | master |
 
 
-Next release: [0.17.15 hotfix](https://github.com/brave/browser-laptop/milestone/77)
+Next release: [0.17.16 hotfix](https://github.com/brave/browser-laptop/milestone/77)
 
 ## Related resources
 
