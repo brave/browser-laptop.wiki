@@ -7,6 +7,7 @@
 	- [How do I get past the Installation has failed error for BraveSetup.exe?](#how-do-i-get-past-the-installation-has-failed-error-for-bravesetupexe)
 	- [How do I use Dashlane?](#how-do-i-use-dashlane)
 	- [How do I use 1Password?](#how-do-i-use-1password)
+	- [Does Brave's built-in password manager use encryption?](#does-braves-built-in-password-manager-use-encryption)
 	- [What are the system requirements?](#what-are-the-system-requirements)
 	- [Why is the Do Not Track header checkbox off by default?](#why-is-the-do-not-track-header-checkbox-off-by-default)
 	- [Where is the Flash support?](#where-is-the-flash-support)
@@ -74,6 +75,10 @@ To set it up please follow these steps:
 1Password for Windows does not (yet) recognize the code signature for Brave, and until then you will need to disable the signature check on Windows with: `Help -> Advanced -> Verify web browser code signature`
 
 1Password for macOS does recognize Brave's signature, and so the code signature verification can remain enabled on the Mac.
+
+## Does Brave's built-in password manager use encryption?
+
+When using Brave's built-in password manager, credentials will be encrypted before being stored. On macOS, _Chromium Safe Storage_ is utilized. On Windows, [CryptProtectData](https://msdn.microsoft.com/en-us/library/windows/desktop/aa380261(v=vs.85).aspx) and [CryptUnprotectData](https://msdn.microsoft.com/en-us/library/windows/desktop/aa380882(v=vs.85).aspx) are leveraged. Lastly, on Linux, either [GNOME Keyring](https://en.wikipedia.org/wiki/GNOME_Keyring) or [KWallet](https://en.wikipedia.org/wiki/KWallet) will be used.
 
 ## What are the system requirements?
 
