@@ -91,8 +91,6 @@ In your command window, at the root of the project (the browser-laptop folder), 
 
 This step will take a while. It's going to install modules needed, some which need to be compiled from source. 
 
-You may run into errors during the `npm install`. There are some known issues and also some Powershell scripts to work around those known issues.
-
 # Running
 You need to open two command line windows.
 * Window 1
