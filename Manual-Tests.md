@@ -67,6 +67,10 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 4. [ ] Test that moving a bookmark into a folder by drag and drop on the bookmarks folder works
 5. [ ] Test that clicking a bookmark in the toolbar loads the bookmark.
 6. [ ] Test that clicking a bookmark in a bookmark toolbar folder loads the bookmark.
+7. [ ] Test that a bookmark on the bookmark toolbar can be removed via context menu
+8. [ ] Test that a bookmark folder on the bookmark toolbar can be removed via context menu
+9. [ ] Test that a bookmark in a bookmark folder on the bookmark toolbar can be removed via context menu
+10. [ ] Test that a bookmark subfolder can be removed via context menu
 
 ## Context menus
 1. [ ] Make sure context menu items in the URL bar work
