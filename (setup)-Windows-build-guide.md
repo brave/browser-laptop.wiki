@@ -21,7 +21,15 @@ Once the install is complete, you'll want to open a new command window to run th
 * `npm config set python python2.7`
 * `npm config set msvs_version 2015 --global`
 
-## Visual Studio 2015 with update 2 or newer
+## C++ Compilers
+
+You can either use Visual Studio or the standalone C++ tools.
+
+### Visual C++ 2015 Standalone Build Tools
+
+[Download the Standalone compiler, libraries and scripts installer.](http://landinghub.visualstudio.com/visual-cpp-build-tools)
+
+### Visual Studio 2015 with update 2 or newer
 
 You can find VS 2015 available in MSDN and possibly elsewhere.
 
