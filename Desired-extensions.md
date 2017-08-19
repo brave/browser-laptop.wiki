@@ -29,6 +29,7 @@ https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceicl
 - [Flashgot](https://addons.mozilla.org/en-US/firefox/addon/flashgot/) - allows to download files via chosen external download managers
 - [Floccus](https://github.com/marcelklehr/floccus)
 - [FrankerFaceZ](https://chrome.google.com/webstore/detail/frankerfacez/fadndhdgpmmaapbmfcknlfgcflmmmieb)
+- [Google Play Music Extension]
 - [Gmelius](https://gmelius.com/)
 - Grammarly
 - [Hover Zoom](https://chrome.google.com/webstore/detail/hover-zoom/nonjdcjchghhkdoolnlbekcfllmednbl?hl=en)
