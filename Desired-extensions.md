@@ -6,6 +6,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 
 ## Requests for Extensions
 
+- [12VPN](https://chrome.google.com/webstore/detail/12vpn/alfieeobdjkockpabmmfdpaihegikdgl)
 - AddToAny
 - Avira Browser Safety
 - [BetterTTV](https://chrome.google.com/webstore/detail/betterttv/ajopnjidmegmdimjlfnijceegpefgped)
