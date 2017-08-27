@@ -85,7 +85,7 @@ https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceicl
 - [Tab Manager](https://chrome.google.com/webstore/detail/tab-manager/eobcjlgohobbfcgabmijkdgpjkknpbbo) - Quickly move one or more tabs between windows
 - [Tab Snooze](https://chrome.google.com/webstore/detail/tab-snooze/pdiebiamhaleloakpcgmpnenggpjbcbm) - "lets you put off tabs until later and returns them to your browser automatically,
 so you can focus on what's important now"
-- [Tampermoney](https://tampermonkey.net/)
+- [Tampermonkey](https://tampermonkey.net/)
 - [Tell Me When It Closes](https://tellmewhenitcloses.com/)
 - [The Great Suspender](https://chrome.google.com/webstore/detail/the-great-suspender/klbibkeccnjlkjkiokjodocebajanakg?hl=en)
 - [Tumblr Savior](https://chrome.google.com/webstore/detail/tumblr-savior/oefddkjnflmjbclpnnoegglmmdfkidip?hl=en)
