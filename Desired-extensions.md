@@ -16,6 +16,7 @@ https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceicl
 - [Checker Plus for Gmail](https://jasonsavard.com/Checker-Plus-for-Gmail)
 - [Clicky for Slack](https://chrome.google.com/webstore/detail/clicky-for-slack/bllgmdlgbbmijcoecbnmgeoekhebgmac)
 - [Copy All Urls](https://chrome.google.com/webstore/detail/copy-all-urls/djdmadneanknadilpjiknlnanaolmbfk?hl=en)
+- [cVim](https://github.com/1995eaton/chromium-vim)
 - [Dark Reader](https://github.com/alexanderby/darkreader)
 - [Diigo](https://chrome.google.com/webstore/detail/diigo-web-collector-captu/pnhplgjpclknigjpccbcnmicgcieojbh?hl=en)
 - Discoverly for Gmail
@@ -83,6 +84,7 @@ https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceicl
 - [Stylish](https://userstyles.org/)
 - [Swagger UI Console](https://chrome.google.com/webstore/detail/swagger-ui-console/ljlmonadebogfjabhkppkoohjkjclfai)
 - [Tab Manager](https://chrome.google.com/webstore/detail/tab-manager/eobcjlgohobbfcgabmijkdgpjkknpbbo) - Quickly move one or more tabs between windows
+- [Tabs Outliner](https://chrome.google.com/webstore/detail/tabs-outliner/eggkanocgddhmamlbiijnphhppkpkmkl?hl=en)
 - [Tab Snooze](https://chrome.google.com/webstore/detail/tab-snooze/pdiebiamhaleloakpcgmpnenggpjbcbm) - "lets you put off tabs until later and returns them to your browser automatically,
 so you can focus on what's important now"
 - [Tampermonkey](https://tampermonkey.net/)
