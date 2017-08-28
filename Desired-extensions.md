@@ -67,6 +67,7 @@ https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceicl
 - [Pocket](https://getpocket.com/welcome) - tracked with [issue #516](https://github.com/brave/browser-laptop/issues/516) - (Comment by @sycoso: Should this be removed since it's added?)
 - Pretty JSON view (Validate and view JSON documents)
 - Privacy Badger (by EFF)
+- [python-keepass-http](https://github.com/bh/python-keepass-httpd) - Keepass HTTP implementation in Python to use with ChromeIPass
 - [Raindrop.io](https://chrome.google.com/webstore/detail/raindropio-save-button-fo/ldgfbffkinooeloadekpmfoklnobpien?hl=en)
 - [React Developer Tools](https://github.com/facebook/react-devtools) - tracked with [issue #2716](https://github.com/brave/browser-laptop/issues/2716)
 - [Reader View](https://chrome.google.com/webstore/detail/reader-view/iibolhpkjjmoepndefdmdlmbpfhlgjpl?hl=en)
