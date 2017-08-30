@@ -20,6 +20,7 @@ https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceicl
 - [Dark Reader](https://github.com/alexanderby/darkreader)
 - [Diigo](https://chrome.google.com/webstore/detail/diigo-web-collector-captu/pnhplgjpclknigjpccbcnmicgcieojbh?hl=en)
 - Discoverly for Gmail
+- [Distill Web Monitor](distill.io/)
 - [DownThemAll!](https://addons.mozilla.org/en-US/firefox/addon/downthemall/)
 - [EditThisCookie](http://www.editthiscookie.com/)
 - Enpass
@@ -41,6 +42,7 @@ https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceicl
 - KeePassX autofill - tracked with [issue #2060](https://github.com/brave/browser-laptop/issues/2060)
 - KeepKey Client & Launcher - (https://chrome.google.com/webstore/detail/keepkey-launcher/hmldnhmidmcofnbojkgfnibmhmjopbpc) & (https://chrome.google.com/webstore/detail/keepkey-client/idgiipeogajjpkgheijapngmlbohdhjg) - Cryptocurrency wallet 
 - Lazarus Form Recovery
+- [Lastpass](https://www.lastpass.com/)
 - [League of Legends Match History Fix](https://chrome.google.com/webstore/detail/league-of-legends-match-h/mdgeabipdapmbcpdldplafegigjhpain?hl=en)
 - ![password manager for paranoid](https://cloud.githubusercontent.com/assets/1212392/23706167/630ec272-040d-11e7-8601-40fdf42748eb.png)[LessPass](https://github.com/lesspass/lesspass/) - Stateless **Open Source** Password Manager ([upvote #7846](brave/browser-laptop#7846)): 
   > uses a site, a login and a master password to generate a unique password. No more need to sync between devices.
@@ -83,6 +85,7 @@ https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceicl
 - [SpeakIt](https://chrome.google.com/webstore/detail/speakit/pgeolalilifpodheeocdmbhehgnkkbak)
 - [StayFocusd](https://chrome.google.com/webstore/detail/stayfocusd/laankejkbhbdhmipfmgcngdelahlfoji?hl=en)
 - [Stylish](https://userstyles.org/)
+- [Stylebot](https://chrome.google.com/webstore/detail/stylebot/oiaejidbmkiecgbjeifoejpgmdaleoha)
 - [Swagger UI Console](https://chrome.google.com/webstore/detail/swagger-ui-console/ljlmonadebogfjabhkppkoohjkjclfai)
 - [Tab Manager](https://chrome.google.com/webstore/detail/tab-manager/eobcjlgohobbfcgabmijkdgpjkknpbbo) - Quickly move one or more tabs between windows
 - [Tabs Outliner](https://chrome.google.com/webstore/detail/tabs-outliner/eggkanocgddhmamlbiijnphhppkpkmkl?hl=en)
