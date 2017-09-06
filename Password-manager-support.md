@@ -2,6 +2,8 @@
 
 Supported extensions can be enabled via `about:preferences#security`, or `about:preferences#extensions`.
 
+If you'd like to request support for another password manager, you may do so by visiting https://community.brave.com.
+
 ## Fully Supported
 - 1Password
 - Dashlane
