@@ -25,6 +25,7 @@ https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceicl
 - [EditThisCookie](http://www.editthiscookie.com/)
 - Enpass
 - Evernote
+- EyeCare - reminds you to take breaks, get up, stretch, etc
 - [FB Purity](http://www.fbpurity.com/)
 - Feedly Notifier
 - [Flipboard](https://chrome.google.com/webstore/detail/%2B-flip-it/fbmppankahdodchhioklnbcmohehhjoa?hl=en)
