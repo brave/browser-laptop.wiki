@@ -7,12 +7,10 @@ Our status as of the last update of this document
 
 ## In Progress
 ### Enpass
-The following issues need to be resolved:
-- [Enabling Enpass causes browser to hang](https://github.com/brave/browser-laptop/issues/6984)
-- [Unhide the toggle of Enpass password manager](https://github.com/brave/browser-laptop/issues/7778)
+See [remaining issues](https://github.com/brave/browser-laptop/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20in%3Atitle%20enpass).
 
 ### bitwarden
-Bitwarden efforts are nearly complete: for a list of all remaining issues, see [this link](https://github.com/brave/browser-laptop/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20in%3Atitle%20bitwarden).
+See [remaining issues](https://github.com/brave/browser-laptop/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20in%3Atitle%20bitwarden).
 
 # Adding support for a new password manager
 ## Add support to [browser-laptop](https://github.com/brave/browser-laptop)
