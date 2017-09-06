@@ -13,7 +13,6 @@ The following issues need to be resolved:
 
 ### bitwarden
 The following issues need to be resolved:
-- [bitwarden: chrome.windows.onFocusChanged not supported](https://github.com/brave/browser-laptop/issues/7830)
 - [Unhide bitwarden password manager](https://github.com/brave/browser-laptop/issues/7921)
 - [App login screen only shown on newtab/aboutpages ?](https://github.com/brave/browser-laptop/issues/7914)
 
