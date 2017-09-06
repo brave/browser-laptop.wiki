@@ -1,5 +1,7 @@
 # Current Status
-Our status as of the last update of this document
+
+Supported extensions can be enabled via `about:preferences#security`, or `about:preferences#extensions`.
+
 ## Fully Supported
 - 1Password
 - Dashlane
