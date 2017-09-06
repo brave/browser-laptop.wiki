@@ -12,9 +12,7 @@ The following issues need to be resolved:
 - [Unhide the toggle of Enpass password manager](https://github.com/brave/browser-laptop/issues/7778)
 
 ### bitwarden
-The following issues need to be resolved:
-- [Unhide bitwarden password manager](https://github.com/brave/browser-laptop/issues/7921)
-- [App login screen only shown on newtab/aboutpages ?](https://github.com/brave/browser-laptop/issues/7914)
+Bitwarden efforts are nearly complete: for a list of all remaining issues, see [this link](https://github.com/brave/browser-laptop/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20in%3Atitle%20bitwarden).
 
 # Adding support for a new password manager
 ## Add support to [browser-laptop](https://github.com/brave/browser-laptop)
