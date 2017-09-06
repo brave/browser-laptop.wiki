@@ -1,11 +1,11 @@
-# current status
+# Current Status
 Our status as of the last update of this document
-## fully supported
+## Fully Supported
 - 1Password
 - Dashlane
 - LastPass
 
-## partially supported
+## In Progress
 ### Enpass
 The following issues need to be resolved:
 - [Enabling Enpass causes browser to hang](https://github.com/brave/browser-laptop/issues/6984)
@@ -17,7 +17,7 @@ The following issues need to be resolved:
 - [Unhide bitwarden password manager](https://github.com/brave/browser-laptop/issues/7921)
 - [App login screen only shown on newtab/aboutpages ?](https://github.com/brave/browser-laptop/issues/7914)
 
-# adding support for a new password manager
+# Adding support for a new password manager
 ## Add support to [browser-laptop](https://github.com/brave/browser-laptop)
 Here are some examples:
 - [adding Enpass](https://github.com/brave/browser-laptop/pull/6493)
