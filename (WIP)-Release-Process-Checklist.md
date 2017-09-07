@@ -10,6 +10,7 @@ Be super sure that <version> is replaced with the version you wish to use.
 - [ ] `npm install`
 - [ ] install the heroku toolbelt https://toolbelt.heroku.com/ , ask @mrose17 to add you
 - [ ] `git remote add heroku-staged https://git.heroku.com/brave-laptop-updates-pre.git`
+- [ ] `git remote add heroku https://git.heroku.com/brave-laptop-updates.git`
 - [ ] *(optional) you can check logs : `heroku logs --tail --app brave-laptop-updates-pre`
 
 ### Every time thereafter
