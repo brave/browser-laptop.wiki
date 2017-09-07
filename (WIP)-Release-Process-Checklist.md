@@ -41,12 +41,13 @@ Be super sure that <version> is replaced with the version you wish to use.
 1. [ ] `git push heroku`
 
 ## Update Notes And Broadcast
-1. [ ] Wait for confirmtion that Windows live update works
-2. [ ] Wait for confirmtion that Linux live update works
-3. [ ] Edit the release notes title and uncheck the box to publish : https://github.com/brave/browser-laptop/releases
-4. [ ] Update dependency release notes as needed
-5. [ ] Notify #browser, #community, #general, #pr, #testers of the latest release with a link to the release notes
-6. [ ] Add a screenshot to the #pr channel for social broadcast
+1. [ ] Wait for confirmation that Windows live update works
+2. [ ] Wait for confirmation that Linux live update works
+3. [ ] Wait for confirmation that macOS live update works
+4. [ ] Edit the release notes title and uncheck the box to publish : https://github.com/brave/browser-laptop/releases
+5. [ ] Update dependency release notes as needed
+6. [ ] Notify #browser, #community, #general, #pr, #testers of the latest release with a link to the release notes
+7. [ ] Add a screenshot to the #pr channel for social broadcast
 
 ## Update crash server
 1. [ ] Modify BRAVE_VERSIONS env. var. on brave-stats to include brave/electron version (at most three versions) (`BRAVE_VERSIONS='1.3.1 1.3.2 1.3.3'`) We need to keep to a maximum of three versions currently.
