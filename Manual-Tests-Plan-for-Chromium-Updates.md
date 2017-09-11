@@ -45,7 +45,11 @@ _Each start should take less than 7 seconds_
 ## Data
 
 1. [ ] Make sure that data from the last version appears in the new version OK.
-2. [ ] Test that the previous version's cookies are preserved in the next version.
+2. [ ] In the next version, test that
+    - [ ] the previous version's cookies are preserved 
+    - [ ] pinned tabs can be opened
+    - [ ] opened tabs can be reloaded
+    - [ ] bookmarks can be opened
 
 ## Bookmarks
 
