@@ -15,8 +15,7 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 
 ## Per release specialty tests
 
-1. [ ] Test closed issues to which `QA/step-specified` were added for the release that are going out.
-    https://github.com/brave/browser-laptop/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3AQA%2Fsteps-specified%20is%3Aclosed%20milestone%3A0.13.5%20
+1. [ ] 
 
 ## Widevine/Netflix test
 
@@ -43,7 +42,11 @@ The tests should run for macOS, Windows x64, Windows ia32, and a Linux distro fo
 ## Data
 
 1. [ ] Make sure that data from the last version appears in the new version OK.
-2. [ ] Test that the previous version's cookies are preserved in the next version.
+2. [ ] In the next version, test that
+    - [ ] the previous version's cookies are preserved 
+    - [ ] pinned tabs can be opened
+    - [ ] opened tabs can be reloaded
+    - [ ] bookmarks can be opened
 
 ## About pages
 
