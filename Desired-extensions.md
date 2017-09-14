@@ -120,3 +120,4 @@ so you can focus on what's important now"
 - Xmarks
 - [ZenMate VPN](https://chrome.google.com/webstore/detail/zenmate-vpn-best-cyber-se/fdcgdnkidjaadafnichfpabhfomcebme)
 - [Zotero Connector](https://chrome.google.com/webstore/detail/zotero-connector/ekhagklcjbdpajgpjgmbionohlpdbjgc?hl=en) - to capture academic references & materials into your zotero library
+- ietab
