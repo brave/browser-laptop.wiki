@@ -15,6 +15,7 @@ Because most browser fingerprinting defense requires disabling web features that
 * [AudioContext fingerprinting](https://audiofingerprint.openwpm.com/)
 * [WebRTC IP leakage](https://github.com/brave/browser-laptop/issues/260)
 * [Battery Status fingerprinting](https://github.com/brave/browser-laptop/issues/1885) (disabled in general, not just when FP mode is turned on)
+* [SVG fingerprinting](https://github.com/brave/browser-laptop/issues/10288) (specifically, the `SVGTextContentElement.prototype.getComputedTextLength` and `SVGPathElement.prototype.getTotalLength` methods)
 
 ## Privacy protection enabled regardless of whether Fingerprinting Protection Mode is on
 
@@ -46,3 +47,4 @@ One way to "trick" Panopticlick is to open the site in various Brave session tab
 * [W3C note in progress on browser fingerprinting](https://w3c.github.io/fingerprinting-guidance/)
 * [Chromium security page on client-identification mechanisms](https://sites.google.com/a/chromium.org/dev/Home/chromium-security/client-identification-mechanisms)
 * [Recent study on fingerprinting methods observed in the wild](http://randomwalker.info/publications/OpenWPM_1_million_site_tracking_measurement.pdf)
+* [Study on Web API methods used in the wild, and their relation to tracking)(https://www.cs.uic.edu/%7Epsnyder/static/papers/Browser_Feature_Usage_on_the_Modern_Web.pdf)
