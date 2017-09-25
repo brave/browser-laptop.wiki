@@ -55,6 +55,7 @@ https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceicl
 - [Ledger Wallet Ethereum](https://chrome.google.com/webstore/detail/ledger-wallet-ethereum/hmlhkialjkaldndjnlcdfdphcgeadkkm/)
 - [Markdown Here](http://markdown-here.com/)
 - [Markdown Link Generator](https://chrome.google.com/webstore/detail/markdown-link-generator/nckkdgnncmnkpgjliombbmadaiejdckd) (along with ability to create custom shortcut)
+- [Marker](https://chrome.google.com/webstore/detail/marker-screen-capture-too/jofhoojcehdmaiibilpcoofpdbbddkkl?hl=en)
 - [Mercury Reader](https://mercury.postlight.com/reader/)
 - [Momentum](https://momentumdash.com/)
 - MyWoT - (Comment by [@robfla](https://github.com/robfla): This Extension is saving all your visited sites including date and time on foreign servers and selling the data packets to third parties. Your not even anonymous, in many cases the saved data can be attributed to a specific person. Source: German journalists of NDR investigated this a couple of weeks ago. Highly recommend to uninstall, if you are using it with other browser.)
