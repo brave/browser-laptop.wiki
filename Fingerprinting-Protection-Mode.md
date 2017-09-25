@@ -47,4 +47,4 @@ One way to "trick" Panopticlick is to open the site in various Brave session tab
 * [W3C note in progress on browser fingerprinting](https://w3c.github.io/fingerprinting-guidance/)
 * [Chromium security page on client-identification mechanisms](https://sites.google.com/a/chromium.org/dev/Home/chromium-security/client-identification-mechanisms)
 * [Recent study on fingerprinting methods observed in the wild](http://randomwalker.info/publications/OpenWPM_1_million_site_tracking_measurement.pdf)
-* [Study on Web API methods used in the wild, and their relation to tracking)(https://www.cs.uic.edu/%7Epsnyder/static/papers/Browser_Feature_Usage_on_the_Modern_Web.pdf)
+* [Study on Web API methods used in the wild, and their relation to tracking](https://www.cs.uic.edu/%7Epsnyder/static/papers/Browser_Feature_Usage_on_the_Modern_Web.pdf)
