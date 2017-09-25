@@ -9,7 +9,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - [12VPN](https://chrome.google.com/webstore/detail/12vpn/alfieeobdjkockpabmmfdpaihegikdgl)
 - AddToAny
 - [AdNauseam](https://adnauseam.io/)
-- [AnyList] (https://www.anylistapp.com/recipes/browser-extensions/chrome)
+- [AnyList](https://www.anylistapp.com/recipes/browser-extensions/chrome)
 - Avira Browser Safety
 - [BetterTTV](https://chrome.google.com/webstore/detail/betterttv/ajopnjidmegmdimjlfnijceegpefgped)
 - [Blur](https://abine.com/index.html) - Chrome [extension](https://chrome.google.com/webstore/detail/blur/epanfjkfahimkgomnigadpkobaefekcd)
