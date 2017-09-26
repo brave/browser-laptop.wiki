@@ -10,6 +10,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - AddToAny
 - [AdNauseam](https://adnauseam.io/)
 - [AnyList](https://www.anylistapp.com/recipes/browser-extensions/chrome)
+- [appear.in Screen Sharing](https://chrome.google.com/webstore/detail/appearin-screen-sharing/bodncoafpihbhpfljcaofnebjkaiaiga)
 - Avira Browser Safety
 - [BetterTTV](https://chrome.google.com/webstore/detail/betterttv/ajopnjidmegmdimjlfnijceegpefgped)
 - [Blur](https://abine.com/index.html) - Chrome [extension](https://chrome.google.com/webstore/detail/blur/epanfjkfahimkgomnigadpkobaefekcd)
@@ -37,10 +38,12 @@ https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceicl
 - Google Play Music Extension
 - [Gmelius](https://gmelius.com/)
 - Grammarly
+- [Gyroscope](https://chrome.google.com/webstore/detail/gyroscope-for-chrome/ifakdojghbjeahenejfpgdfhhcmjgfle)
 - [Hover Zoom](https://chrome.google.com/webstore/detail/hover-zoom/nonjdcjchghhkdoolnlbekcfllmednbl?hl=en)
 - [Hypothesis](https://hypothes.is/) (Tested working)
 - [Jetbrains IDE Support](https://chrome.google.com/webstore/detail/jetbrains-ide-support/hmhgeddbohgjknpmjagkdomcpobmllji)
 - [Jitsi Desktop Sharing](https://github.com/jitsi/jidesha)
+- [JSON Formatter](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa)
 - Jungle Scout
 - KeePassX autofill - tracked with [issue #2060](https://github.com/brave/browser-laptop/issues/2060)
 - KeepKey Client & Launcher - (https://chrome.google.com/webstore/detail/keepkey-launcher/hmldnhmidmcofnbojkgfnibmhmjopbpc) & (https://chrome.google.com/webstore/detail/keepkey-client/idgiipeogajjpkgheijapngmlbohdhjg) - Cryptocurrency wallet 
