@@ -10,6 +10,11 @@ If you'd like to request support for another password manager, you may do so by 
 - LastPass
 
 ## In Progress
+
+### LessPass
+
+See [request Lesspass support](https://github.com/brave/browser-laptop/issues/7846).
+
 ### Enpass
 See [remaining issues](https://github.com/brave/browser-laptop/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20in%3Atitle%20enpass).
 
