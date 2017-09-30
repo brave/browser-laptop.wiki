@@ -10,11 +10,15 @@
 
 - [Come join our community](https://community.brave.com/) :lion:
 
+- [Join our Discord channel for live discussions](https://discordapp.com/invite/k57tYrS)
+
 - [Read through our Frequently Asked Questions (FAQs)](https://github.com/brave/browser-laptop/wiki/End-User-FAQ)
 
 - [Password manager support](https://github.com/brave/browser-laptop/wiki/Password-manager-support)
 
 *For other specific issues, see the navigation bar over here* =========>>
+
+
 
 ## I'm having a problem loading a website
 If you're experiencing an error, let's try a few troubleshooting steps:
