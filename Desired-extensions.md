@@ -26,6 +26,7 @@ https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceicl
 - [Distill Web Monitor](distill.io/)
 - [DownThemAll!](https://addons.mozilla.org/en-US/firefox/addon/downthemall/)
 - [EditThisCookie](http://www.editthiscookie.com/)
+- Ember Inspector
 - Enpass
 - Evernote
 - EyeCare - reminds you to take breaks, get up, stretch, etc
