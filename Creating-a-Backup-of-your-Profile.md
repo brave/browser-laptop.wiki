@@ -35,7 +35,7 @@ For the light backup, you'll need to copy only a single file from the Brave dire
 
 _You may also wish to backup your wallet_. If this is the case, you can do so by keeping a copy of `ledger-state.json`. If you're using a version of Brave prior to `0.19`, you will also want to keep a copy of `ledger-synopsis.json`.
 
-Alternatively, you can backup and restore your wallet from within Brave itself by naviging to _about:preferences#payments_, and selecting the gear icon. From here, you can  _Backup your wallet_, and _Recover your wallet_.
+Alternatively, you can backup and restore your wallet from within Brave itself by navigating to _about:preferences#payments_, and selecting the gear icon. From here, you can  _Backup your wallet_, and _Recover your wallet_.
 
 -![Backup your wallet in Brave](https://i.imgur.com/3hGHWsB.png)
 
