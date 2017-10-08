@@ -11,6 +11,7 @@ If you have any objections (security concerns etc), please leave a comment next 
 - [AdNauseam](https://adnauseam.io/)
 - [AnyList](https://www.anylistapp.com/recipes/browser-extensions/chrome)
 - [appear.in Screen Sharing](https://chrome.google.com/webstore/detail/appearin-screen-sharing/bodncoafpihbhpfljcaofnebjkaiaiga)
+- [AutoScroll](https://chrome.google.com/webstore/detail/autoscroll/occjjkgifpmdgodlplnacmkejpdionan) - minor - for Windows-like middle-click scrolling
 - Avira Browser Safety
 - [BetterTTV](https://chrome.google.com/webstore/detail/betterttv/ajopnjidmegmdimjlfnijceegpefgped)
 - [Blur](https://abine.com/index.html) - Chrome [extension](https://chrome.google.com/webstore/detail/blur/epanfjkfahimkgomnigadpkobaefekcd)
@@ -77,6 +78,7 @@ https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceicl
 - [Pocket](https://getpocket.com/welcome) - tracked with [issue #516](https://github.com/brave/browser-laptop/issues/516) - (Comment by @sycoso: Should this be removed since it's added?)
 - Pretty JSON view (Validate and view JSON documents)
 - Privacy Badger (by EFF)
+- [Pushbullet](https://chrome.google.com/webstore/detail/pushbullet/chlffgpmiacpedhhbkiomidkjlcfhogd)
 - [python-keepass-http](https://github.com/bh/python-keepass-httpd) - Keepass HTTP implementation in Python to use with ChromeIPass
 - [Raindrop.io](https://chrome.google.com/webstore/detail/raindropio-save-button-fo/ldgfbffkinooeloadekpmfoklnobpien?hl=en)
 - [React Developer Tools](https://github.com/facebook/react-devtools) - tracked with [issue #2716](https://github.com/brave/browser-laptop/issues/2716)
