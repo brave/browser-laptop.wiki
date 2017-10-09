@@ -20,6 +20,7 @@ https://chrome.google.com/webstore/detail/bulk-media-downloader/ehfdcgbfcboceicl
 - [Checker Plus for Gmail](https://jasonsavard.com/Checker-Plus-for-Gmail)
 - [Clicky for Slack](https://chrome.google.com/webstore/detail/clicky-for-slack/bllgmdlgbbmijcoecbnmgeoekhebgmac)
 - [Copy All Urls](https://chrome.google.com/webstore/detail/copy-all-urls/djdmadneanknadilpjiknlnanaolmbfk?hl=en)
+- [Copy as Markdown](https://github.com/chitsaou/copy-as-markdown/)
 - [cVim](https://github.com/1995eaton/chromium-vim)
 - [Dark Reader](https://github.com/alexanderby/darkreader)
 - [Diigo](https://chrome.google.com/webstore/detail/diigo-web-collector-captu/pnhplgjpclknigjpccbcnmicgcieojbh?hl=en)
