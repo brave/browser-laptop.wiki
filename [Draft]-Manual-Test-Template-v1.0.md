@@ -1,3 +1,6 @@
+*This entry is deprecated in favor of https://github.com/brave/qa-resources*
+
+<!--
 # Manual Tests Template
 
 Copy this to a new issue on each release.
@@ -167,3 +170,4 @@ Do not forget to make a backup of your entire `~/Library/Application\ Support/Br
 ## Update tests
 
 1. [ ] Test that updating using `BRAVE_UPDATE_VERSION=0.8.3` env variable works correctly.
+-->
