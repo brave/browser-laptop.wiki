@@ -122,7 +122,7 @@ There is a [file called Updater.js](https://github.com/brave/browser-laptop/blob
 - `autoUpdater.on('update-downloaded'`
 - `quitAndInstall`
 
-## What happen when an update is available?
+## What happens when an update is available?
 When the above (Updater.js) finds an update, it'll ask the user if they want to restart with the latest update. At this point, it's put the downloaded content into the `%USERPROFILE%\AppData\Local\brave\packages` folder.
 
 If the user says "Yes", Brave will immediately [dump it's state and quit the program](https://github.com/brave/browser-laptop/blob/master/app/index.js#L213). It's important to note that the quitAndInstall method gets called in Electron, which starts the next part of the process.
