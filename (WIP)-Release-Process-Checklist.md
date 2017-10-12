@@ -55,9 +55,6 @@ Be super sure that <version> is replaced with the version you wish to use.
 3. [ ] Commit empty change for Heroku (`git commit -am 'install electron symbols for 1.3.3, remove old version' --allow-empty`)
 4. [ ] `git push heroku master`
 
-## Update data files
-1. [ ] Push out data files to match the ones used in browser-laptop master.
-
 ## Update Release channel wiki
 1. [ ] Update entries here as needed: https://github.com/brave/browser-laptop/wiki/Release-channels
 
