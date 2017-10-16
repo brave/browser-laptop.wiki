@@ -33,31 +33,9 @@ Restart Brave to find your extension in `about:extensions`. You can also take th
 
 ## Dev env setup for adding a new extension
 
-To add more extensions you will need to use a custom build of brave/electron from github.
+To add more extensions you will need to use a custom build of Muon (our fork of Electron) from GitHub.  Please see the following instructions for detailed help about building browser-laptop-bootstrap and Muon:
 
-Make sure you have the following directory layout:
-
-~/projects/brave/browser-laptop (cloned from https://github.com/brave/browser-laptop)  
-~/projects/brave/electron (cloned from https://github.com/brave/electron) 
-
-Build electron by doing the following:
-
-Start by _cloning_ Brave's fork of Electron:
-
-    > git clone https://github.com/brave/electron.git
-    > cd electron
-
-Once you've cloned Electron, you will need to download all necessary build dependencies. Included in the `.\script` directory is `bootstrap.py`—a Python script that retrieve these dependencies for you.
-
-    > python script/bootstrap.py -v --target_arch=x64
-
-In the above example, we use the `-v` argument for _verbose output_, and the `--target_arch` parameter to specify the platform we're targeting. _Bootstrapping_ will take several minutes to complete.
-
-    > npm run browser-build-windows
-
-Once you are finished _bootstrapping_ Electron, it's time to build Brave. The build process will take several minutes. The example above targets Windows, as is evident by the `-windows` suffix. If you would like to target Linux, you should use the `-linux` suffix.
-
-One additional note about the `browser-build-*` task is that it copies the browser to the `..\browser-laptop\node_modules\electron-prebuilt\dist\` directory. This step allows you to run `npm start` from the `browser-laptop` project directory.
+https://github.com/brave/browser-laptop-bootstrap/wiki
 
 ## Code changes needed to add new extensions
 
@@ -86,7 +64,7 @@ Reference the new extension from ComponentUpdater::RegisterComponent in `brave/b
 The easiest way to get the extension installed from here (so you don’t need to look into how our update server works) is just to use Chrome’s update server to get the extension instead of our own. 
 That server already knows about the extension you’re adding. 
 
-Open `brave/browser/component_updater/brave_component_updater_configurator.cc` and modify `BraveConfigurator::UpdateUrl()` to use `return configurator_impl_.UpdateUrl();` instead of the `laptop-updates.brave.com` URL.
+Open `browser-laptop-bootstrap/src/electron/component_updater/brave_component_updater_configurator.cc` and modify `BraveConfigurator::UpdateUrl()` to use `return configurator_impl_.UpdateUrl();` instead of the `laptop-updates.brave.com` URL.
 
 From here you should be able to build electron and then `npm start` from browser-laptop.
 Open up a developer console with `Shift+F8`.
