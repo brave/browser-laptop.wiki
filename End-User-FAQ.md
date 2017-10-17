@@ -56,7 +56,7 @@ Inside Brave:
 3. From the dropdown, select `Dashlane (requires application)`
 
 
-Inside Dashlane on Windows (macOS requires no extra setup inside Dashlane):
+Inside Dashlane on the Desktop/Laptop:
 
 1. Tools | Preferences | Security
 2. Turn off Verify the identity of web browser
