@@ -1,3 +1,8 @@
+*This page is deprecated. The requests have been moved to https://community.brave.com/t/the-list-of-the-extension-requests/9518*
+
+*If you have extension requests, please feel free to add them to https://community.brave.com/c/feature-requests/extension-requests after checking the link above.*
+
+<!--
 Please feel free to edit this and add an extension you'd like to see in Brave :smile: 
 
 If there's already an open issue, follow the link and use the `Add your reaction` button to +1 the issue or leave a comment so that we know it's important to you.
@@ -132,3 +137,4 @@ so you can focus on what's important now"
 - [ZenMate VPN](https://chrome.google.com/webstore/detail/zenmate-vpn-best-cyber-se/fdcgdnkidjaadafnichfpabhfomcebme)
 - [Zotero Connector](https://chrome.google.com/webstore/detail/zotero-connector/ekhagklcjbdpajgpjgmbionohlpdbjgc?hl=en) - to capture academic references & materials into your zotero library
 - ietab
+-->
