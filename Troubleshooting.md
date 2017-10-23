@@ -18,7 +18,7 @@ Starting Brave via the command line will help collect more info. Additionally, w
 ## Mac (Linux is similar, just different install path)
 1. Set environment variables ahead of time OR prepend them to the command ran in step 2
 2. Launch Brave
-  - `LEDGER_PUBLISHER_VERBOSE=true /Applications/Brave/Contents/MacOS/Brave
+  - `LEDGER_PUBLISHER_VERBOSE=true /Applications/Brave.app/Contents/MacOS/Brave`
 
 
 # What is the required Node version?
