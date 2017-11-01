@@ -1,4 +1,4 @@
-*This entry is deprecated in favor of https://github.com/brave/qa-resources*
+*This entry was deprecated in favor of https://github.com/brave/qa-resources*
 
 <!--
 
