@@ -1,3 +1,5 @@
+**This wiki became obsolete due to the recent ledger updates.**
+
 ## Generating simulated Brave Payments data for testing
 
 ### Simulated Browsing History
