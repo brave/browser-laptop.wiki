@@ -12,7 +12,7 @@
 
 - [Join our Discord channel for live discussions](https://discordapp.com/invite/k57tYrS)
 
-- [Read through our Frequently Asked Questions (FAQs)](https://github.com/brave/browser-laptop/wiki/End-User-FAQ)
+- [Read through our Frequently Asked Questions (FAQs)](https://community.brave.com/c/common-issues)
 
 - [Password manager support](https://github.com/brave/browser-laptop/wiki/Password-manager-support)
 
