@@ -1,8 +1,8 @@
-# Frequently asked end user questions
-
 *This wiki was deprecated with https://community.brave.com/c/common-issues. This is no longer maintained.*
 
 ----
+
+# Frequently asked end user questions
 
 <!-- toc orderedList:0 -->
 
