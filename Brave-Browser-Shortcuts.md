@@ -1,3 +1,6 @@
+*This entry was deprecated by https://community.brave.com/t/brave-browser-shortcuts/10001*
+
+<!-- 
 |Action Description|Keyboard Shortcut|
 | :--- | --- |
 Create a New Tab|<kbd>Ctrl</kbd> + <kbd>T</kbd>
@@ -71,3 +74,4 @@ Select Previous Tab|<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd>
 Open Bookmarks Manager|<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>O</kbd>
 Open Downloads Manager|<kbd>Ctrl</kbd> + <kbd>J</kbd>
 Open History|<kbd>Ctrl</kbd> + <kbd>Y</kbd>
+-->
