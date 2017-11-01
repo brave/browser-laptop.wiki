@@ -1,4 +1,4 @@
-*This page is deprecated. The requests have been moved to https://community.brave.com/t/the-list-of-the-extension-requests/9518*
+*This page was deprecated. The requests have been moved to https://community.brave.com/t/the-list-of-the-extension-requests/9518*
 
 *If you have extension requests, please feel free to add them to https://community.brave.com/c/feature-requests/extension-requests after checking the link above.*
 
