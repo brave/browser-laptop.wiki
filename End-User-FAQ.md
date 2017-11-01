@@ -1,5 +1,8 @@
 # Frequently asked end user questions
 
+*This wiki was deprecated with https://community.brave.com/c/common-issues. This is no longer maintained.*
+
+----
 
 <!-- toc orderedList:0 -->
 
