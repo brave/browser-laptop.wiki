@@ -122,6 +122,9 @@ This is a crash in the renderer process for the tab and is either a problem with
 
 # Window is solid black or solid white; looks like a blank page
 
+*Deprecated in favor of https://community.brave.com/t/window-is-solid-black-or-solid-white-looks-like-a-blank-page/10003*
+
+<!-- 
 This has been reported with several issues:
 - [#1471 - Blank Page on Ubuntu](https://github.com/brave/browser-laptop/issues/1471)
 - [#3180 - Brave does not run properly in Linux Mint 18 XFCE in Virtual Box](https://github.com/brave/browser-laptop/issues/3180)
@@ -157,3 +160,4 @@ The root cause appears to be that Chromium is having a problem with hardware acc
 6. (Re)start Brave.
 
 ![Linux screenshot editing brave.desktop](https://i.imgur.com/w1Wzslh.png)
+-->
