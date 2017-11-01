@@ -1,4 +1,6 @@
-When testing a potentially unstable build of Brave, you may wish to keep a backup of your profile―something you can revert back to if things get a little messy.
+*Deprecated in favor of https://community.brave.com/t/how-to-backup-bookmarks-and-settings/625*
+
+<!-- When testing a potentially unstable build of Brave, you may wish to keep a backup of your profile―something you can revert back to if things get a little messy.
 
 There are a couple different types of backups you can perform:
 
@@ -43,4 +45,4 @@ Alternatively, you can backup and restore your wallet from within Brave itself b
 
 When Brave starts up, it will look for the Brave directory. If the directory is not found, one will be created immediately. Furthermore, it will be occupied by a fresh `session-store-1` file.
 
-If you find yourself in an unrecoverable state, you can simply close Brave and copy-over the entire directory, or the `session-store-1` file by itself.
+If you find yourself in an unrecoverable state, you can simply close Brave and copy-over the entire directory, or the `session-store-1` file by itself. -->
