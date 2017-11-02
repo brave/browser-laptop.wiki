@@ -6,7 +6,7 @@
 
   - [Read through our Frequently Asked Questions (FAQs)](https://community.brave.com/c/common-issues)
 
-  - [I'm having a problem loading a website](https://community.brave.com/t/a-site-is-not-working-not-showing-images-not-allowing-me-to-log-in/15)
+  - [I'm having a problem loading a website](https://community.brave.com/t/a-site-is-not-working-not-showing-images-not-allowing-me-to-log-in/15/9)
 
   - [Brave is always showing a blank page (page is solid white or black)](https://community.brave.com/t/window-is-solid-black-or-solid-white-looks-like-a-blank-page/10003)
 
