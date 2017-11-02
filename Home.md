@@ -14,8 +14,6 @@
 
 - [Password manager support](https://github.com/brave/browser-laptop/wiki/Password-manager-support)
 
-- [Deep dive: technical documentation](https://github.com/brave/browser-laptop/wiki#deep-dive-technical-documentation)
-
 ## Deep dive: technical documentation
 
 While detailed documentation is limited, we have a few great wiki entries which may help you understand the code-base and the behavior of Brave. Please feel free to edit them or add new pages as you learn more :smile: 
