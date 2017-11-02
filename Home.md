@@ -1,20 +1,20 @@
 - [I'm having a problem loading a website](https://github.com/brave/browser-laptop/wiki#im-having-a-problem-loading-a-website)
 
-- [Brave is always showing a blank page (page is solid white or black)](https://community.brave.com/t/window-is-solid-black-or-solid-white-looks-like-a-blank-page/10003)
+- [Check out our development timeline](https://github.com/brave/browser-laptop/wiki/Brave-Development-Timeline)
 
 - [Contributing code or time](https://github.com/brave/browser-laptop/wiki/Contributing)
 
-- [Deep dive: technical documentation](https://github.com/brave/browser-laptop/wiki#deep-dive-technical-documentation)
-
-- [Check out our development timeline](https://github.com/brave/browser-laptop/wiki/Brave-Development-Timeline)
-
 - [Come join our community](https://community.brave.com/) :lion:
+
+  - [Read through our Frequently Asked Questions (FAQs)](https://community.brave.com/c/common-issues)
+
+  - [Brave is always showing a blank page (page is solid white or black)](https://community.brave.com/t/window-is-solid-black-or-solid-white-looks-like-a-blank-page/10003)
 
 - [Join our Discord channel for live discussions](https://discordapp.com/invite/k57tYrS)
 
-- [Read through our Frequently Asked Questions (FAQs)](https://community.brave.com/c/common-issues)
-
 - [Password manager support](https://github.com/brave/browser-laptop/wiki/Password-manager-support)
+
+- [Deep dive: technical documentation](https://github.com/brave/browser-laptop/wiki#deep-dive-technical-documentation)
 
 *For other specific issues, see the navigation bar over here* =========>>
 
