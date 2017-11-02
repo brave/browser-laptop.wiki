@@ -4,7 +4,7 @@
 
 - [Come join our community](https://community.brave.com/) :lion:
 
-  - [Read through our Frequently Asked Questions (FAQs)](https://community.brave.com/c/common-issues)
+  - [Read through our Frequently Asked Questions (FAQs) and common issues](https://community.brave.com/c/common-issues)
 
   - [I'm having a problem loading a website](https://community.brave.com/t/a-site-is-not-working-not-showing-images-not-allowing-me-to-log-in/15/9)
 
