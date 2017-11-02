@@ -5,7 +5,7 @@ Be super sure that <version> is replaced with the version you wish to use.
 
 ## Release Commands
 ### First-time Setup
-1. [ ] `git clone git@github.com:brave/vault-updater && cd vault-updater`
+- [ ] `git clone git@github.com:brave/vault-updater && cd vault-updater`
 - [ ] `git clone git@github.com:brave/release-tools`
 - [ ] `npm install`
 - [ ] install the heroku toolbelt https://toolbelt.heroku.com/ , ask @mrose17 to add you
@@ -14,7 +14,8 @@ Be super sure that <version> is replaced with the version you wish to use.
 - [ ] *(optional) you can check logs : `heroku logs --tail --app brave-laptop-updates-pre`
 
 ### Every time thereafter
-1. [ ] `cd vault-updater`
+- [ ] `cd vault-updater`
+- [ ] `git pull`
 - [ ] `git checkout -b dev-<version>`
 - [ ] `cd ../release-tools`
 - [ ] `node bin/promotePreview.js --location ../vault-updater/data --overwrite --channel=dev --notes='Notes go here'`
