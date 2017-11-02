@@ -1,10 +1,9 @@
-*This wiki was deprecated with https://community.brave.com/c/common-issues. This is no longer maintained.*
+*This wiki was deprecated with https://community.brave.com/c/common-issues.*
 
+<!--
 ----
 
 # Frequently asked end user questions
-
-<!-- toc orderedList:0 -->
 
 - [Frequently asked end user questions](#frequently-asked-end-user-questions)
 	- [How do I get past the Installation has failed error for BraveSetup.exe?](#how-do-i-get-past-the-installation-has-failed-error-for-bravesetupexe)
@@ -25,8 +24,6 @@
 	- [Why is the address bar not working?](#why-is-the-address-bar-not-working)
 	- [How do I set my default search engine?](#how-do-i-set-my-default-search-engine)
 	- [How to set up multiple home pages](#how-to-set-up-multiple-home-pages)
-<!-- tocstop -->
-
 
 ## How do I get past the Installation has failed error for BraveSetup.exe?
 
@@ -177,3 +174,4 @@ This problem may occur if you have previously installed Brave 0.11.2. It was fix
 1. Go to Preferences > General
 2. In `My home page is` section enter your home pages, separating them with delimiter `|`. For example: `https://brave.com|https://github.com`
 3. In `My home page is` section entering the delimiter `|` after the home page causes two tabs to open, one with homepage and one with new tab dashboard. For Example: `https://brave.com/|`
+-->
