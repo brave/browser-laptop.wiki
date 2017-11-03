@@ -41,6 +41,7 @@ Be super sure that <version> is replaced with the version you wish to use.
 ## Release Notes
 1. [ ] Edit the release notes title and uncheck the box to publish : https://github.com/brave/browser-laptop/releases
 2. [ ] Update dependency release notes as needed
+3. [ ] Add release notes into https://community.brave.com/
 
 ## Push To Production
 1. [ ] `git push heroku`
