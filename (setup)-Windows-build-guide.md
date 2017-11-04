@@ -1,3 +1,5 @@
+*When you edit this guide, please edit https://community.brave.com/t/how-to-build-brave-on-windows/10175 as well to keep it updated, thanks!*
+
 - [Installing the prerequisites](#user-content-installing-the-prerequisites)
 - [Getting the code](#user-content-getting-the-code)
 - [Building](#user-content-building)
