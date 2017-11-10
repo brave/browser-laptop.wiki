@@ -5,7 +5,7 @@
 | **Milestone** | [0.19.x](https://github.com/brave/browser-laptop/milestone/87) | [0.20.x](https://github.com/brave/browser-laptop/milestone/76) |  [0.21.x](https://github.com/brave/browser-laptop/milestone/78)   |  [0.22.x](https://github.com/brave/browser-laptop/milestone/81)
 | **Branch** | 0.19.x | 0.20.x | 0.21.x | master |
 
-Next release: [0.19.x Hotfix 4](https://github.com/brave/browser-laptop/milestone/87)
+Next release: [0.19.x Hotfix 5](https://github.com/brave/browser-laptop/milestone/87)
 
 ## Related resources
 
