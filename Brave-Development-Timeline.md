@@ -16,9 +16,11 @@
 # 1.0
 * Make this the best browser for quality and performance imaginable
 
+<!--
 # 0.15.x
 * Honey Extension
 * Pinterest Extension
 * Evernote Extension
 * Speed up startup time
 * Automated recurring payments for Brave Bounty
+-->
