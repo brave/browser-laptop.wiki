@@ -14,6 +14,7 @@
 * [Télé-Québec](http://www.telequebec.tv/)
 * [MLB.tv](http://mlb.mlb.com/mlb/subscriptions/index.jsp?&affiliateId=MLBTVREDIRECT)
 * [Spotify](https://play.spotify.com/)
+* [Crunchyroll](http://www.crunchyroll.com)
 
 ## Silverlight
 * [Netflix](https://www.netflix.com/)
