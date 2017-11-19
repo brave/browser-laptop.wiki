@@ -26,7 +26,7 @@ Because most browser fingerprinting defense requires disabling web features that
 
 ## How to check that it's working
 
-See https://github.com/brave/browser-laptop/wiki/End-User-FAQ#how-do-i-turn-on-browser-fingerprinting-protection-and-make-sure-that-its-working.
+See https://community.brave.com/t/how-do-i-turn-on-browser-fingerprinting-protection-and-make-sure-that-its-working.
 
 ## Why does panopticlick.eff.org or some other site say that I am fingerprintable?
 
