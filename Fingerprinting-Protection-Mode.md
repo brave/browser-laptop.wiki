@@ -1,3 +1,5 @@
+*This article is also available here: https://community.brave.com/t/all-about-fingerprinting-protection-mode*
+
 **Warning:** enabling browser fingerprinting defense might break some sites.
 
 ## Intro
