@@ -1,28 +1,33 @@
-# Definitions
+This guide is intended to help assess priority when reviewing open issues for `browser-laptop`. 
 
-* Risk - The likelihood that an issue will negatively impact the user experience.
-* Visibility - The obviousness of an interaction to a nontechnical user.
+## Getting started
+Issues which are needing triage are assigned to the `Triage Backlog` milestone:
+https://github.com/brave/browser-laptop/milestone/48
 
-## Priority
+These issues are needing to be looked at. At Brave Software, we have a weekly 1 hour meeting on Tuesdays at 10am PST with the purpose of going through the issues.
 
-We categorize items by visibility and risk to establish priority.
+## Assessing Priority
+We should be triaging issued based on a set of criteria which involves the user.  Let's continue to refine and expand this list to make triaging any issue easy.
 
-1. Very High Priority - High risk, high visibility issues.
-2. High Priority - High risk, low visibility issues.
-3. Medium Priority - Low risk, high visibility issues.
-4. Low Priority - Low risk, low visibility issues.
+- **P1** - Blocks development or testing. Product cannot run. 
+- **P2** - Crashes. Loss of data. Severe memory leak. 
+- **P3** - Major loss of function. 
+- **P4** - Minor loss of function. Workaround usually present. 
+- **P5** - Cosmetic. Spelling, copy, layout.
 
-# Methods
+Once an issue is assigned a priority, please move it to the prioritized backlog:
+https://github.com/brave/browser-laptop/milestone/88
 
-## When to add a milestone
+## Tying issues to initiatives
+Feature requests can be difficult to judge based on the above criteria. For these, we want to tie them to a Brave Software initiative. For example, issues with website compatibility would be a great candidate for `initiative/web-compat`. Please label the issue with these 
 
-Based on our understanding of Priority, we can triage issues accordingly:
+## Assigning milestone
+Assigning a milestone should typically be avoided. The triage process should focus on:
+- establishing a priority
+- assigning an initiative label(s)
+- moving issue to prioritized backlog
 
-1. Very High Priority - Current or next milestone.
-2. High Priority - Next available milestone.
-3. Medium Priority - Next major milestone. (1.1.0 instead of 1.0.1 for example)
-4. Low Priority - Next major milestone or contributor backlog.
-5. Won't Fix - Contributor backlog.
+There are times where the issue is required for a release and it also blocks the release. If folks agree this should be looked at, we can choose to assign to a given release milestone and add the `release blocking` label.
 
 ## How to add/remove labels
 
