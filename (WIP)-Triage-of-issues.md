@@ -9,11 +9,15 @@ These issues are needing to be looked at. At Brave Software, we have a weekly 1 
 ## Assessing Priority
 We should be triaging issued based on a set of criteria which involves the user.  Let's continue to refine and expand this list to make triaging any issue easy.
 
-- **P1** - Blocks development or testing. Product cannot run. 
-- **P2** - Crashes. Loss of data. Severe memory leak. 
-- **P3** - Major loss of function. 
-- **P4** - Minor loss of function. Workaround usually present. 
+- **P1** - Blocks development or testing. Product cannot run.
+  - Issues labelled P1 need to be fixed immediately
+  - These would be shipped in the next release
+- **P2** - Crashes. Loss of data. Severe memory leak.
+- **P3** - Major loss of function.
+- **P4** - Minor loss of function. Workaround usually present.
 - **P5** - Cosmetic. Spelling, copy, layout.
+  - if issue is requesting a new feature, it likely falls here
+  - for new features, let's try to match up to an initiative
 
 Once an issue is assigned a priority, please move it to the prioritized backlog:
 https://github.com/brave/browser-laptop/milestone/88
