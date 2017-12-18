@@ -26,41 +26,42 @@ Be super sure that <version> is replaced with the version you wish to use.
 - [ ] `git push heroku-staged dev-<version>:master`
 
 ## Fastly
-1. [ ] Log into Fastly and purge the cache
+- [ ] Log into Fastly and purge the cache
 
 ## Test Staging
-1. [ ] Install a prior version of the app
-2. [ ] `BRAVE_UPDATE_HOST=https://laptop-updates-pre.brave.com open -a ./Brave.app`
-3. [ ] Confirm SHA in about:brave matches expectations
+- [ ] Install a prior version of the app
+- [ ] `BRAVE_UPDATE_HOST=https://laptop-updates-pre.brave.com open -a ./Brave.app`
+- [ ] Confirm SHA in about:brave matches expectations
 
 ## Merge Into Master
-1. [ ] `git checkout master`
-2. [ ] `git merge dev-<version>`
-3. [ ] `git push`
+- [ ] `git checkout master`
+- [ ] `git merge dev-<version>`
+- [ ] `git push`
 
 ## Release Notes
-1. [ ] Edit the release notes title and uncheck the box to publish : https://github.com/brave/browser-laptop/releases
-2. [ ] Update dependency release notes as needed
-3. [ ] Add release notes into https://community.brave.com/
+- [ ] Edit the release notes title and uncheck the box to publish : https://github.com/brave/browser-laptop/releases
+- [ ] Update dependency release notes as needed
+- [ ] Add release notes into https://community.brave.com/
 
 ## Push To Production
-1. [ ] `git push heroku`
+- [ ] `git push heroku`
 
 ## Updates And Broadcast
-1. [ ] Wait for confirmation that Windows live update works
-2. [ ] Wait for confirmation that Linux live update works
-3. [ ] Wait for confirmation that macOS live update works
-4. [ ] Notify #browser, #community, #general, #pr, #testers of the latest release with a link to the release notes
-5. [ ] Add a screenshot to the #pr channel for social broadcast
+- [ ] Wait for confirmation that Windows live update works
+- [ ] Wait for confirmation that Linux live update works
+- [ ] Wait for confirmation that macOS live update works
+- [ ] Notify w0ts0n and update the Brave Snap Package under Ubuntu
+- [ ] Notify #browser, #community, #general, #pr, #testers of the latest release with a link to the release notes
+- [ ] Add a screenshot to the #pr channel for social broadcast
 
 ## Update crash server
-1. [ ] Modify BRAVE_VERSIONS env. var. on brave-stats to include brave/electron version (at most three versions) (`BRAVE_VERSIONS='1.3.1 1.3.2 1.3.3'`) We need to keep to a maximum of three versions currently.
-2. [ ] Modify `NODE_MODULES_CACHE` env. var. to force node_modules reload (`NODE_MODULES_CACHE=false`)
-3. [ ] Commit empty change for Heroku (`git commit -am 'install electron symbols for 1.3.3, remove old version' --allow-empty`)
-4. [ ] `git push heroku master`
+- [ ] Modify BRAVE_VERSIONS env. var. on brave-stats to include brave/electron version (at most three versions) (`BRAVE_VERSIONS='1.3.1 1.3.2 1.3.3'`) We need to keep to a maximum of three versions currently.
+- [ ] Modify `NODE_MODULES_CACHE` env. var. to force node_modules reload (`NODE_MODULES_CACHE=false`)
+- [ ] Commit empty change for Heroku (`git commit -am 'install electron symbols for 1.3.3, remove old version' --allow-empty`)
+- [ ] `git push heroku master`
 
 ## Update Release channel wiki
-1. [ ] Update entries here as needed: https://github.com/brave/browser-laptop/wiki/Release-channels
+- [ ] Update entries here as needed: https://github.com/brave/browser-laptop/wiki/Release-channels
 
 ## Branch Channel Maintenance
-1. [ ] Create branch channel if needed
+- [ ] Create branch channel if needed
