@@ -17,4 +17,4 @@ Documentation is extremely important. There are lots of areas we can improve:
   * Windows users will want to read the [Building on Windows](https://github.com/brave/browser-laptop/wiki/(setup)-Windows-build-guide) for specific details needed to get up and running
   * Check out the [troubleshooting page](https://github.com/brave/browser-laptop/wiki/Troubleshooting) if you get stuck
   * Once you're up and running, find an issue to fix
-  * Check out our [contributors documentation](https://github.com/brave/browser-laptop/blob/master/.github/CONTRIBUTING.md) for helpful tips
+  * Check out our [contributors documentation](https://github.com/brave/browser-laptop/blob/master/CONTRIBUTING.md) for helpful tips
