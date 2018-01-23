@@ -68,3 +68,21 @@ usage: ./minidump_stackwalk [-m|- s] <minidump-file> [symbol-path ...]
 ```
 
 You need to manually manage the binary and symbols using this method.
+
+
+
+
+## Uploading crash symbols after a release
+
+This section is only for Brave release engineers.
+
+In a vault-analytics checkout with heroku setup:
+
+```
+heroku config:set BRAVE_VERSIONS='x.x.x x.x.x'
+git commit -m "bump muon version" --allow-empty
+git push heroku master
+```
+
+This assumes you have a remote added for heroku
+`git remote add heroku https://git.heroku.com/brave-stats.git`
