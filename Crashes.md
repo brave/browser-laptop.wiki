@@ -54,3 +54,12 @@ You can build a dump parser with:
 
 `ninja -C out/Release minidump_stackwalk`
 
+and then use that `minidump_stackwalk` binary to parse minidup with muon symbols.
+
+```
+usage: ./minidump_stackwalk [-m|- s] <minidump-file> [symbol-path ...]
+   -m : Output in machine-readable format
+   -s : Output stack contents
+```
+
+You need to manually manage the binary and symbols using this method.
