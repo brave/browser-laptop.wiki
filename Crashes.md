@@ -53,7 +53,7 @@ If you need to get new symbols, please delete `node_modules/electron-debug-symbo
 You can symbolize different OS .dmp files no matter which OS you are on. 
 
 
-## For developers only
+## Parsing crash dumps for developers only
 
 You can build a dump parser with:
 
