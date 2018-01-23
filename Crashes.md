@@ -49,3 +49,8 @@ You can symbolize different OS .dmp files no matter which OS you are on.
 
 
 ## For developers only
+
+You can build a dump parser with:
+
+`ninja -C out/Release minidump_stackwalk`
+
