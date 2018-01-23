@@ -10,8 +10,13 @@ As of version 4.7.4 of muon or later, these IDs can be sent to the Brave support
 
 If your crash doesn't appear here, you can send a crash file manually. 
 
+Please make sure your crash file is actually sent remotely in `chrome://crashes`.
+If it was not, you'll be able to click on `Send now`.
+if the link says `Provide additional details` then the crash has already been uploaded
 
 ## Sending a crash file manually
+
+
 
 If your crash was not uploaded, you can send a crash dump file (.dmp). The location of these files differ for each OS:
 
