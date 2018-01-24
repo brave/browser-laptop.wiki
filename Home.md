@@ -1,3 +1,5 @@
+- [Get help with a crash](https://github.com/brave/browser-laptop/wiki/Crashes)
+
 - [Check out our development timeline](https://github.com/brave/browser-laptop/wiki/Brave-Development-Timeline)
 
 - [Contributing code or time](https://github.com/brave/browser-laptop/wiki/Contributing)
