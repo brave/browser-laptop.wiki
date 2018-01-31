@@ -54,6 +54,11 @@ Be super sure that <version> is replaced with the version you wish to use.
 - [ ] Notify #browser, #community, #general, #pr, #testers of the latest release with a link to the release notes
 - [ ] Add a screenshot to the #pr channel for social broadcast
 
+## Download Binaries from Brave.com
+- [ ] download using https://laptop-updates.brave.com/latest/osx and ensure it's the latest binary
+- [ ] download using https://laptop-updates.brave.com/latest/winx64 and ensure it's the latest binary
+- [ ] download using https://laptop-updates.brave.com/latest/winia32 and ensure it's the latest binary
+
 ## Update crash server
 - [ ] Modify BRAVE_VERSIONS env. var. on brave-stats to include brave/electron version (at most three versions) (`BRAVE_VERSIONS='1.3.1 1.3.2 1.3.3'`) We need to keep to a maximum of three versions currently.
 - [ ] Modify `NODE_MODULES_CACHE` env. var. to force node_modules reload (`NODE_MODULES_CACHE=false`)
