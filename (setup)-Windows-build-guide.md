@@ -17,7 +17,7 @@ Besides supporting all of the git commands you know and love, you can import you
 ## node.js
 [Download link](https://nodejs.org/en/)
 
-_**NOTE**: Please choose the CURRENT version (not the LTS version), which is 7.x (current version as of 2016 Dec 13 is 7.2.1). Also make sure you pick the right architecture for your machine (32-bit vs 64-bit)_
+_**NOTE**: Please choose the LTS version and also make sure you pick the right architecture for your machine (32-bit vs 64-bit)_
 
 Once the install is complete, you'll want to open a new command window to run the following:
 * `npm config set python python2.7`
