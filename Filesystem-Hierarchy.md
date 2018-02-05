@@ -4,6 +4,10 @@ For Chrome/Chromium see: http://forensicswiki.org/wiki/Google_Chrome
 
 On macOS `~/Library/Application Support/brave/`
 
+On Windows: `%appdata%\brave\`
+
+On Linux: `~/.config/brave/`
+
 Inside this directory is:
 
     *.dat - data files needed for Brave ad/tracker blocking
