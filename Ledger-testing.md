@@ -1,3 +1,5 @@
+Related: [Command line flags](https://github.com/brave/browser-laptop/wiki/Command-line-flags)
+
 Performing QA and/or debugging the ledger (Brave Payments) is easy from the command line. 
 
 ## Available options
