@@ -1,10 +1,12 @@
 *This article is also available here: https://community.brave.com/t/all-about-fingerprinting-protection-mode*
 
+## What is Fingerprinting Protection?
+
 Fingerprinting Protection is a privacy feature that helps prevent sites from tracking you while you browse.
 
-**Warning:** enabling browser fingerprinting defense might break some sites.
+**Warning:** enabling Fingerprinting Protection might cause some sites to display incorrectly.
 
-## Intro
+## Technical Details
 
 Brave includes best-effort defense against [browser fingerprinting](https://www.torproject.org/projects/torbrowser/design/#fingerprinting-linkability). Broadly speaking, browser fingerprinting is the detection of browser and operating system features that differ between users for the purpose of covertly identifying users and tracking them across the web. Although fingerprinting attacks will always be possible, it is worthwhile for us to make these attacks as slow / costly / difficult as possible.
 
