@@ -2,7 +2,7 @@
 
 ## What is Fingerprinting Protection?
 
-Fingerprinting Protection is a privacy feature that helps prevent sites from tracking you while you browse.
+Fingerprinting Protection is a privacy feature that makes it harder for sites to track you while you browse.
 
 **Warning:** enabling Fingerprinting Protection might cause some sites to display incorrectly.
 
