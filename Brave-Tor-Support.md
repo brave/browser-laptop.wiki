@@ -60,6 +60,6 @@ TODO
 
 TODO
 
-## What does the "New Tor circuit for this site" button do?
+## What does the "Refresh Tor circuit for this site" button do?
 
 TODO
