@@ -2,6 +2,8 @@
 
 Brave should include an extra-hardened mode suitable for use with Tor, providing comparable security, anonymity, and privacy guarantees to Tor Browser. 
 
+This work is being tracked in https://github.com/orgs/brave/projects/7, so this document may be out-of-date. Unfortunately the project board is only visible to Brave employees right now.
+
 # Running Tor as a system proxy (done)
 
 If the user has set Tor as their system proxy, Brave will generally use Tor for network connections. The only known proxy bypass is in the Windows auto-updater (https://github.com/brave/browser-laptop/issues/2103).
