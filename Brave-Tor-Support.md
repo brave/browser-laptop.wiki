@@ -47,3 +47,17 @@ These enhancements are needed to achieve feature parity with TBB.
 4. a "security slider" for the user to pick their desired hardening level
 4. prevent cross-origin identifier linkability (https://www.torproject.org/projects/torbrowser/design/#identifier-linkability)
 5. go through https://trac.torproject.org/projects/tor/wiki/doc/ImportantGoogleChromeBugs and look for bugs that affect Brave. (most do not)
+
+# Tor FAQ
+
+## What is Tor Private Tabs?
+
+TODO
+
+## What is the Tor Browser Bundle and why would I use that over Brave?
+
+TODO
+
+## What does the "New Tor circuit for this site" button do?
+
+TODO
