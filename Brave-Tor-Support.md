@@ -58,11 +58,11 @@ Brave always works to protect your privacy by blocking most of the ways you can 
 
 ## What is Tor?
 
-Tor is a system which enables anonymous communication online. Normally when you browse the web, your computer sends requests directly to the computer operating the website you're visiting, which replies straight back to you. With Tor, connections are instead sent through three intermediaries from among the thousands of relays in the Tor network. You connect to one relay, which connects to another, which connects to a third, which connect to the site you're trying to visit. Replies from the site are sent back along this chain.
+Tor is a system which enables anonymous communication online. Normally when you browse the web, your computer sends requests directly to the computer operating the website you're visiting, which replies straight back to you. With Tor, connections are instead sent through three intermediaries from among the thousands of relays in the Tor network. You connect to one relay, which connects to another, which connects to a third, which connects to the site you're visiting. Replies from the site are sent back along this chain.
 
-Anyone monitoring your Internet connection no longer sees messages heading towards the sites your visiting. Instead, they see encrypted connections to a few of the relays in the Tor network. Likewise, the sites you visit no longer see connections directly from your computer. Instead, they see a connection from one of the relays in the Tor network.
+Anyone monitoring your Internet connection no longer sees messages heading towards the sites you're visiting. Instead, they see encrypted connections to a few of the relays in the Tor network. Likewise, the sites you visit no longer see connections directly from your computer. Instead, they see a connection from one of the relays in the Tor network.
 
-Because each relay sends and received connections from lots of different people, even someone watching a relay wouldn't be able to tell which incoming connections and outgoing connections line up. By the time your connection has been through three Tor relays, it's hopelessly muddled, and it would be quite a feat to guess whose connections are which.
+Because each relay sends and receives connections from lots of different people, even someone watching a relay wouldn't be able to tell which incoming connections and outgoing connections line up. By the time your connection has been through three Tor relays, it's hopelessly muddled, and it would be quite a feat to guess whose connections are which.
  
 ## Are there any down-sides to using Tor?
 
@@ -74,13 +74,13 @@ Because Tor makes it really difficult to tell different people apart, some sites
 
 There are some things that Tor and Private Tabs can't hide. A site always knows that _someone_ has connected; they just don't know exactly who — only that you're using Tor. But that doesn't stop you from telling a site more about yourself. If you search for a bunch of local landmarks, a site might be able to guess that you're nearby — or planning a trip. If you log in or tell a site your name then they'll know who you are, but Tor will still hide where your computer is and on what network.
 
-Of course, Private Tabs blow away your browsing history, cookies, and other info whenever you close Brave. When you open Brave again, the site won't have any cookies to tell them that you're the same person who logged in over Tor earlier. However, they'll still know that there's a Tor user and they'll probably be able to guess that you're using Brave. So if you're the only person who uses Brave's Tor Private Tabs to log into a site, they'll probably be able to guess that you're the same person even if you only log in some of the time.
+Of course, Private Tabs forget your browsing history, cookies, and other info whenever you close Brave. When you open Brave again, the site won't have any cookies to tell them that you're the same person who logged in over Tor earlier. However, they'll still know that there's a Tor user and they'll probably be able to guess that you're using Brave. So if you're the only person who uses Brave's Tor Private Tabs to log into a site, they'll probably be able to guess that you're the same person even if you only log in some of the time.
 
-Brave's Tor Private Tabs are designed to give you the best possible browsing experience while working very hard to protect your privacy. We could make it event harder for sites to track you in Tor Private Tabs, but those changes would break most websites. If most websites were broken, you probably wouldn't use Tor in Private Tabs at all. We think it's better to have a tool which still lets you browse the Web pretty normally.
+Brave's Tor Private Tabs are designed to give you the best possible browsing experience while working very hard to protect your privacy. We could make it even harder for sites to track you in Tor Private Tabs, but those changes would break most websites. If most websites were broken, you probably wouldn't use Tor in Private Tabs at all. We think it's better to have a tool which still lets you browse the Web pretty normally. But if your or others' depends on staying anonymous online, you should use [Tor Browser](https://www.torproject.org/download/download-easy.html), not Brave's Tor Private Tabs.
 
 ## Can I use Private Tabs without Tor?
 
-You can always turn Tor on or off in Private Tabs. Just click the radio button on the new tab page of a Private Tab.
+You can always turn Tor on or off in Private Tabs. Just click the radio button on the new tab page of a Private Tab. If you're not using Tor, anyone watching your Internet connection can tell which sites you're visiting, and sites will learn your public IP address — just like normal Web browsing.
 
 ## Why do Tor Private Tabs use DuckDuckGo for search?
 
@@ -88,7 +88,7 @@ Google is one of those sites which treat anonymous users differently. If you're 
 
 ## What is the Tor Browser and why would I use that over Brave?
 
-The [Tor Browser](https://www.torproject.org/download/download-easy.html) is developed by the Tor Project themselves — the same people who make the Tor software and oversee the network. It is an *extremely* anonymous way to browse the web. They make that strong anonymity guarantee by disabling all the Web technologies which can enable tracking or allow a site to circumvent the anonymity which Tor provides. The problem is that those Web technologies aren't just used for tracking. Many sites use those disabled technologies for their intended purposes, and so those sites don't work right in the Tor Browser.
+The [Tor Browser](https://www.torproject.org/download/download-easy.html) is developed by the Tor Project themselves — the same people who make the Tor software and oversee the network. It is an *extremely* anonymous way to browse the Web. They make that strong anonymity guarantee by disabling all the Web technologies which can enable tracking or allow a site to circumvent the anonymity which Tor provides. The problem is that those Web technologies aren't just used for tracking. Many sites use those disabled technologies for their intended purposes, so those sites don't work right in the Tor Browser.
 
 Tor Browser provides a much stronger promise of anonymity than Tor Private Tabs in Brave, but at the cost of making the web harder to use. But if your safety or others' depends on staying anonymous online, use Tor Browser, not Brave's Tor Private Tabs.
 
