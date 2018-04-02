@@ -20,7 +20,6 @@ Because most browser fingerprinting defense requires disabling web features that
 * [WebGL fingerprinting](https://amiunique.org/faq): it should report as undefined on tests like panopticlick
 * [AudioContext fingerprinting](https://audiofingerprint.openwpm.com/)
 * [WebRTC IP leakage](https://github.com/brave/browser-laptop/issues/260)
-* [Battery Status fingerprinting](https://github.com/brave/browser-laptop/issues/1885) (disabled in general, not just when FP mode is turned on)
 * [SVG fingerprinting](https://github.com/brave/browser-laptop/issues/10288) (specifically, the `SVGTextContentElement.prototype.getComputedTextLength` and `SVGPathElement.prototype.getTotalLength` methods)
 
 ## Privacy protection enabled regardless of whether Fingerprinting Protection Mode is on
@@ -29,6 +28,9 @@ Because most browser fingerprinting defense requires disabling web features that
 * User-Agent is set to Chrome except on a few sites that need it for major functionality to work
 * `navigator.plugins` and `navigator.mimeTypes` is empty unless you've enabled Flash
 * Connections to known tracking domains are blocked via the Tracking Protection library
+* [Battery Status API](https://github.com/brave/browser-laptop/issues/1885) is disabled
+* `navigator.credentials` is disabled on desktop
+* Web USB and Web Bluetooth on desktop 
 
 ## How to check that it's working
 
