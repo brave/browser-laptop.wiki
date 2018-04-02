@@ -30,7 +30,7 @@ Because most browser fingerprinting defense requires disabling web features that
 * Connections to known tracking domains are blocked via the Tracking Protection library
 * [Battery Status API](https://github.com/brave/browser-laptop/issues/1885) is disabled
 * `navigator.credentials` is disabled on desktop
-* Web USB and Web Bluetooth on desktop 
+* Web USB and Web Bluetooth are disabled on desktop 
 
 ## How to check that it's working
 
