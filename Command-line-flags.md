@@ -20,7 +20,14 @@ Source: `BRAVE_CUSTOM_VARIABLE=1 npm start`
 
 macOS: `BRAVE_CUSTOM_VARIABLE=1 /Applications/Brave.app/Contents/MacOS/Brave`
 
-| environment variable | what it does | when it was added |
-| -------- | ------------ | ----------------- |
-| BRAVE_ENABLE_DEBUG_MENU=1 | Show 'Debug' main app menu |  |
-| BRAVE_SHOW_FIRST_RUN_WELCOME=1 | Create about:welcome tab event in development environment on first-run | 0.22.105 |
+| environment variable | available values | what it does | when it was added |
+| -------- | ------------ | ----------------- | ----------------- |
+|BRAVE_ENABLE_DEBUG_MENU| `true` or `1` | Show 'Debug' main app menu |  |
+|BRAVE_SHOW_FIRST_RUN_WELCOME| `true` or `1`  | Create about:welcome tab event in development environment on first-run | 0.22.105 |
+|LEDGER_VERBOSE| `true` | Output verbose logs. Critical for debugging | |
+|LEDGER_NO_DELAY| `true`| Call the `run` method every 5 seconds instead of delaying X minutes (sent back from client) | |
+|LEDGER_NO_FUZZING| `true`| When `run` processes, don't `fuzz`. Fuzzing will push back the contribution date if you don't have enough time visited on sites (~30 mins?) | |
+|LEDGER_ENVIRONMENT| `staging` | Used to use a non-production environment. Currently only `staging` is supported
+|LEDGER_REFERRAL_CHECK_TIME| ?? | ?? | |
+|LEDGER_RULES_TESTING| ?? | ?? | |
+
