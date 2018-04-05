@@ -18,16 +18,17 @@ The main benefits of per-tab Tor browsing are (1) partial defense from local net
 
 ## Tor Private Browsing tabs desired features
 
-* All unencrypted (HTTP) connections are blocked by default, preventing attacks from malicious exit nodes.
-* Javascript is disabled and fingerprinting protection is enabled by default.
-* Each TPB tab uses a separate Tor circuit for requests originating from the webview in the tab. Requests originating from the main process related to TPB tabs (ex: URL bar search queries, favicon fetches, maybe websocket requests) should either go through a new Tor circuit or be blocked.
-* No browsing data from TPB tabs should be written to disk.
-* TPB tabs should not inherit state from regular tabs or vice-versa. This includes cookies, localStorage, cache, HSTS, etc.
+* [[#13734](https://github.com/brave/browser-laptop/issues/13734)] All unencrypted (HTTP) connections are blocked by default, preventing attacks from malicious exit nodes.
+* [[#13735](https://github.com/brave/browser-laptop/issues/13735)] Javascript is disabled and fingerprinting protection is enabled by default.
+* [[muon#464](https://github.com/brave/muon/issues/464), [muon#473](https://github.com/brave/muon/pull/473)] Each TPB tab uses a separate Tor circuit for requests originating from the webview in the tab. Requests originating from the main process related to TPB tabs (ex: URL bar search queries, favicon fetches, maybe websocket requests) should either go through a new Tor circuit or be blocked.
+* [same as private tabs] No browsing data from TPB tabs should be written to disk.
+* [private tabs in a separate partition] TPB tabs should not inherit state from regular tabs or vice-versa. This includes cookies, localStorage, cache, HSTS, etc.
 * Browsing in regular tabs should not be affected, performance-wise.
-* Plugins, extensions, and Brave Sync will not be runnable.
+* [[#13736](https://github.com/brave/browser-laptop/issues/13736)] Plugins, extensions, and Brave Sync will not be runnable.
 
 ## Tor installation
 
+[[#12934](https://github.com/brave/browser-laptop/issues/12934), [#12932](https://github.com/brave/browser-laptop/issues/12932)]
 We have no plans to bundle Tor for all Brave users; therefore we need to either use an existing Tor installation or download the Tor client on-the-fly when TPB mode is first enabled.
 
 1. Check if Tor is installed already.
@@ -37,7 +38,7 @@ We have no plans to bundle Tor for all Brave users; therefore we need to either 
 ## Implementation notes
 
 * Electron/Muon supports SOCKS proxy settings via this API: https://github.com/electron/electron/blob/master/docs/api/session.md#sessetproxyconfig-callback.
-* On Windows and Mac OS, Chromium uses the system TLS stack, which can lead to unexpected leaks: https://bugs.chromium.org/p/chromium/issues/detail?id=80722. On Mac, `SecTrustSetNetworkFetchAllowed` may be useful if it can be enabled on a per-process level, not so much if we have to do it for the entire Brave application.
+* [[muon#520](https://github.com/brave/muon/issues/520)] On Windows and Mac OS, Chromium uses the system TLS stack, which can lead to unexpected leaks: https://bugs.chromium.org/p/chromium/issues/detail?id=80722. On Mac, `SecTrustSetNetworkFetchAllowed` may be useful if it can be enabled on a per-process level, not so much if we have to do it for the entire Brave application.
 
 # Feature parity with Tor Browser
 
@@ -45,10 +46,10 @@ These enhancements are needed to achieve feature parity with TBB.
 
 1. https://github.com/brave/browser-laptop/issues/3826
 2. improvements to fingerprinting defense (am working on compiling a list with TBB folks)
-3. `new identity` button that clears all browser state and establishes a new circuit
-4. a "security slider" for the user to pick their desired hardening level
-4. prevent cross-origin identifier linkability (https://www.torproject.org/projects/torbrowser/design/#identifier-linkability)
-5. go through https://trac.torproject.org/projects/tor/wiki/doc/ImportantGoogleChromeBugs and look for bugs that affect Brave. (most do not)
+3. [[#12997](https://github.com/brave/browser-laptop/issues/12997), [#13658](https://github.com/brave/browser-laptop/issues/13658), [#13662](https://github.com/brave/browser-laptop/issues/13662)] `new identity` button that clears all browser state and establishes a new circuit
+4. [this is shields?] a "security slider" for the user to pick their desired hardening level
+4. [[muon#468](https://github.com/brave/muon/issues/468), [muon#473](https://github.com/brave/muon/pull/473)] prevent cross-origin identifier linkability (https://www.torproject.org/projects/torbrowser/design/#identifier-linkability)
+5. [[#2103](https://github.com/brave/browser-laptop/issues/2103)] go through https://trac.torproject.org/projects/tor/wiki/doc/ImportantGoogleChromeBugs and look for bugs that affect Brave. (most do not)
 
 # Tor FAQ
 
