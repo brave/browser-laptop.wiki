@@ -57,6 +57,8 @@ These enhancements are needed to achieve feature parity with TBB.
 
 Brave always works to protect your privacy by blocking most of the ways you can be tracked on the Web. Private Tabs take that a step further. Brave never saves your browsing history (or cookies or other traces) in Private Tabs — much like private browsing modes in other browsers. Unlike other browsers, Brave also works to protect you _from your ISP or the sites you're visiting_. With Tor, Private Tabs ensures that someone who's watching your Internet connection (like an employer, ISP, or coffee-shop owner) can't see which sites you're visiting. Sites don't learn your IP address or location — combined with Brave's existing defenses against tracking, this makes it very difficult for a site to guess who you might be, or even tell you apart from other people using Tor Private Tabs in Brave.
 
+Private Tabs in Brave do not provide the same degree of protection that the [Tor Browser](https://www.torproject.org/download/download-easy.html) from the Tor Project does. Brave tries to ensure that the Web stays usable when you use Tor in Private Tabs. The Tor Browser tries to ensure that there's absolutely no way for a site to piece together your activity or identity — even if that breaks a lot of sites. **If your safety or others' depends on staying anonymous online, use Tor Browser, not Brave's Tor Private Tabs.**
+
 ## What is Tor?
 
 Tor is a system which enables anonymous communication online. Normally when you browse the web, your computer sends requests directly to the computer operating the website you're visiting, which replies straight back to you. With Tor, connections are instead sent through three intermediaries from among the thousands of relays in the Tor network. You connect to one relay, which connects to another, which connects to a third, which connects to the site you're visiting. Replies from the site are sent back along this chain.
@@ -87,7 +89,7 @@ You can always turn Tor on or off in Private Tabs. Just click the radio button o
 
 Google is one of those sites which treat anonymous users differently. If you're using Tor then Google will show a lot of challenges asking you to prove that you're a human, and that makes the site much less pleasant to use. DuckDuckGo is happy to welcome anonymous users without additional challenges, and we think that's a better experience. That's the default, but you can always change this setting yourself.
 
-## What is the Tor Browser and why would I use that over Brave?
+## What is the Tor Browser and why would I use that instead of Brave?
 
 The [Tor Browser](https://www.torproject.org/download/download-easy.html) is developed by the Tor Project themselves — the same people who make the Tor software and oversee the network. It is an *extremely* anonymous way to browse the Web. They make that strong anonymity guarantee by disabling all the Web technologies which can enable tracking or allow a site to circumvent the anonymity which Tor provides. The problem is that those Web technologies aren't just used for tracking. Many sites use those disabled technologies for their intended purposes, so those sites don't work right in the Tor Browser.
 
