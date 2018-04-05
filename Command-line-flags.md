@@ -22,5 +22,5 @@ macOS: `BRAVE_CUSTOM_VARIABLE=1 /Applications/Brave.app/Contents/MacOS/Brave`
 
 | environment variable | what it does | when it was added |
 | -------- | ------------ | ----------------- |
-| BRAVE_ENABLE_DEBUG_MENU=1 | Show 'Debug' main app menu | -- |
+| BRAVE_ENABLE_DEBUG_MENU=1 | Show 'Debug' main app menu |  |
 | BRAVE_SHOW_FIRST_RUN_WELCOME=1 | Create about:welcome tab event in development environment on first-run | 0.22.105 |
