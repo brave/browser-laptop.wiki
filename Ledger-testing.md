@@ -1,18 +1,7 @@
-Related: [Command line flags](https://github.com/brave/browser-laptop/wiki/Command-line-flags)
-
 Performing QA and/or debugging the ledger (Brave Payments) is easy from the command line. 
 
 ## Available options
-| Option | Example value | Description |
-|--------|-------|-------------|
-|`LEDGER_VERBOSE` | `true` | Output verbose logs. Critical for debugging |
-|`LEDGER_NO_DELAY` | `true`| Call the `run` method every 5 seconds instead of delaying X minutes (sent back from client) |
-|`LEDGER_NO_FUZZING` | `true`| When `run` processes, don't `fuzz`. Fuzzing will push back the contribution date if you don't have enough time visited on sites (~30 mins?) |
-|`LEDGER_ENVIRONMENT` | `staging` | Used to use a non-production environment. Currently only `staging` is supported
-| `LEDGER_REFERRAL_CHECK_TIME` | ?? | ?? |
-| `LEDGER_RULES_TESTING` | ?? | ?? |
-
-
+You can find available options in [Command line flags](https://github.com/brave/browser-laptop/wiki/Command-line-flags#environment-variables)
 
 ## Running from source
 If you're on Windows, you should use Git Bash or set the environment variables (see instructions in packaged build section).  Providing the options should be as easy as:
