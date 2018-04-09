@@ -1,6 +1,6 @@
 # Goals
 
-Brave should include an extra-hardened mode suitable for use with Tor, providing comparable security, anonymity, and privacy guarantees to Tor Browser. 
+Brave should include an extra-hardened mode suitable for use with Tor, providing comparable security, anonymity, and privacy guarantees to Tor Browser.  But we are starting from the more modest subgoal of making IP-based tracking more expensive than it's worth for advertisers and collaborating ISPs to base their mass surveillance business model on, for a wider audience than the Tor Browser appeals to.
 
 This work is being tracked in https://github.com/orgs/brave/projects/7, so this document may be out-of-date. Unfortunately the project board is only visible to Brave employees right now.
 
