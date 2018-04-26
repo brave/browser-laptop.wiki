@@ -2,10 +2,10 @@
 
 |          | Release |  Beta  | Developer | Nightly|
 | ---------| ------- | ------ | --------- | ------ |
-| **Milestone** | [0.22.x](https://github.com/brave/browser-laptop/milestone/78) | [0.22.x Release 3](https://github.com/brave/browser-laptop/milestone/109) | [0.23.x](https://github.com/brave/browser-laptop/milestone/101)   |  [0.24.x](https://github.com/brave/browser-laptop/milestone/108)
+| **Milestone** | [0.22.x-c66](https://github.com/brave/browser-laptop/milestone/111) | [0.22.x Release 3](https://github.com/brave/browser-laptop/milestone/109) | [0.23.x](https://github.com/brave/browser-laptop/milestone/101)   |  [0.24.x](https://github.com/brave/browser-laptop/milestone/108)
 | **Branch** | 0.22.x | 0.22.x-single-webview | 0.23.x | master |
 
-Next release: [0.22.x Chromium 66](https://github.com/brave/browser-laptop/milestone/111)
+Next release: [0.22.x Release 3](https://github.com/brave/browser-laptop/milestone/109)
 
 ## Related resources
 
