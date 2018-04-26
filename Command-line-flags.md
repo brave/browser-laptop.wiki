@@ -39,4 +39,4 @@ macOS: `BRAVE_CUSTOM_VARIABLE=1 /Applications/Brave.app/Contents/MacOS/Brave`
 |LEDGER_REFERRAL_API_KEY| ?? | ?? | |
 |LEDGER_REFERRAL_DELETE_TIME| ?? | ?? | |
 |LEDGER_REFERRAL_CHECK_TIME| number(int) | We can control referral check time period. Default is 30 days. | |
-|LEDGER_NOTIFICATION| `true`| Runs onInterval every second (Not recommended. For UI timing testing only. Default is 15 minutes). | |
+|LEDGER_NOTIFICATION| `true`| Runs onInterval every 5 seconds (Not recommended. For UI timing testing only. Default is 15 minutes). | |
