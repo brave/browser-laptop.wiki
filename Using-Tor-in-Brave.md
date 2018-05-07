@@ -1,6 +1,6 @@
 # FAQ
 
-## What is Private Tabs Using Tor?
+## What are Private Tabs Using Tor?
 
 Brave always works to protect your privacy by blocking most of the ways you can be tracked on the Web. Private Tabs take that a step further. Brave never saves your browsing history (or cookies or other traces) in Private Tabs — much like private browsing modes in other browsers. Unlike other browsers, Brave also works to protect you _from your ISP or the sites you're visiting_. With Tor, Private Tabs ensures that someone who's watching your Internet connection (like an employer, ISP, or coffee-shop owner) can't see which sites you're visiting. Sites don't learn your IP address or location — combined with Brave's existing defenses against tracking, this makes it very difficult for a site to guess who you might be, or even tell you apart from other people using Private Tabs Using Tor in Brave.
 
