@@ -6,7 +6,7 @@ Brave always works to protect your privacy by blocking most of the ways you can 
 
 ## What is Tor?
 
-Tor is a system which enables anonymous communication online. Normally when you browse the web, your computer sends requests directly to the computer operating the website you're visiting, which replies straight back to you. With Tor, connections are instead sent through three intermediaries from among the thousands of relays in the Tor network. You connect to one relay, which connects to another, which connects to a third, which connects to the site you're visiting. Replies from the site are sent back along this chain.
+[Tor](https://torproject.org) is a system which enables anonymous communication online. Normally when you browse the web, your computer sends requests directly to the computer operating the website you're visiting, which replies straight back to you. With Tor, connections are instead sent through three intermediaries from among the thousands of relays in the Tor network. You connect to one relay, which connects to another, which connects to a third, which connects to the site you're visiting. Replies from the site are sent back along this chain.
 
 Anyone monitoring your Internet connection no longer sees messages heading towards the sites you're visiting. Instead, they see encrypted connections to a few of the relays in the Tor network. Likewise, the sites you visit no longer see connections directly from your computer. Instead, they see a connection from one of the relays in the Tor network.
 
