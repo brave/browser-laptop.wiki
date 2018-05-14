@@ -11,7 +11,6 @@ On Linux: `~/.config/brave/`
 Inside this directory is:
 
     *.dat - data files needed for Brave ad/tracker blocking
-    brave_wallet_recovery.txt - brave wallet recovery file. this isn’t needed here, so there’s an open issue to remove it.
     httpse.json - https everywhere rules
     ledger* - brave payments related files
     session-store-1* - brave session state and backups
