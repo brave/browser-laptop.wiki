@@ -20,7 +20,11 @@ Because Tor makes it really difficult to tell different people apart, some sites
 
 ## Are Private Tabs Using Tor perfectly private?
 
+The short answer is no.
+
 There are some things that Tor and Private Tabs can't hide. A site always knows that _someone_ has connected; they just don't know exactly who — only that you're using Tor. But that doesn't stop you from telling a site more about yourself. If you search for a bunch of local landmarks, a site might be able to guess that you're nearby — or planning a trip. If you log in or tell a site your name then they'll know who you are, but Tor will still hide where your computer is and on what network.
+
+In addition, Brave's implementation of Private Tabs using Tor is experimental and has some known [leaks](https://github.com/search?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+org%3Abrave+label%3Ator%2Fleakproofing&type=Issues) which we intend to fix in future versions. We recommend using [Tor Browser](https://torproject.org/) if you need protection against websites or eavesdroppers using sneaky techniques to uncover your true IP address.
 
 Of course, Private Tabs forget your browsing history, cookies, and other info whenever you close Brave. When you open Brave again, the site won't have any cookies to tell them that you're the same person who logged in over Tor earlier. However, they'll still know that there's a Tor user and they'll probably be able to guess that you're using Brave. So if you're the only person who uses Brave's Private Tabs Using Tor to log into a site, they'll probably be able to guess that you're the same person even if you only log in some of the time.
 
