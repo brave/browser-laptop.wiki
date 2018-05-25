@@ -42,6 +42,11 @@ When the installer comes up, here are the items you need installed:
 
 This install will take a while. Kick it off, take a break, and come back later to see how it's going.
 
+### Alternatively install windows-build-tools from npm
+This installs Visual C++ Build Tools and Python 2.7
+* `npm install --global --production windows-build-tools`
+
+
 ## OpenSSL
 This is required for secp256k1-node
 
