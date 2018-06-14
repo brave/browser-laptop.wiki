@@ -1,4 +1,4 @@
-This page is intended to keep a record of where Brave stores file on the filesystem, cross-platform. Especially useful to know are the files Brave writes which Chromium does not.
+This page is intended to keep a record of where Brave stores files on the filesystem, cross-platform. Especially useful to know are the files Brave writes which Chromium does not.
 
 For Chrome/Chromium see: http://forensicswiki.org/wiki/Google_Chrome
 
@@ -15,3 +15,5 @@ Inside this directory is:
     ledger* - brave payments related files
     session-store-1* - brave session state and backups
     sitesettings.json - not sure why that exists because it appears to be data that is duplicated in `session-store-1`
+
+Alternate spelling for search: file system
