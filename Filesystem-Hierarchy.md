@@ -15,5 +15,8 @@ Inside this directory is:
     ledger* - brave payments related files
     session-store-1* - brave session state and backups
     sitesettings.json - not sure why that exists because it appears to be data that is duplicated in `session-store-1`
+    tor/                - tor state
+      data/             - log file and tor daemon state
+        tor.log         - log file (non-sensitive) (XXX should maybe be one directory up)
 
 Alternate spelling for search: file system
