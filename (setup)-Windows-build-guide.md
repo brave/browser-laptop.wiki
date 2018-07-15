@@ -29,7 +29,7 @@ You can either use Visual Studio or the standalone C++ tools.
 
 ### Visual C++ 2015 Standalone Build Tools
 
-[Download the Standalone compiler, libraries and scripts installer.](http://landinghub.visualstudio.com/visual-cpp-build-tools)
+[Download the Standalone compiler, libraries and scripts installer.](http://go.microsoft.com/fwlink/?LinkId=691126&fixForIE=.exe)
 
 ### Visual Studio 2015 with update 2 or newer
 
