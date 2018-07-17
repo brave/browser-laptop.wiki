@@ -3,7 +3,10 @@
 Feel free to copy this into an issue if you want to keep track of items per-milestone.
 Be super sure that <version> is replaced with the version you wish to use.
 
-## Release Commands
+### Prerequisites
+
+- [ ] consult with the security team to ensure that all security issues have been included
+
 ### First-time Setup
 - [ ] `git clone git@github.com:brave/vault-updater && cd vault-updater`
 - [ ] `git clone git@github.com:brave/release-tools`
@@ -25,29 +28,29 @@ Be super sure that <version> is replaced with the version you wish to use.
 - [ ] `git push (alternatively: git push --set-upstream origin dev-<version>)`
 - [ ] `git push heroku-staged dev-<version>:master`
 
-## Fastly
+### Fastly
 - [ ] Log into Fastly and purge the cache
 
-## Test Staging
+### Test Staging
 - [ ] Install a prior version of the app
 - [ ] `BRAVE_UPDATE_HOST=https://laptop-updates-pre.brave.com open -a ./Brave.app`
 - [ ] Confirm SHA in about:brave matches expectations
 
-## Merge Into Master
+### Merge Into Master
 - [ ] `git checkout master`
 - [ ] `git merge dev-<version>`
 - [ ] `git push`
 
-## Release Notes
+### Release Notes
 - [ ] Edit the release notes title and uncheck the box to publish : https://github.com/brave/browser-laptop/releases
 - [ ] Update dependency release notes as needed
 - [ ] Announce release on https://community.brave.com/
 - [ ] Announce release on https://www.reddit.com/r/brave_browser/
 
-## Push To Production
+### Push To Production
 - [ ] `git push heroku`
 
-## Updates And Broadcast
+### Updates And Broadcast
 - [ ] Wait for confirmation that Windows live update works
 - [ ] Wait for confirmation that Linux live update works
 - [ ] Wait for confirmation that macOS live update works
@@ -55,19 +58,19 @@ Be super sure that <version> is replaced with the version you wish to use.
 - [ ] Notify #browser, #community, #general, #pr, #testers of the latest release with a link to the release notes
 - [ ] Add a screenshot to the #pr channel for social broadcast
 
-## Download Binaries from Brave.com
+### Download Binaries from Brave.com
 - [ ] download binary using https://laptop-updates.brave.com/latest/osx
 - [ ] download binary using https://laptop-updates.brave.com/latest/winx64
 - [ ] download binary using https://laptop-updates.brave.com/latest/winia32
 
-## Update crash server
+### Update crash server
 - [ ] Modify BRAVE_VERSIONS env. var. on brave-stats to include brave/electron version (at most three versions) (`BRAVE_VERSIONS='1.3.1 1.3.2 1.3.3'`) We need to keep to a maximum of three versions currently.
 - [ ] Modify `NODE_MODULES_CACHE` env. var. to force node_modules reload (`NODE_MODULES_CACHE=false`)
 - [ ] Commit empty change for Heroku (`git commit -am 'install electron symbols for 1.3.3, remove old version' --allow-empty`)
 - [ ] `git push heroku master`
 
-## Update Release channel wiki
+### Update Release channel wiki
 - [ ] Update entries here as needed: https://github.com/brave/browser-laptop/wiki/Release-channels
 
-## Branch Channel Maintenance
+### Branch Channel Maintenance
 - [ ] Create branch channel if needed
