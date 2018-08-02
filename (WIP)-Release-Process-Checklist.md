@@ -24,7 +24,7 @@ Be super sure that <version> is replaced with the version you wish to use.
 - [ ] `node bin/promotePreview.js --location ../vault-updater/data --overwrite --channel=dev --notes='Notes go here'`
 - [ ] `cd ../vault-updater`
 - [ ] `git add -u`
-- [ ] `git commit -m "<version>" -m "Auditors: @clifton"`
+- [ ] `git commit -m "<version>" -m "Auditors: @bsclifton"`
 - [ ] `git push (alternatively: git push --set-upstream origin dev-<version>)`
 - [ ] `git push heroku-staged dev-<version>:master`
 
