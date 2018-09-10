@@ -54,7 +54,7 @@ Be super sure that <version> is replaced with the version you wish to use.
 - [ ] Wait for confirmation that Windows live update works
 - [ ] Wait for confirmation that Linux live update works
 - [ ] Wait for confirmation that macOS live update works
-- [ ] Notify w0ts0n and update the Brave Snap Package under Ubuntu
+- [ ] Update the Brave Snap Package under Ubuntu
 - [ ] Notify #browser, #community, #general, #pr, #testers of the latest release with a link to the release notes
 - [ ] Add a screenshot to the #pr channel for social broadcast
 
@@ -62,12 +62,6 @@ Be super sure that <version> is replaced with the version you wish to use.
 - [ ] download binary using https://laptop-updates.brave.com/latest/osx
 - [ ] download binary using https://laptop-updates.brave.com/latest/winx64
 - [ ] download binary using https://laptop-updates.brave.com/latest/winia32
-
-### Update crash server
-- [ ] Modify BRAVE_VERSIONS env. var. on brave-stats to include brave/electron version (at most three versions) (`BRAVE_VERSIONS='1.3.1 1.3.2 1.3.3'`) We need to keep to a maximum of three versions currently.
-- [ ] Modify `NODE_MODULES_CACHE` env. var. to force node_modules reload (`NODE_MODULES_CACHE=false`)
-- [ ] Commit empty change for Heroku (`git commit -am 'install electron symbols for 1.3.3, remove old version' --allow-empty`)
-- [ ] `git push heroku master`
 
 ### Update Release channel wiki
 - [ ] Update entries here as needed: https://github.com/brave/browser-laptop/wiki/Release-channels
