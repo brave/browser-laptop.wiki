@@ -1,9 +1,9 @@
 # Current release channels:
 
-|          | Release | Preview | Beta  | Developer | Nightly|
-| ---------| ------- | ------- | ----- | --------- | ------ |
+|          | Release | Release Preview | Beta / Developer / Nightly|
+| ---------| ------- | --------------- | ------------------------- |
 | **Milestone** | [0.23.x Release 6](https://github.com/brave/browser-laptop/milestone/127) | [0.24.x (Chromium 69)](https://github.com/brave/browser-laptop/milestone/125)   | [brave-core](https://github.com/brave/brave-browser/wiki/Brave-Release-Schedule) | [brave-core](https://github.com/brave/brave-browser/wiki/Brave-Release-Schedule) |  [brave-core](https://github.com/brave/brave-browser/wiki/Brave-Release-Schedule) 
-| **Branch** | master | 0.24.x | n/a | n/a | n/a |
+| **Branch** | master | 0.24.x | n/a |
 
 Next release: [0.24.x (Chromium 69)](https://github.com/brave/browser-laptop/milestone/125)
 
