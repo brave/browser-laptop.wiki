@@ -7,6 +7,8 @@
 
 Next release: [0.24.x (Chromium 69)](https://github.com/brave/browser-laptop/milestone/125)
 
+_NOTE: `Release Previews` are going through a QA process and may contain bugs. You can get this preview by launching Brave with the environment variable `BRAVE_ENABLE_PREVIEW_UPDATES=true` set._
+
 ## Related resources
 
 * [The process of landing pull requests](https://github.com/brave/browser-laptop/wiki/Pull-request-process#landing-pull-requests)
